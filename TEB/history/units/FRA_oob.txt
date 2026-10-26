@@ -43,3 +43,360 @@ YEM = {
 	level = 5
 	influence_value = 65
 }
+army = {
+	name = "1st Army"
+	location = 418
+	regiment = {
+		name = "1st Regiment of Cuirassier"
+		type = cuirassier
+		home = 415
+	}
+	regiment = {
+		name = "2nd Regiment of Artillery"
+		type = artillery
+		home = 416
+	}
+	regiment = {
+		name = "3rd Regiment of Cuirassier"
+		type = cuirassier
+		home = 418
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 425
+	regiment = {
+		name = "4th Regiment of Guard"
+		type = guard
+		home = 425
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 425
+	}
+	regiment = {
+		name = "6th Regiment of Infantry"
+		type = infantry
+		home = 426
+	}
+	regiment = {
+		name = "7th Regiment of Infantry"
+		type = infantry
+		home = 427
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 442
+	regiment = {
+		name = "8th Regiment of Cuirassier"
+		type = cuirassier
+		home = 434
+	}
+	regiment = {
+		name = "9th Regiment of Guard"
+		type = guard
+		home = 442
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 438
+	regiment = {
+		name = "10th Regiment of Artillery"
+		type = artillery
+		home = 439
+	}
+	regiment = {
+		name = "11th Regiment of Artillery"
+		type = artillery
+		home = 440
+	}
+	regiment = {
+		name = "12th Regiment of Artillery"
+		type = artillery
+		home = 441
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 445
+	regiment = {
+		name = "13th Regiment of Cuirassier"
+		type = cuirassier
+		home = 446
+	}
+	regiment = {
+		name = "14th Regiment of Cuirassier"
+		type = cuirassier
+		home = 447
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 448
+	regiment = {
+		name = "15th Regiment of Infantry"
+		type = infantry
+		home = 448
+	}
+}
+
+army = {
+	name = "7th Army"
+	location = 461
+	regiment = {
+		name = "16th Regiment of Artillery"
+		type = artillery
+		home = 449
+	}
+	regiment = {
+		name = "17th Regiment of Artillery"
+		type = artillery
+		home = 461
+	}
+	regiment = {
+		name = "18th Regiment of Infantry"
+		type = infantry
+		home = 463
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 451
+	regiment = {
+		name = "19th Regiment of Artillery"
+		type = artillery
+		home = 451
+	}
+}
+
+army = {
+	name = "9th Army"
+	location = 455
+	regiment = {
+		name = "20th Regiment of Guard"
+		type = guard
+		home = 456
+	}
+	regiment = {
+		name = "21st Regiment of Artillery"
+		type = artillery
+		home = 457
+	}
+	regiment = {
+		name = "22nd Regiment of Infantry"
+		type = infantry
+		home = 462
+	}
+}
+
+army = {
+	name = "10th Army"
+	location = 458
+	regiment = {
+		name = "23rd Regiment of Infantry"
+		type = infantry
+		home = 458
+	}
+	regiment = {
+		name = "24th Regiment of Artillery"
+		type = artillery
+		home = 459
+	}
+	regiment = {
+		name = "25th Regiment of Infantry"
+		type = infantry
+		home = 460
+	}
+}
+
+army = {
+	name = "11th Army"
+	location = 467
+	regiment = {
+		name = "26th Regiment of Artillery"
+		type = artillery
+		home = 470
+	}
+}
+
+army = {
+	name = "12th Army"
+	location = 1412
+	regiment = {
+		name = "27th Regiment of Infantry"
+		type = infantry
+		home = 1412
+	}
+}
+
+army = {
+	name = "13th Army"
+	location = 1700
+	regiment = {
+		name = "28th Regiment of Artillery"
+		type = artillery
+		home = 1700
+	}
+	regiment = {
+		name = "29th Regiment of Artillery"
+		type = artillery
+		home = 1701
+	}
+}
+
+army = {
+	name = "14th Army"
+	location = 1702
+	regiment = {
+		name = "30th Regiment of Infantry"
+		type = infantry
+		home = 1702
+	}
+	regiment = {
+		name = "31st Regiment of Guard"
+		type = guard
+		home = 1702
+	}
+	regiment = {
+		name = "32nd Regiment of Artillery"
+		type = artillery
+		home = 1702
+	}
+}
+
+army = {
+	name = "15th Army"
+	location = 1792
+	regiment = {
+		name = "33rd Regiment of Artillery"
+		type = artillery
+		home = 1792
+	}
+}
+
+army = {
+	name = "16th Army"
+	location = 1892
+	regiment = {
+		name = "34th Regiment of Cuirassier"
+		type = cuirassier
+		home = 1899
+	}
+}
+
+army = {
+	name = "17th Army"
+	location = 1783
+	regiment = {
+		name = "35th Regiment of Cuirassier"
+		type = cuirassier
+		home = 2573
+	}
+}
+
+leader = {
+	name = "Michel Dupetit-Thouars"
+	type = land
+	personality = shirker
+	background = eccentric_genius
+}
+
+leader = {
+	name = "Paul de Saint Arnaud"
+	type = land
+	personality = strange
+	background = artillerist
+}
+
+leader = {
+	name = "Georges de MacMahon"
+	type = land
+	personality = arrogant
+	background = old_school
+}
+
+leader = {
+	name = "Thomas de Montaignac"
+	type = land
+	personality = defiant
+	background = sucker
+}
+
+leader = {
+	name = "Charles Billot"
+	type = land
+	personality = intuitive
+	background = unfit
+}
+
+leader = {
+	name = "Armand D'Anjou"
+	type = land
+	personality = relentless
+	background = pawn
+}
+
+leader = {
+	name = "Robert de MacMahon"
+	type = land
+	personality = romantic
+	background = incompetent
+}
+
+leader = {
+	name = "Leroy Lebouef"
+	type = land
+	personality = inspiring
+	background = diplomat
+}
+
+leader = {
+	name = "Adrien Franchet d'Esprey"
+	type = land
+	personality = tactful
+	background = hated
+}
+
+leader = {
+	name = "Hubert Bourbon"
+	type = land
+	personality = chickenhearted
+	background = innovative_tactician
+}
+
+leader = {
+	name = "Henri de Castellane"
+	type = sea
+	personality = spirited
+	background = corrupt
+}
+
+leader = {
+	name = "Augustin Caillard"
+	type = sea
+	personality = polite
+	background = debutante
+}
+
+leader = {
+	name = "Jacques Bourbon"
+	type = sea
+	personality = yellow
+	background = amateur
+}
+
+leader = {
+	name = "Nicolas d'Orleans"
+	type = sea
+	personality = pisspoor
+	background = no_background
+}

@@ -1,4 +1,5 @@
 owner = MRA
+add_core = KNG
 controller = MRA
 add_core = MRA
 trade_goods = coal

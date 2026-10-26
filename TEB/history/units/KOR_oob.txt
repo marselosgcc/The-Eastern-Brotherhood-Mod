@@ -1,0 +1,237 @@
+army = {
+	name = "1st Army"
+	location = 1619
+	regiment = {
+		name = "1st Regiment of Guard"
+		type = guard
+		home = 1619
+	}
+	regiment = {
+		name = "2nd Regiment of Guard"
+		type = guard
+		home = 1620
+	}
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 1620
+	}
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 1620
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 1621
+	}
+	regiment = {
+		name = "6th Regiment of Artillery"
+		type = artillery
+		home = 1621
+	}
+	regiment = {
+		name = "7th Regiment of Guard"
+		type = guard
+		home = 1622
+	}
+	regiment = {
+		name = "8th Regiment of Artillery"
+		type = artillery
+		home = 1623
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 1624
+	regiment = {
+		name = "9th Regiment of Artillery"
+		type = artillery
+		home = 1624
+	}
+	regiment = {
+		name = "10th Regiment of Infantry"
+		type = infantry
+		home = 1624
+	}
+	regiment = {
+		name = "11th Regiment of Dragoon"
+		type = dragoon
+		home = 1624
+	}
+	regiment = {
+		name = "12th Regiment of Dragoon"
+		type = dragoon
+		home = 1628
+	}
+	regiment = {
+		name = "13th Regiment of Cavalry"
+		type = cavalry
+		home = 1628
+	}
+	regiment = {
+		name = "14th Regiment of Infantry"
+		type = infantry
+		home = 1630
+	}
+	regiment = {
+		name = "15th Regiment of Dragoon"
+		type = dragoon
+		home = 1631
+	}
+	regiment = {
+		name = "16th Regiment of Dragoon"
+		type = dragoon
+		home = 1636
+	}
+	regiment = {
+		name = "17th Regiment of Dragoon"
+		type = dragoon
+		home = 1636
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 1627
+	regiment = {
+		name = "18th Regiment of Cavalry"
+		type = cavalry
+		home = 1625
+	}
+	regiment = {
+		name = "19th Regiment of Guard"
+		type = guard
+		home = 1625
+	}
+	regiment = {
+		name = "20th Regiment of Infantry"
+		type = infantry
+		home = 1626
+	}
+	regiment = {
+		name = "21st Regiment of Cavalry"
+		type = cavalry
+		home = 1627
+	}
+	regiment = {
+		name = "22nd Regiment of Artillery"
+		type = artillery
+		home = 1629
+	}
+	regiment = {
+		name = "23rd Regiment of Artillery"
+		type = artillery
+		home = 1629
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 1635
+	regiment = {
+		name = "24th Regiment of Guard"
+		type = guard
+		home = 1632
+	}
+	regiment = {
+		name = "25th Regiment of Guard"
+		type = guard
+		home = 1632
+	}
+	regiment = {
+		name = "26th Regiment of Dragoon"
+		type = dragoon
+		home = 1633
+	}
+	regiment = {
+		name = "27th Regiment of Infantry"
+		type = infantry
+		home = 1634
+	}
+	regiment = {
+		name = "28th Regiment of Artillery"
+		type = artillery
+		home = 1635
+	}
+}
+
+leader = {
+	name = "Than Dong Hyun"
+	type = land
+	personality = coolminded
+	background = madman
+}
+
+leader = {
+	name = "Seon Jongmin"
+	type = land
+	personality = lilylivered
+	background = womanizer
+}
+
+leader = {
+	name = "Sun Dong Hyun"
+	type = land
+	personality = unmanly
+	background = exranker
+}
+
+leader = {
+	name = "Kung Ji"
+	type = land
+	personality = inept
+	background = poet
+}
+
+leader = {
+	name = "Jip Seong"
+	type = land
+	personality = unflinching
+	background = aristocrat
+}
+
+leader = {
+	name = "Kangjun Sung"
+	type = land
+	personality = careless
+	background = sycophant
+}
+
+leader = {
+	name = "Si Shin"
+	type = land
+	personality = unruly
+	background = megalomaniac
+}
+
+leader = {
+	name = "Tang Im"
+	type = land
+	personality = soldierly
+	background = elderly
+}
+
+leader = {
+	name = "Chin Shin"
+	type = sea
+	personality = undisciplined
+	background = immoral
+}
+
+leader = {
+	name = "Nae Jaehyun"
+	type = sea
+	personality = irate
+	background = old_school
+}
+
+leader = {
+	name = "Mangjul Jang"
+	type = sea
+	personality = competent
+	background = clueless
+}
+

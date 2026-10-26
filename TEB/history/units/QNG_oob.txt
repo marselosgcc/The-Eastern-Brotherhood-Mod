@@ -1,0 +1,839 @@
+army = {
+	name = "1st Army"
+	location = 1470
+	regiment = {
+		name = "1st Regiment of Militia Guard"
+		type = irregular
+		home = 1470
+	}
+	regiment = {
+		name = "2nd Regiment of Militia Guard"
+		type = irregular
+		home = 1471
+	}
+	regiment = {
+		name = "3rd Regiment of Militia Guard"
+		type = irregular
+		home = 1471
+	}
+	regiment = {
+		name = "4th Regiment of Militia Guard"
+		type = irregular
+		home = 1471
+	}
+	regiment = {
+		name = "5th Regiment of Cavalry"
+		type = cavalry
+		home = 1471
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 1477
+	regiment = {
+		name = "6th Regiment of Militia Guard"
+		type = irregular
+		home = 1472
+	}
+	regiment = {
+		name = "7th Regiment of Cavalry"
+		type = cavalry
+		home = 1474
+	}
+	regiment = {
+		name = "8th Regiment of Militia Guard"
+		type = irregular
+		home = 1474
+	}
+	regiment = {
+		name = "9th Regiment of Militia Guard"
+		type = irregular
+		home = 1476
+	}
+	regiment = {
+		name = "10th Regiment of Militia Guard"
+		type = irregular
+		home = 1477
+	}
+	regiment = {
+		name = "11th Regiment of Cavalry"
+		type = cavalry
+		home = 1477
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 1482
+	regiment = {
+		name = "12th Regiment of Militia Guard"
+		type = irregular
+		home = 1482
+	}
+	regiment = {
+		name = "13th Regiment of Militia Guard"
+		type = irregular
+		home = 1483
+	}
+	regiment = {
+		name = "14th Regiment of Militia Guard"
+		type = irregular
+		home = 1483
+	}
+	regiment = {
+		name = "15th Regiment of Cavalry"
+		type = cavalry
+		home = 1484
+	}
+	regiment = {
+		name = "16th Regiment of Militia Guard"
+		type = irregular
+		home = 1486
+	}
+	regiment = {
+		name = "17th Regiment of Militia Guard"
+		type = irregular
+		home = 1486
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 1490
+	regiment = {
+		name = "18th Regiment of Militia Guard"
+		type = irregular
+		home = 1490
+	}
+	regiment = {
+		name = "19th Regiment of Militia Guard"
+		type = irregular
+		home = 1492
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 1493
+	regiment = {
+		name = "20th Regiment of Militia Guard"
+		type = irregular
+		home = 1493
+	}
+	regiment = {
+		name = "21st Regiment of Cavalry"
+		type = cavalry
+		home = 1493
+	}
+	regiment = {
+		name = "22nd Regiment of Cavalry"
+		type = cavalry
+		home = 1493
+	}
+	regiment = {
+		name = "23rd Regiment of Cavalry"
+		type = cavalry
+		home = 1494
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 1495
+	regiment = {
+		name = "24th Regiment of Cavalry"
+		type = cavalry
+		home = 1495
+	}
+}
+
+army = {
+	name = "7th Army"
+	location = 1508
+	regiment = {
+		name = "25th Regiment of Militia Guard"
+		type = irregular
+		home = 1508
+	}
+	regiment = {
+		name = "26th Regiment of Militia Guard"
+		type = irregular
+		home = 1509
+	}
+	regiment = {
+		name = "27th Regiment of Militia Guard"
+		type = irregular
+		home = 1512
+	}
+	regiment = {
+		name = "28th Regiment of Militia Guard"
+		type = irregular
+		home = 1514
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 1510
+	regiment = {
+		name = "29th Regiment of Cavalry"
+		type = cavalry
+		home = 1510
+	}
+	regiment = {
+		name = "30th Regiment of Militia Guard"
+		type = irregular
+		home = 1513
+	}
+	regiment = {
+		name = "31st Regiment of Militia Guard"
+		type = irregular
+		home = 1515
+	}
+}
+
+army = {
+	name = "9th Army"
+	location = 1522
+	regiment = {
+		name = "32nd Regiment of Militia Guard"
+		type = irregular
+		home = 1518
+	}
+	regiment = {
+		name = "33rd Regiment of Militia Guard"
+		type = irregular
+		home = 1522
+	}
+}
+
+army = {
+	name = "10th Army"
+	location = 1519
+	regiment = {
+		name = "34th Regiment of Cavalry"
+		type = cavalry
+		home = 1520
+	}
+	regiment = {
+		name = "35th Regiment of Militia Guard"
+		type = irregular
+		home = 1523
+	}
+}
+
+army = {
+	name = "11th Army"
+	location = 1524
+	regiment = {
+		name = "36th Regiment of Cavalry"
+		type = cavalry
+		home = 1524
+	}
+	regiment = {
+		name = "37th Regiment of Militia Guard"
+		type = irregular
+		home = 1525
+	}
+}
+
+army = {
+	name = "12th Army"
+	location = 1527
+	regiment = {
+		name = "38th Regiment of Militia Guard"
+		type = irregular
+		home = 1527
+	}
+	regiment = {
+		name = "39th Regiment of Cavalry"
+		type = cavalry
+		home = 1530
+	}
+}
+
+army = {
+	name = "13th Army"
+	location = 1540
+	regiment = {
+		name = "40th Regiment of Militia Guard"
+		type = irregular
+		home = 1536
+	}
+	regiment = {
+		name = "41st Regiment of Cavalry"
+		type = cavalry
+		home = 1540
+	}
+	regiment = {
+		name = "42nd Regiment of Militia Guard"
+		type = irregular
+		home = 1540
+	}
+	regiment = {
+		name = "43rd Regiment of Cavalry"
+		type = cavalry
+		home = 1540
+	}
+	regiment = {
+		name = "44th Regiment of Militia Guard"
+		type = irregular
+		home = 1540
+	}
+	regiment = {
+		name = "45th Regiment of Militia Guard"
+		type = irregular
+		home = 1540
+	}
+	regiment = {
+		name = "46th Regiment of Militia Guard"
+		type = irregular
+		home = 1540
+	}
+	regiment = {
+		name = "47th Regiment of Militia Guard"
+		type = irregular
+		home = 1541
+	}
+	regiment = {
+		name = "48th Regiment of Militia Guard"
+		type = irregular
+		home = 1541
+	}
+	regiment = {
+		name = "49th Regiment of Militia Guard"
+		type = irregular
+		home = 1541
+	}
+	regiment = {
+		name = "50th Regiment of Militia Guard"
+		type = irregular
+		home = 1541
+	}
+	regiment = {
+		name = "51st Regiment of Cavalry"
+		type = cavalry
+		home = 1541
+	}
+	regiment = {
+		name = "52nd Regiment of Militia Guard"
+		type = irregular
+		home = 1541
+	}
+	regiment = {
+		name = "53rd Regiment of Cavalry"
+		type = cavalry
+		home = 1542
+	}
+	regiment = {
+		name = "54th Regiment of Militia Guard"
+		type = irregular
+		home = 1543
+	}
+	regiment = {
+		name = "55th Regiment of Cavalry"
+		type = cavalry
+		home = 1543
+	}
+}
+
+army = {
+	name = "14th Army"
+	location = 2221
+	regiment = {
+		name = "56th Regiment of Cavalry"
+		type = cavalry
+		home = 1537
+	}
+	regiment = {
+		name = "57th Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "58th Regiment of Cavalry"
+		type = cavalry
+		home = 1537
+	}
+	regiment = {
+		name = "59th Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "60th Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "61st Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "62nd Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "63rd Regiment of Cavalry"
+		type = cavalry
+		home = 1537
+	}
+	regiment = {
+		name = "64th Regiment of Militia Guard"
+		type = irregular
+		home = 1537
+	}
+	regiment = {
+		name = "65th Regiment of Cavalry"
+		type = cavalry
+		home = 1539
+	}
+	regiment = {
+		name = "66th Regiment of Militia Guard"
+		type = irregular
+		home = 1539
+	}
+	regiment = {
+		name = "67th Regiment of Cavalry"
+		type = cavalry
+		home = 1539
+	}
+	regiment = {
+		name = "68th Regiment of Cavalry"
+		type = cavalry
+		home = 1544
+	}
+	regiment = {
+		name = "69th Regiment of Cavalry"
+		type = cavalry
+		home = 1544
+	}
+	regiment = {
+		name = "70th Regiment of Militia Guard"
+		type = irregular
+		home = 1544
+	}
+	regiment = {
+		name = "71st Regiment of Militia Guard"
+		type = irregular
+		home = 1544
+	}
+	regiment = {
+		name = "72nd Regiment of Cavalry"
+		type = cavalry
+		home = 2221
+	}
+	regiment = {
+		name = "73rd Regiment of Militia Guard"
+		type = irregular
+		home = 2221
+	}
+	regiment = {
+		name = "74th Regiment of Cavalry"
+		type = cavalry
+		home = 2221
+	}
+	regiment = {
+		name = "75th Regiment of Cavalry"
+		type = cavalry
+		home = 2221
+	}
+}
+
+army = {
+	name = "15th Army"
+	location = 1545
+	regiment = {
+		name = "76th Regiment of Militia Guard"
+		type = irregular
+		home = 1545
+	}
+	regiment = {
+		name = "77th Regiment of Militia Guard"
+		type = irregular
+		home = 1546
+	}
+	regiment = {
+		name = "78th Regiment of Militia Guard"
+		type = irregular
+		home = 1549
+	}
+	regiment = {
+		name = "79th Regiment of Cavalry"
+		type = cavalry
+		home = 1551
+	}
+}
+
+army = {
+	name = "16th Army"
+	location = 1547
+	regiment = {
+		name = "80th Regiment of Cavalry"
+		type = cavalry
+		home = 1547
+	}
+	regiment = {
+		name = "81st Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "82nd Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "83rd Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "84th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "85th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "86th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "87th Regiment of Cavalry"
+		type = cavalry
+		home = 1547
+	}
+	regiment = {
+		name = "88th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "89th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "90th Regiment of Militia Guard"
+		type = irregular
+		home = 1547
+	}
+	regiment = {
+		name = "91st Regiment of Militia Guard"
+		type = irregular
+		home = 1550
+	}
+	regiment = {
+		name = "92nd Regiment of Militia Guard"
+		type = irregular
+		home = 1550
+	}
+	regiment = {
+		name = "93rd Regiment of Militia Guard"
+		type = irregular
+		home = 1550
+	}
+	regiment = {
+		name = "94th Regiment of Militia Guard"
+		type = irregular
+		home = 1550
+	}
+	regiment = {
+		name = "95th Regiment of Militia Guard"
+		type = irregular
+		home = 1550
+	}
+}
+
+army = {
+	name = "17th Army"
+	location = 1559
+	regiment = {
+		name = "96th Regiment of Militia Guard"
+		type = irregular
+		home = 1562
+	}
+	regiment = {
+		name = "97th Regiment of Cavalry"
+		type = cavalry
+		home = 2062
+	}
+}
+
+army = {
+	name = "18th Army"
+	location = 1563
+	regiment = {
+		name = "98th Regiment of Militia Guard"
+		type = irregular
+		home = 1563
+	}
+	regiment = {
+		name = "99th Regiment of Cavalry"
+		type = cavalry
+		home = 1568
+	}
+	regiment = {
+		name = "100th Regiment of Cavalry"
+		type = cavalry
+		home = 1571
+	}
+	regiment = {
+		name = "101st Regiment of Cavalry"
+		type = cavalry
+		home = 1571
+	}
+}
+
+army = {
+	name = "19th Army"
+	location = 1565
+	regiment = {
+		name = "102nd Regiment of Militia Guard"
+		type = irregular
+		home = 1567
+	}
+}
+
+army = {
+	name = "20th Army"
+	location = 1572
+	regiment = {
+		name = "103rd Regiment of Militia Guard"
+		type = irregular
+		home = 1572
+	}
+	regiment = {
+		name = "104th Regiment of Militia Guard"
+		type = irregular
+		home = 1573
+	}
+	regiment = {
+		name = "105th Regiment of Cavalry"
+		type = cavalry
+		home = 1574
+	}
+	regiment = {
+		name = "106th Regiment of Militia Guard"
+		type = irregular
+		home = 1575
+	}
+	regiment = {
+		name = "107th Regiment of Militia Guard"
+		type = irregular
+		home = 1575
+	}
+}
+
+army = {
+	name = "21st Army"
+	location = 1604
+	regiment = {
+		name = "108th Regiment of Militia Guard"
+		type = irregular
+		home = 1604
+	}
+	regiment = {
+		name = "109th Regiment of Militia Guard"
+		type = irregular
+		home = 1608
+	}
+	regiment = {
+		name = "110th Regiment of Cavalry"
+		type = cavalry
+		home = 1609
+	}
+}
+
+army = {
+	name = "22nd Army"
+	location = 1610
+	regiment = {
+		name = "111th Regiment of Militia Guard"
+		type = irregular
+		home = 1607
+	}
+	regiment = {
+		name = "112th Regiment of Militia Guard"
+		type = irregular
+		home = 1610
+	}
+}
+
+army = {
+	name = "23rd Army"
+	location = 1612
+	regiment = {
+		name = "113th Regiment of Militia Guard"
+		type = irregular
+		home = 1612
+	}
+	regiment = {
+		name = "114th Regiment of Militia Guard"
+		type = irregular
+		home = 1612
+	}
+	regiment = {
+		name = "115th Regiment of Militia Guard"
+		type = irregular
+		home = 1612
+	}
+}
+
+army = {
+	name = "24th Army"
+	location = 1616
+	regiment = {
+		name = "116th Regiment of Cavalry"
+		type = cavalry
+		home = 1616
+	}
+	regiment = {
+		name = "117th Regiment of Cavalry"
+		type = cavalry
+		home = 1616
+	}
+	regiment = {
+		name = "118th Regiment of Militia Guard"
+		type = irregular
+		home = 1616
+	}
+	regiment = {
+		name = "119th Regiment of Militia Guard"
+		type = irregular
+		home = 1616
+	}
+	regiment = {
+		name = "120th Regiment of Militia Guard"
+		type = irregular
+		home = 1616
+	}
+	regiment = {
+		name = "121st Regiment of Militia Guard"
+		type = irregular
+		home = 1616
+	}
+	regiment = {
+		name = "122nd Regiment of Militia Guard"
+		type = irregular
+		home = 1616
+	}
+}
+
+army = {
+	name = "25th Army"
+	location = 2681
+	regiment = {
+		name = "123rd Regiment of Militia Guard"
+		type = irregular
+		home = 2562
+	}
+	regiment = {
+		name = "124th Regiment of Militia Guard"
+		type = irregular
+		home = 2681
+	}
+	regiment = {
+		name = "125th Regiment of Militia Guard"
+		type = irregular
+		home = 2681
+	}
+	regiment = {
+		name = "126th Regiment of Militia Guard"
+		type = irregular
+		home = 2681
+	}
+}
+
+leader = {
+	name = "Guan Shangzhi"
+	type = land
+	personality = daring
+	background = cursed_luck
+}
+
+leader = {
+	name = "Songgotu Kang'an"
+	type = land
+	personality = spineless
+	background = artillerist
+}
+
+leader = {
+	name = "Deng Xiangying"
+	type = land
+	personality = shirker
+	background = corrupt
+}
+
+leader = {
+	name = "Guan Kang'an"
+	type = land
+	personality = unruly
+	background = immoral
+}
+
+leader = {
+	name = "Ma Kang'an"
+	type = land
+	personality = vainglorious
+	background = elderly
+}
+
+leader = {
+	name = "Songgotu Linge"
+	type = land
+	personality = brilliant
+	background = innovative_tactician
+}
+
+leader = {
+	name = "Sonin Xingde"
+	type = land
+	personality = aggressive
+	background = school_of_defense
+}
+
+leader = {
+	name = "Changlin Xiangying"
+	type = land
+	personality = polite
+	background = corrupt
+}
+
+leader = {
+	name = "Changlin Linge"
+	type = sea
+	personality = arrogant
+	background = politician
+}
+
+leader = {
+	name = "Songgotu Zhanshan"
+	type = sea
+	personality = craven
+	background = school_of_the_bayonet
+}
+
+leader = {
+	name = "Mingzhu Shangzhi"
+	type = sea
+	personality = wrathful
+	background = politician
+}
+
+leader = {
+	name = "Hesehn Shangzhi"
+	type = sea
+	personality = meticulous
+	background = spoiled
+}
+

@@ -1,5 +1,5 @@
-owner = ENL
-controller = ENL
+owner = SCO
+controller = SCO
 trade_goods = tobacco
 life_rating = 35
 colonial = 2

@@ -1,0 +1,198 @@
+army = {
+	name = "1st Army"
+	location = 2264
+	regiment = {
+		name = "1st Regiment of Cuirassier"
+		type = cuirassier
+		home = 2264
+	}
+	regiment = {
+		name = "2nd Regiment of Artillery"
+		type = artillery
+		home = 2267
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2268
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 2268
+	}
+	regiment = {
+		name = "4th Regiment of Cuirassier"
+		type = cuirassier
+		home = 2272
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 2272
+	}
+	regiment = {
+		name = "6th Regiment of Infantry"
+		type = infantry
+		home = 2272
+	}
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 2272
+	}
+	regiment = {
+		name = "8th Regiment of Artillery"
+		type = artillery
+		home = 2273
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 2269
+	regiment = {
+		name = "9th Regiment of Artillery"
+		type = artillery
+		home = 2269
+	}
+	regiment = {
+		name = "10th Regiment of Infantry"
+		type = infantry
+		home = 2276
+	}
+	regiment = {
+		name = "11th Regiment of Artillery"
+		type = artillery
+		home = 2276
+	}
+	regiment = {
+		name = "12th Regiment of Infantry"
+		type = infantry
+		home = 2276
+	}
+}
+
+leader = {
+	name = "Victor Rosato"
+	type = land
+	personality = brutish
+	background = cavalry_school
+}
+
+leader = {
+	name = "Nichola Ricci"
+	type = land
+	personality = bold
+	background = natural_born_leader
+}
+
+leader = {
+	name = "Riccardo Napolitano"
+	type = land
+	personality = mediocre
+	background = madman
+}
+
+leader = {
+	name = "Matteo Damico"
+	type = sea
+	personality = active_p
+	background = old_school
+}
+
+leader = {
+	name = "Angelo Napolitano"
+	type = sea
+	personality = gallant
+	background = immoral
+}
+
+leader = {
+	name = "Angelo Russoso"
+	type = sea
+	personality = gutsy
+	background = butcher
+}
+
+leader = {
+	name = "Antonio Ferrara"
+	type = sea
+	personality = expert
+	background = cursed_luck
+}
+
+navy = {
+	name = "New Fleet"
+	location = 2264
+	ship = {
+		name = "NRS Roberto"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Nichola"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Bellini"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Santoro"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Marino"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Lorenzo"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Oliveto"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Bellini"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Monti"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Ricci"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Francesco"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Paolo"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Ferri"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Giuseppe"
+		type = manowar
+	}
+
+}

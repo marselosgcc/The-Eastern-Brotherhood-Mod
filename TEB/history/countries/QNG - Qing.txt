@@ -75,3 +75,4 @@ qing_grain = yes
 
 
 
+oob = "QNG_oob.txt"

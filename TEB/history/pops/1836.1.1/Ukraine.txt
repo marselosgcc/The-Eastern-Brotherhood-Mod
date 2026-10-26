@@ -503,7 +503,7 @@
 	serfs = {
 		culture = gypsy
 		religion = orthodox
-		size = 1000
+		size = 21000
 	}
 
 	aristocrats = {
@@ -533,7 +533,7 @@
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 3250
+		size = 23250
 	}
 
 	soldiers = {
@@ -637,13 +637,13 @@
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 2100
+		size = 22100
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = orthodox
-		size = 450
+		size = 9450
 	}
 
 	serfs = {
@@ -1032,6 +1032,19 @@
 		religion = orthodox
 		size = 675
 	}
+	
+	serfs = {
+		culture = galicja
+		religion = orthodox
+		size = 20000
+	}
+	
+	farmers = {
+		culture = galicja
+		religion = orthodox
+		size = 5000
+	}
+
 
 	bureaucrats = {
 		culture = russian
@@ -1220,9 +1233,8 @@
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 10375
+		size = 40375
 	}
-
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
@@ -1336,7 +1348,7 @@
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 3600
+		size = 103600
 	}
 
 	soldiers = {
@@ -1502,7 +1514,7 @@
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 150
+		size = 10050
 	}
 	
 	aristocrats = {
@@ -1736,6 +1748,19 @@
 		religion = jewish
 		size = 3000
 	}
+	
+	serfs = {
+		culture = galicja
+		religion = orthodox
+		size = 30000
+	}
+	
+	farmers = {
+		culture = galicja
+		religion = orthodox
+		size = 5000
+	}
+
 
 	soldiers = {
 		culture = ashkenazi
@@ -1804,6 +1829,19 @@
 		religion = orthodox
 		size = 100
 	}
+	
+	serfs = {
+		culture = galicja
+		religion = orthodox
+		size = 40000
+	}
+	
+	farmers = {
+		culture = galicja
+		religion = orthodox
+		size = 5000
+	}
+
 
 	clergymen = {
 		culture = ashkenazi

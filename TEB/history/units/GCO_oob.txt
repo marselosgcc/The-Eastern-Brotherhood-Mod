@@ -1,0 +1,134 @@
+army = {
+	name = "1st Army"
+	location = 2247
+	regiment = {
+		name = "1st Regiment of Infantry"
+		type = infantry
+		home = 2250
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2256
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 2256
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 2270
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 2270
+	}
+	regiment = {
+		name = "4th Regiment of Infantry"
+		type = infantry
+		home = 2270
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 2271
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 2275
+	regiment = {
+		name = "6th Regiment of Infantry"
+		type = infantry
+		home = 2275
+	}
+	regiment = {
+		name = "7th Regiment of Infantry"
+		type = infantry
+		home = 2277
+	}
+	regiment = {
+		name = "8th Regiment of Cuirassier"
+		type = cuirassier
+		home = 2277
+	}
+	regiment = {
+		name = "9th Regiment of Cuirassier"
+		type = cuirassier
+		home = 2277
+	}
+	regiment = {
+		name = "10th Regiment of Artillery"
+		type = artillery
+		home = 2277
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 2279
+	regiment = {
+		name = "11th Regiment of Artillery"
+		type = artillery
+		home = 2279
+	}
+	regiment = {
+		name = "12th Regiment of Artillery"
+		type = artillery
+		home = 2283
+	}
+}
+
+leader = {
+	name = "Francisco Jos Herrn"
+	type = land
+	personality = resourceful
+	background = sycophant
+}
+
+leader = {
+	name = "Gabriel Castro"
+	type = land
+	personality = vainglorious
+	background = spoiled
+}
+
+leader = {
+	name = "Francisco Jos Cordero"
+	type = land
+	personality = spirited
+	background = yesman
+}
+
+leader = {
+	name = "Jos Manuel de Veintemilla"
+	type = land
+	personality = strange
+	background = toady
+}
+
+leader = {
+	name = "Guillermo Gutirrez"
+	type = land
+	personality = stalwart
+	background = professor
+}
+
+leader = {
+	name = "Gabriel de Obalda"
+	type = sea
+	personality = lackluster
+	background = poet
+}
+
+leader = {
+	name = "Ezequiel Zalda"
+	type = sea
+	personality = brilliant
+	background = amateur
+}
+

@@ -1,79 +1,507 @@
-#Sphere of Influence
-#GPs
-ENL = { value = 200 }
-SWE = { value = 150 }
-AUS = { value = 100 }
-RUS = { value = 10 }
-LOR = { value = -10 }
-FRA = { value = 150 }
-POL = { value = 100 }
-WES = {
-	value = 200
-	level = 5
-	influence_value = 25
+army = {
+	name = "1st Army"
+	location = 375
+	regiment = {
+		name = "1st Regiment of Artillery"
+		type = artillery
+		home = 375
+	}
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 375
+	}
+	regiment = {
+		name = "3rd Regiment of Guard"
+		type = guard
+		home = 375
+	}
+	regiment = {
+		name = "4th Regiment of Dragoon"
+		type = dragoon
+		home = 375
+	}
+	regiment = {
+		name = "5th Regiment of Artillery"
+		type = artillery
+		home = 376
+	}
+	regiment = {
+		name = "6th Regiment of Artillery"
+		type = artillery
+		home = 377
+	}
+	regiment = {
+		name = "7th Regiment of Infantry"
+		type = infantry
+		home = 382
+	}
 }
-OLD = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+army = {
+	name = "2nd Army"
+	location = 379
+	regiment = {
+		name = "8th Regiment of Guard"
+		type = guard
+		home = 378
+	}
+	regiment = {
+		name = "9th Regiment of Infantry"
+		type = infantry
+		home = 379
+	}
+	regiment = {
+		name = "10th Regiment of Infantry"
+		type = infantry
+		home = 380
+	}
+	regiment = {
+		name = "11th Regiment of Guard"
+		type = guard
+		home = 381
+	}
 }
-BRA = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+army = {
+	name = "3rd Army"
+	location = 385
+	regiment = {
+		name = "12th Regiment of Artillery"
+		type = artillery
+		home = 383
+	}
+	regiment = {
+		name = "13th Regiment of Artillery"
+		type = artillery
+		home = 384
+	}
+	regiment = {
+		name = "14th Regiment of Artillery"
+		type = artillery
+		home = 384
+	}
+	regiment = {
+		name = "15th Regiment of Artillery"
+		type = artillery
+		home = 384
+	}
+	regiment = {
+		name = "16th Regiment of Artillery"
+		type = artillery
+		home = 385
+	}
+	regiment = {
+		name = "17th Regiment of Infantry"
+		type = infantry
+		home = 386
+	}
 }
-BRE = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+army = {
+	name = "4th Army"
+	location = 387
+	regiment = {
+		name = "18th Regiment of Infantry"
+		type = infantry
+		home = 387
+	}
+	regiment = {
+		name = "19th Regiment of Artillery"
+		type = artillery
+		home = 387
+	}
+	regiment = {
+		name = "20th Regiment of Infantry"
+		type = infantry
+		home = 388
+	}
+	regiment = {
+		name = "21st Regiment of Infantry"
+		type = infantry
+		home = 389
+	}
+	regiment = {
+		name = "22nd Regiment of Artillery"
+		type = artillery
+		home = 390
+	}
+	regiment = {
+		name = "23rd Regiment of Infantry"
+		type = infantry
+		home = 391
+	}
 }
-HAM = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+army = {
+	name = "5th Army"
+	location = 400
+	regiment = {
+		name = "24th Regiment of Infantry"
+		type = infantry
+		home = 400
+	}
+	regiment = {
+		name = "25th Regiment of Dragoon"
+		type = dragoon
+		home = 400
+	}
+	regiment = {
+		name = "26th Regiment of Artillery"
+		type = artillery
+		home = 400
+	}
+	regiment = {
+		name = "27th Regiment of Guard"
+		type = guard
+		home = 400
+	}
+	regiment = {
+		name = "28th Regiment of Guard"
+		type = guard
+		home = 400
+	}
 }
-BAV = {
-	value = 200
-	level = 3
-	influence_value = 75
+
+army = {
+	name = "6th Army"
+	location = 577
+	regiment = {
+		name = "29th Regiment of Artillery"
+		type = artillery
+		home = 577
+	}
 }
-BAD = {
-	value = 200
-	level = 3
-	influence_value = 45
+
+army = {
+	name = "7th Army"
+	location = 1321
+	regiment = {
+		name = "30th Regiment of Dragoon"
+		type = dragoon
+		home = 1321
+	}
 }
-ULM = {
-	value = 200
-	level = 3
-	influence_value = 10
+
+army = {
+	name = "8th Army"
+	location = 1384
+	regiment = {
+		name = "31st Regiment of Artillery"
+		type = artillery
+		home = 1384
+	}
 }
-HES = {
-	value = 200
-	level = 3
-	influence_value = 75
+
+army = {
+	name = "9th Army"
+	location = 2406
+	regiment = {
+		name = "32nd Regiment of Guard"
+		type = guard
+		home = 2406
+	}
 }
-ANH = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+leader = {
+	name = "Joost von der Capellen"
+	type = land
+	personality = gutsy
+	background = innovative_tactician
 }
-FRM = {
-	value = 200
-	level = 3
-	influence_value = 10
+
+leader = {
+	name = "Roeland Coehoorn"
+	type = land
+	personality = hellbent
+	background = warmonger
 }
-RHI = {
-	value = 200
-	level = 3
-	influence_value = 10
+
+leader = {
+	name = "Gaspar von Walbeeck"
+	type = land
+	personality = earnest
+	background = natural_born_leader
 }
-INO = {
-	value = 200
-	level = 5
-	influence_value = 75
+
+leader = {
+	name = "Christiaan von Troyen"
+	type = land
+	personality = romantic
+	background = megalomaniac
 }
-BAH = {
-	value = 90
-	level = 2
-	influence_value = 75
+
+leader = {
+	name = "Merkus Staal"
+	type = land
+	personality = disorderly
+	background = unqualified
+}
+
+leader = {
+	name = "Kasper von Huchtenbroek"
+	type = land
+	personality = meticulous
+	background = butcher
+}
+
+leader = {
+	name = "Elias Buyskes"
+	type = land
+	personality = inept
+	background = debutante
+}
+
+leader = {
+	name = "Christoffel Nachtegaal"
+	type = land
+	personality = sharp
+	background = war_college
+}
+
+leader = {
+	name = "Gerard von Dambenoy"
+	type = land
+	personality = coward
+	background = immoral
+}
+
+leader = {
+	name = "Adolf Rijk"
+	type = sea
+	personality = meticulous
+	background = warmonger
+}
+
+leader = {
+	name = "Lodewijk von Brederode"
+	type = sea
+	personality = unsound
+	background = adventurer
+}
+
+leader = {
+	name = "Erwin von Brederode"
+	type = sea
+	personality = romantic
+	background = bootlicker
+}
+
+leader = {
+	name = "Andreas Coops"
+	type = sea
+	personality = imperious
+	background = armchair_general
+}
+
+leader = {
+	name = "Lodewijk von Oranje-Nassau"
+	type = sea
+	personality = scared
+	background = butcher
+}
+
+navy = {
+	name = "New Fleet"
+	location = 375
+	ship = {
+		name = "HMS Middelburg"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Amsterdam"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Amsterdam"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Utrecht"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Amsterdam"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Utrecht"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Hasselt"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Kleves"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Groningen"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Amsterdam"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Assen"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Middelburg"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ghat"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ghat"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Bruges"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Maastricht"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Amsterdam"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ghent"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ghat"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Assen"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Hasselt"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ghent"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Kleves"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Rotterdam"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Groningen"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Assen"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Eindhoven"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Antwerp"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Utrecht"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Bruges"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Bruges"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Ghat"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Ghent"
+		type = steam_transport
+	}
+
+	ship = {
+		name = "HMS Eindhoven"
+		type = steam_transport
+	}
+
+	ship = {
+		name = "HMS Utrecht"
+		type = steam_transport
+	}
+
+	ship = {
+		name = "HMS Arnhem"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Eindhoven"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Hasselt"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Eindhoven"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Leeuwarden"
+		type = commerce_raider
+	}
+
 }

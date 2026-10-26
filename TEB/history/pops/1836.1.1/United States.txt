@@ -4159,25 +4159,43 @@
 	clergymen = {
 		culture = jugmoravian
 		religion = catholic
-		size = 75
+		size = 1075
+	}
+	
+	bureaucrats = {
+		culture = jugmoravian
+		religion = catholic
+		size = 1400
 	}
 
 	artisans = {
 		culture = jugmoravian
 		religion = catholic
-		size = 200
+		size = 1200
 	}
 
 	soldiers = {
 		culture = jugmoravian
 		religion = protestant
-		size = 50
+		size = 1050
 	}
 
 	farmers = {
 		culture = jugmoravian
 		religion = catholic
 		size = 3675
+	}
+
+	slaves = {
+		culture = afro_slavic
+		religion = protestant
+		size = 4000
+	}
+
+	slaves = {
+		culture = afro_slavic
+		religion = catholic
+		size = 3000
 	}
 }
 #Fayetteville (16000/4000 POPS)
@@ -4204,6 +4222,18 @@
 		culture = jugmoravian
 		religion = catholic
 		size = 3675
+	}
+
+	slaves = {
+		culture = afro_slavic
+		religion = protestant
+		size = 15000
+	}
+
+	slaves = {
+		culture = afro_slavic
+		religion = catholic
+		size = 10000
 	}
 }
 #Missouri Region (365000)
@@ -7405,6 +7435,12 @@
 		culture = jugmoravian
 		religion = catholic
 		size = 20050
+	}
+	
+	farmers = {
+		culture = jugmoravian
+		religion = orthodox
+		size = 50000
 	}
 
 	clergymen = {

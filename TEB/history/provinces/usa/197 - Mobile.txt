@@ -1,4 +1,5 @@
 owner = JDU
+add_core = KNG
 controller = JDU
 add_core = JDU
 add_core = ARK

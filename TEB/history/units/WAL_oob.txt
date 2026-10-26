@@ -1,0 +1,76 @@
+army = {
+	name = "1st Army"
+	location = 664
+	regiment = {
+		name = "1st Regiment of Guard"
+		type = guard
+		home = 664
+	}
+	regiment = {
+		name = "2nd Regiment of Cuirassier"
+		type = cuirassier
+		home = 665
+	}
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 666
+	}
+	regiment = {
+		name = "4th Regiment of Cuirassier"
+		type = cuirassier
+		home = 667
+	}
+	regiment = {
+		name = "5th Regiment of Guard"
+		type = guard
+		home = 668
+	}
+	regiment = {
+		name = "6th Regiment of Guard"
+		type = guard
+		home = 669
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 674
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 674
+	}
+	regiment = {
+		name = "8th Regiment of Cuirassier"
+		type = cuirassier
+		home = 674
+	}
+	regiment = {
+		name = "9th Regiment of Guard"
+		type = guard
+		home = 675
+	}
+}
+
+leader = {
+	name = "Emanuel Dona"
+	type = land
+	personality = relentless
+	background = expert_raider
+}
+
+leader = {
+	name = "Ilie Culcer"
+	type = land
+	personality = confident
+	background = elderly
+}
+
+leader = {
+	name = "Andrei Ionescu"
+	type = land
+	personality = romantic
+	background = uncommonly_young
+}
+

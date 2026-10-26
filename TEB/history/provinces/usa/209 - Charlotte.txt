@@ -1,4 +1,5 @@
 owner = JAD
+add_core = KNG
 controller = JAD
 add_core = JAD
 trade_goods = tobacco

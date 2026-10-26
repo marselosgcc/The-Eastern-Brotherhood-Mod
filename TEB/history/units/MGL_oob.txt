@@ -1,0 +1,203 @@
+army = {
+	name = "1st Army"
+	location = 1002
+	regiment = {
+		name = "1st Regiment of Militia Guard"
+		type = irregular
+		home = 1002
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 1068
+	regiment = {
+		name = "2nd Regiment of Cavalry"
+		type = cavalry
+		home = 1068
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 1465
+	regiment = {
+		name = "3rd Regiment of Cavalry"
+		type = cavalry
+		home = 1465
+	}
+	regiment = {
+		name = "4th Regiment of Cavalry"
+		type = cavalry
+		home = 1465
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 1466
+	}
+	regiment = {
+		name = "6th Regiment of Artillery"
+		type = artillery
+		home = 1467
+	}
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 1467
+	}
+	regiment = {
+		name = "8th Regiment of Cavalry"
+		type = cavalry
+		home = 2207
+	}
+	regiment = {
+		name = "9th Regiment of Cavalry"
+		type = cavalry
+		home = 2207
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 1468
+	regiment = {
+		name = "10th Regiment of Militia Guard"
+		type = irregular
+		home = 1468
+	}
+	regiment = {
+		name = "11th Regiment of Militia Guard"
+		type = irregular
+		home = 1468
+	}
+	regiment = {
+		name = "12th Regiment of Infantry"
+		type = infantry
+		home = 1468
+	}
+	regiment = {
+		name = "13th Regiment of Cavalry"
+		type = cavalry
+		home = 2608
+	}
+	regiment = {
+		name = "14th Regiment of Infantry"
+		type = infantry
+		home = 2678
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 1491
+	regiment = {
+		name = "15th Regiment of Cavalry"
+		type = cavalry
+		home = 1491
+	}
+	regiment = {
+		name = "16th Regiment of Cavalry"
+		type = cavalry
+		home = 1491
+	}
+	regiment = {
+		name = "17th Regiment of Cavalry"
+		type = cavalry
+		home = 1491
+	}
+	regiment = {
+		name = "18th Regiment of Cavalry"
+		type = cavalry
+		home = 1491
+	}
+	regiment = {
+		name = "19th Regiment of Cavalry"
+		type = cavalry
+		home = 1491
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 1532
+	regiment = {
+		name = "20th Regiment of Infantry"
+		type = infantry
+		home = 1532
+	}
+	regiment = {
+		name = "21st Regiment of Cavalry"
+		type = cavalry
+		home = 1534
+	}
+	regiment = {
+		name = "22nd Regiment of Infantry"
+		type = infantry
+		home = 1534
+	}
+	regiment = {
+		name = "23rd Regiment of Cavalry"
+		type = cavalry
+		home = 1534
+	}
+	regiment = {
+		name = "24th Regiment of Infantry"
+		type = infantry
+		home = 1534
+	}
+	regiment = {
+		name = "25th Regiment of Artillery"
+		type = artillery
+		home = 1534
+	}
+	regiment = {
+		name = "26th Regiment of Cavalry"
+		type = cavalry
+		home = 1535
+	}
+	regiment = {
+		name = "27th Regiment of Cavalry"
+		type = cavalry
+		home = 1535
+	}
+	regiment = {
+		name = "28th Regiment of Cavalry"
+		type = cavalry
+		home = 1535
+	}
+	regiment = {
+		name = "29th Regiment of Cavalry"
+		type = cavalry
+		home = 1535
+	}
+}
+
+leader = {
+	name = "Badamdorj Genden"
+	type = land
+	personality = merciless
+	background = war_college
+}
+
+leader = {
+	name = "Kubilai Chagdarjav"
+	type = land
+	personality = gutsy
+	background = school_of_firepower
+}
+
+leader = {
+	name = "Peljidiin Tserendorj"
+	type = land
+	personality = stout
+	background = bureaucrat_speed
+}
+
+leader = {
+	name = "Kubilai Sukhbaatar"
+	type = land
+	personality = perverse
+	background = rising_star
+}
+

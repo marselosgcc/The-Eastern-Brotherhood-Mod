@@ -125,3 +125,4 @@ dragoon_activation = yes
 
 
 
+oob = "VNZ_oob.txt"

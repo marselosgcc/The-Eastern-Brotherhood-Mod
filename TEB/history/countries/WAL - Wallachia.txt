@@ -8,7 +8,7 @@ literacy = 0.25
 non_state_culture_literacy = 0.10
 civilized = yes
 prestige = 4
-
+oob = "WAL_oob.txt"
 # Political reforms
 slavery = yes_slavery
 upper_house_composition = appointed

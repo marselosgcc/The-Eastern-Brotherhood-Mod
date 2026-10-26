@@ -1,4 +1,5 @@
 owner = ARK
+add_core = KNG
 controller = ARK
 add_core = ARK
 trade_goods = coal

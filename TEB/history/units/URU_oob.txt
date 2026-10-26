@@ -1,0 +1,215 @@
+army = {
+	name = "1st Army"
+	location = 2344
+	regiment = {
+		name = "1st Regiment of Cavalry"
+		type = cavalry
+		home = 2344
+	}
+	regiment = {
+		name = "2nd Regiment of Artillery"
+		type = artillery
+		home = 2344
+	}
+	regiment = {
+		name = "3rd Regiment of Cavalry"
+		type = cavalry
+		home = 2345
+	}
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 2345
+	}
+	regiment = {
+		name = "5th Regiment of Guard"
+		type = guard
+		home = 2346
+	}
+	regiment = {
+		name = "6th Regiment of Artillery"
+		type = artillery
+		home = 2347
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2463
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 2463
+	}
+	regiment = {
+		name = "8th Regiment of Cuirassier"
+		type = cuirassier
+		home = 2463
+	}
+	regiment = {
+		name = "9th Regiment of Guard"
+		type = guard
+		home = 2464
+	}
+	regiment = {
+		name = "10th Regiment of Guard"
+		type = guard
+		home = 2464
+	}
+	regiment = {
+		name = "11th Regiment of Infantry"
+		type = infantry
+		home = 2465
+	}
+	regiment = {
+		name = "12th Regiment of Guard"
+		type = guard
+		home = 2466
+	}
+	regiment = {
+		name = "13th Regiment of Cavalry"
+		type = cavalry
+		home = 2467
+	}
+}
+
+leader = {
+	name = "Froiln Figueroa"
+	type = land
+	personality = stalwart
+	background = brownnoser
+}
+
+leader = {
+	name = "Bonifacio Fierro"
+	type = land
+	personality = wrathful
+	background = elderly
+}
+
+leader = {
+	name = "Ulises Zapata"
+	type = land
+	personality = craven
+	background = powerful_friends
+}
+
+leader = {
+	name = "Afonso Vargas"
+	type = land
+	personality = wrathful
+	background = immoral
+}
+
+leader = {
+	name = "Don Julian Vargas"
+	type = land
+	personality = inspiring
+	background = uncommonly_young
+}
+
+leader = {
+	name = "Natalicio da Costa"
+	type = land
+	personality = maladroit
+	background = disgraced
+}
+
+leader = {
+	name = "Gabriel Corrico"
+	type = sea
+	personality = competent
+	background = madman
+}
+
+leader = {
+	name = "Bartolo Toro"
+	type = sea
+	personality = confident
+	background = cavalry_school
+}
+
+navy = {
+	name = "New Fleet"
+	location = 2344
+	ship = {
+		name = "UFS Santos"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS cio"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Figueroa"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Laudencio"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Aur"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Buenaventura"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Aur"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS artu"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Peixoto"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Benjamin"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "UFS Gon"
+		type = frigate
+	}
+
+	ship = {
+		name = "UFS Primero"
+		type = frigate
+	}
+
+	ship = {
+		name = "UFS dio"
+		type = frigate
+	}
+
+	ship = {
+		name = "UFS Parana"
+		type = frigate
+	}
+
+	ship = {
+		name = "UFS Espias"
+		type = manowar
+	}
+
+	ship = {
+		name = "UFS Salustiano"
+		type = manowar
+	}
+
+}

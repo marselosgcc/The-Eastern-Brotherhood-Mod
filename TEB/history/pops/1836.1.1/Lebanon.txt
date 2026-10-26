@@ -29,7 +29,7 @@
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 27425
+		size = 7425
 	}
 
 	clergymen = {
@@ -113,7 +113,7 @@
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 33725
+		size = 58725
 	}
 }
 #Bayrut Region (260000)  #see Israel-Palestine.txt for balance of region
@@ -403,7 +403,7 @@
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 925
+		size = 19925
 	}
 
 	aristocrats = {

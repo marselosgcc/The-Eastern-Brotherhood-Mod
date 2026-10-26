@@ -1,0 +1,666 @@
+army = {
+	name = "Lebanon Army"
+	location = 913
+	regiment = {
+		name = "1st Regiment of Infantry"
+		type = infantry
+		home = 912
+	}
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 912
+	}
+	regiment = {
+		name = "3rd Regiment of Militia Guard"
+		type = irregular
+		home = 915
+	}
+}
+
+army = {
+	name = "Army of Syria"
+	location = 902
+	regiment = {
+		name = "4th Regiment of Infantry"
+		type = infantry
+		home = 902
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 902
+	}
+	regiment = {
+		name = "6th Regiment of Infantry"
+		type = infantry
+		home = 902
+	}
+	regiment = {
+		name = "7th Regiment of Infantry"
+		type = infantry
+		home = 903
+	}
+	regiment = {
+		name = "8th Regiment of Infantry"
+		type = infantry
+		home = 3284
+	}
+}
+
+army = {
+	name = "Army of Mesopotamia"
+	location = 926
+	regiment = {
+		name = "9th Regiment of Militia Guard"
+		type = irregular
+		home = 926
+	}
+	regiment = {
+		name = "10th Regiment of Militia Guard"
+		type = irregular
+		home = 926
+	}
+	regiment = {
+		name = "11th Regiment of Militia Guard"
+		type = irregular
+		home = 926
+	}
+	regiment = {
+		name = "12th Regiment of Militia Guard"
+		type = irregular
+		home = 926
+	}
+	regiment = {
+		name = "13th Regiment of Militia Guard"
+		type = irregular
+		home = 928
+	}
+}
+
+army = {
+	name = "Army of Palestine"
+	location = 917
+	regiment = {
+		name = "14th Regiment of Militia Guard"
+		type = irregular
+		home = 917
+	}
+	regiment = {
+		name = "15th Regiment of Militia Guard"
+		type = irregular
+		home = 909
+	}
+}
+
+army = {
+	name = "Kuwait Army"
+	location = 935
+	regiment = {
+		name = "16th Regiment of Militia Guard"
+		type = irregular
+		home = 935
+	}
+}
+
+army = {
+	name = "Army of Lower Egypt"
+	location = 1745
+	regiment = {
+		name = "17th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "18th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "19th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "20th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "21st Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "22nd Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "23rd Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "24th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "25th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "26th Regiment of Militia Guard"
+		type = irregular
+		home = 1745
+	}
+	regiment = {
+		name = "27th Regiment of Infantry"
+		type = infantry
+		home = 1751
+	}
+	regiment = {
+		name = "28th Regiment of Infantry"
+		type = infantry
+		home = 1751
+	}
+	regiment = {
+		name = "29th Regiment of Infantry"
+		type = infantry
+		home = 1751
+	}
+	regiment = {
+		name = "30th Regiment of Infantry"
+		type = infantry
+		home = 1751
+	}
+	regiment = {
+		name = "31st Regiment of Infantry"
+		type = infantry
+		home = 1750
+	}
+	regiment = {
+		name = "32nd Regiment of Infantry"
+		type = infantry
+		home = 1749
+	}
+	regiment = {
+		name = "33rd Regiment of Infantry"
+		type = infantry
+		home = 1746
+	}
+	regiment = {
+		name = "34th Regiment of Militia Guard"
+		type = irregular
+		home = 1747
+	}
+	regiment = {
+		name = "35th Regiment of Militia Guard"
+		type = irregular
+		home = 1748
+	}
+}
+
+army = {
+	name = "Army of Upper Egypt"
+	location = 1765
+	regiment = {
+		name = "36th Regiment of Infantry"
+		type = infantry
+		home = 1765
+	}
+	regiment = {
+		name = "37th Regiment of Militia Guard"
+		type = irregular
+		home = 1764
+	}
+	regiment = {
+		name = "38th Regiment of Militia Guard"
+		type = irregular
+		home = 1762
+	}
+}
+
+army = {
+	name = "Army of Arabia"
+	location = 1151
+	regiment = {
+		name = "39th Regiment of Militia Guard"
+		type = irregular
+		home = 1151
+	}
+	regiment = {
+		name = "40th Regiment of Militia Guard"
+		type = irregular
+		home = 1152
+	}
+	regiment = {
+		name = "41st Regiment of Militia Guard"
+		type = irregular
+		home = 1157
+	}
+	regiment = {
+		name = "42nd Regiment of Militia Guard"
+		type = irregular
+		home = 1153
+	}
+	regiment = {
+		name = "43rd Regiment of Militia Guard"
+		type = irregular
+		home = 1160
+	}
+	regiment = {
+		name = "44th Regiment of Militia Guard"
+		type = irregular
+		home = 1160
+	}
+	regiment = {
+		name = "45th Regiment of Militia Guard"
+		type = irregular
+		home = 1164
+	}
+	regiment = {
+		name = "46th Regiment of Militia Guard"
+		type = irregular
+		home = 1163
+	}
+	regiment = {
+		name = "47th Regiment of Militia Guard"
+		type = irregular
+		home = 1154
+	}
+	regiment = {
+		name = "48th Regiment of Militia Guard"
+		type = irregular
+		home = 1155
+	}
+	regiment = {
+		name = "49th Regiment of Militia Guard"
+		type = irregular
+		home = 1158
+	}
+}
+
+army = {
+	name = "Army of Sudan"
+	location = 1827
+	regiment = {
+		name = "50th Regiment of Militia Guard"
+		type = irregular
+		home = 1827
+	}
+	regiment = {
+		name = "51st Regiment of Militia Guard"
+		type = irregular
+		home = 1827
+	}
+	regiment = {
+		name = "52nd Regiment of Infantry"
+		type = infantry
+		home = 1830
+	}
+	regiment = {
+		name = "53rd Regiment of Infantry"
+		type = infantry
+		home = 1828
+	}
+	regiment = {
+		name = "54th Regiment of Militia Guard"
+		type = irregular
+		home = 1832
+	}
+	regiment = {
+		name = "55th Regiment of Militia Guard"
+		type = irregular
+		home = 1829
+	}
+	regiment = {
+		name = "56th Regiment of Militia Guard"
+		type = irregular
+		home = 1831
+	}
+}
+
+army = {
+	name = "Army of the Maghreb"
+	location = 1725
+	regiment = {
+		name = "57th Regiment of Militia Guard"
+		type = irregular
+		home = 1725
+	}
+	regiment = {
+		name = "58th Regiment of Militia Guard"
+		type = irregular
+		home = 1725
+	}
+	regiment = {
+		name = "59th Regiment of Militia Guard"
+		type = irregular
+		home = 1731
+	}
+	regiment = {
+		name = "60th Regiment of Infantry"
+		type = infantry
+		home = 1730
+	}
+	regiment = {
+		name = "61st Regiment of Infantry"
+		type = infantry
+		home = 1727
+	}
+	regiment = {
+		name = "62nd Regiment of Infantry"
+		type = infantry
+		home = 1733
+	}
+	regiment = {
+		name = "63rd Regiment of Infantry"
+		type = infantry
+		home = 1732
+	}
+	regiment = {
+		name = "64th Regiment of Infantry"
+		type = infantry
+		home = 1734
+	}
+	regiment = {
+		name = "65th Regiment of Militia Guard"
+		type = irregular
+		home = 1728
+	}
+	regiment = {
+		name = "66th Regiment of Militia Guard"
+		type = irregular
+		home = 1726
+	}
+	regiment = {
+		name = "67th Regiment of Militia Guard"
+		type = irregular
+		home = 1735
+	}
+}
+
+army = {
+	name = "Army of the Algeria Front"
+	location = 1708
+	regiment = {
+		name = "68th Regiment of Militia Guard"
+		type = irregular
+		home = 1708
+	}
+	regiment = {
+		name = "69th Regiment of Militia Guard"
+		type = irregular
+		home = 1708
+	}
+	regiment = {
+		name = "70th Regiment of Militia Guard"
+		type = irregular
+		home = 1710
+	}
+	regiment = {
+		name = "71st Regiment of Militia Guard"
+		type = irregular
+		home = 1709
+	}
+}
+
+army = {
+	name = "Red Sea Guard"
+	location = 1842
+	regiment = {
+		name = "72nd Regiment of Infantry"
+		type = infantry
+		home = 1842
+	}
+}
+
+army = {
+	name = "Darfur Outpost Army"
+	location = 1841
+	regiment = {
+		name = "73rd Regiment of Infantry"
+		type = infantry
+		home = 1841
+	}
+}
+
+army = {
+	name = "Yemen Border Guard"
+	location = 1180
+	regiment = {
+		name = "74th Regiment of Militia Guard"
+		type = irregular
+		home = 1180
+	}
+}
+
+army = {
+	name = "Asir Garrison"
+	location = 1179
+	regiment = {
+		name = "75th Regiment of Militia Guard"
+		type = irregular
+		home = 1179
+	}
+}
+leader = {
+	name = "Tuman Bey Khushqadam"
+	type = land
+	date = 1836.1.1
+	personality = aggressive
+	background = innovative_tactician
+	id = { type = 37500 id = 1 }
+}
+
+leader = {
+	name = "Qansuh al-Ghawri"
+	type = land
+	date = 1836.1.1
+	personality = active_p
+	background = generals_aide
+	id = { type = 37500 id = 2 }
+}
+
+leader = {
+	name = "Kurt Bey Inal"
+	type = land
+	date = 1836.1.1
+	personality = brash
+	background = cavalry_school
+	id = { type = 37500 id = 3 }
+}
+
+leader = {
+	name = "Yashbak Bilbay"
+	type = land
+	date = 1836.1.1
+	personality = cautious
+	background = school_of_defense
+	id = { type = 37500 id = 4 }
+}
+
+leader = {
+	name = "Ahmad Hamdi El-Masry"
+	type = land
+	date = 1836.1.1
+	personality = tactful
+	background = drillmaster
+	id = { type = 37500 id = 5 }
+}
+
+leader = {
+	name = "Mahmoud Sami El-Baroudi"
+	type = land
+	date = 1836.1.1
+	personality = soldierly
+	background = amateur
+	id = { type = 37500 id = 6 }
+}
+
+leader = {
+	name = "Omar Makram"
+	type = land
+	date = 1836.1.1
+	personality = earnest
+	background = bureaucrat_speed
+	id = { type = 37500 id = 7 }
+}
+
+leader = {
+	name = "Mustafa Kamel"
+	type = land
+	date = 1836.1.1
+	personality = competent
+	background = politician
+	id = { type = 37500 id = 8 }
+}
+
+leader = {
+	name = "Tahir Kourani"
+	type = land
+	date = 1836.1.1
+	personality = smart_p
+	background = engineer
+	id = { type = 37500 id = 9 }
+}
+
+leader = {
+	name = "Janbalat El-Sayed"
+	type = sea
+	date = 1836.1.1
+	personality = keen
+	background = cartographer
+	id = { type = 37500 id = 10 }
+}
+
+leader = {
+	name = "Aslan Barsbay"
+	type = sea
+	date = 1836.1.1
+	personality = calm
+	background = artillerist
+	id = { type = 37500 id = 11 }
+}
+
+leader = {
+	name = "Murad Abdel-Rahman"
+	type = sea
+	date = 1836.1.1
+	personality = polite
+	background = rising_star
+	id = { type = 37500 id = 12 }
+}
+
+navy = {
+	name = "New Fleet"
+	location = 1746
+	ship = {
+		name = "HMS Kerzedzh"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Asyut"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Homs"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Jaffa"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Alijiqwe"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Kufra"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Hegwtsire"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Batirbiy"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Jaghbub"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Shapsug"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Dzeghaschte"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Biylhosten"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Foqwe"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS Mecca"
+		type = manowar
+	}
+
+}
+
+navy = {
+	name = "New Fleet"
+	location = 935
+	ship = {
+		name = "HMS Blaneshu"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Zhaney"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Nerzan"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Abadzehs"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Foqwe"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Hegwtsire"
+		type = manowar
+	}
+
+}

@@ -1,0 +1,307 @@
+army = {
+	name = "1st Army"
+	location = 474
+	regiment = {
+		name = "1st Regiment of Artillery"
+		type = artillery
+		home = 474
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 477
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 482
+	}
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 483
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 492
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 493
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 494
+	}
+	regiment = {
+		name = "6th Regiment of Cavalry"
+		type = cavalry
+		home = 497
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 498
+	regiment = {
+		name = "7th Regiment of Infantry"
+		type = infantry
+		home = 498
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 503
+	regiment = {
+		name = "8th Regiment of Cavalry"
+		type = cavalry
+		home = 504
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 512
+	regiment = {
+		name = "9th Regiment of Infantry"
+		type = infantry
+		home = 509
+	}
+}
+
+army = {
+	name = "7th Army"
+	location = 513
+	regiment = {
+		name = "10th Regiment of Cavalry"
+		type = cavalry
+		home = 513
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 1455
+	regiment = {
+		name = "11th Regiment of Infantry"
+		type = infantry
+		home = 1455
+	}
+	regiment = {
+		name = "12th Regiment of Cavalry"
+		type = cavalry
+		home = 1456
+	}
+	regiment = {
+		name = "13th Regiment of Cavalry"
+		type = cavalry
+		home = 1457
+	}
+}
+
+army = {
+	name = "9th Army"
+	location = 1463
+	regiment = {
+		name = "14th Regiment of Infantry"
+		type = infantry
+		home = 1463
+	}
+	regiment = {
+		name = "15th Regiment of Artillery"
+		type = artillery
+		home = 1464
+	}
+}
+
+army = {
+	name = "10th Army"
+	location = 1687
+	regiment = {
+		name = "16th Regiment of Artillery"
+		type = artillery
+		home = 1687
+	}
+}
+
+leader = {
+	name = "Cristobal Hidalgo de Cisneros"
+	type = land
+	personality = arrogant
+	background = yesman
+}
+
+leader = {
+	name = "Claudio Weyler"
+	type = land
+	personality = unflinching
+	background = madman
+}
+
+leader = {
+	name = "Francisco Aguirre"
+	type = land
+	personality = ballsy
+	background = poet
+}
+
+leader = {
+	name = "Bernardo Miaja"
+	type = land
+	personality = active_p
+	background = school_of_firepower
+}
+
+leader = {
+	name = "Alfonso Cano"
+	type = land
+	personality = stouthearted
+	background = hated
+}
+
+leader = {
+	name = "Baldomero de Albornoz"
+	type = land
+	personality = merciless
+	background = uncommonly_young
+}
+
+leader = {
+	name = "Julio Aranda"
+	type = sea
+	personality = cautious
+	background = debutante
+}
+
+leader = {
+	name = "Gonzalo Pava"
+	type = sea
+	personality = irate
+	background = gifted_administrator
+}
+
+leader = {
+	name = "Juan Bautista Narvez"
+	type = sea
+	personality = reserved
+	background = poet
+}
+
+navy = {
+	name = "Phillipines Fleet"
+	location = 1455
+	ship = {
+		name = "HMS Gabino"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS s"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS de Orleans"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Cano"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Miguel"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Aranda"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Ignacio"
+		type = frigate
+	}
+
+}
+
+navy = {
+	name = "Spanish Fleet"
+	location = 492
+	ship = {
+		name = "HMS Alejandro"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Eduardo"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS rquez"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS �lvarez de Toledo"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Castellon"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Alcal"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Men"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS de la Fuente"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Zaragoza"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Weyler"
+		type = manowar
+	}
+
+	ship = {
+		name = "HMS rquez"
+		type = steam_transport
+	}
+
+	ship = {
+		name = "HMS Vicente"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Claudio"
+		type = commerce_raider
+	}
+
+	ship = {
+		name = "HMS Burgos"
+		type = commerce_raider
+	}
+
+}

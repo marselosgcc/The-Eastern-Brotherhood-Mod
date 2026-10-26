@@ -1,39 +1,291 @@
-#Sphere of Influence
-#GPs
-ENL = { value = 100 }
-SWE = { value = -30 }
-AUS = { value = 20 }
-RUS = { value = 200 }
-NET = { value = 90 }
-FRA = { value = 150 }
-LOR = { value = 90 }
-MOL = {
-	value = 200
-	level = 5
-	influence_value = 25
+army = {
+	name = "1st Army"
+	location = 685
+	regiment = {
+		name = "1st Regiment of Infantry"
+		type = infantry
+		home = 689
+	}
+	regiment = {
+		name = "2nd Regiment of Guard"
+		type = guard
+		home = 2584
+	}
+	regiment = {
+		name = "3rd Regiment of Dragoon"
+		type = dragoon
+		home = 2584
+	}
 }
-CRI = {
-	value = 200
-	level = 5
-	influence_value = 25
+
+army = {
+	name = "2nd Army"
+	location = 690
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 690
+	}
+	regiment = {
+		name = "5th Regiment of Guard"
+		type = guard
+		home = 690
+	}
 }
-KRA = {
-	value = 200
-	level = 5
-	influence_value = 75
+
+army = {
+	name = "3rd Army"
+	location = 692
+	regiment = {
+		name = "6th Regiment of Artillery"
+		type = artillery
+		home = 692
+	}
 }
-FRM = {
-	value = 200
-	level = 3
-	influence_value = 50
+
+army = {
+	name = "4th Army"
+	location = 695
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 693
+	}
+	regiment = {
+		name = "8th Regiment of Artillery"
+		type = artillery
+		home = 695
+	}
+	regiment = {
+		name = "9th Regiment of Artillery"
+		type = artillery
+		home = 695
+	}
+	regiment = {
+		name = "10th Regiment of Guard"
+		type = guard
+		home = 696
+	}
+	regiment = {
+		name = "11th Regiment of Artillery"
+		type = artillery
+		home = 698
+	}
 }
-BUL = {
-	value = 200
-	level = 4
-	influence_value = 100
+
+army = {
+	name = "5th Army"
+	location = 701
+	regiment = {
+		name = "12th Regiment of Dragoon"
+		type = dragoon
+		home = 700
+	}
+	regiment = {
+		name = "13th Regiment of Guard"
+		type = guard
+		home = 701
+	}
 }
-WAL = {
-	value = -200
-	level = 1
-	influence_value = 0
+
+army = {
+	name = "6th Army"
+	location = 702
+	regiment = {
+		name = "14th Regiment of Artillery"
+		type = artillery
+		home = 702
+	}
+	regiment = {
+		name = "15th Regiment of Artillery"
+		type = artillery
+		home = 951
+	}
+	regiment = {
+		name = "16th Regiment of Infantry"
+		type = infantry
+		home = 951
+	}
+	regiment = {
+		name = "17th Regiment of Infantry"
+		type = infantry
+		home = 951
+	}
+	regiment = {
+		name = "18th Regiment of Artillery"
+		type = artillery
+		home = 951
+	}
+	regiment = {
+		name = "19th Regiment of Artillery"
+		type = artillery
+		home = 952
+	}
 }
+
+army = {
+	name = "7th Army"
+	location = 704
+	regiment = {
+		name = "20th Regiment of Guard"
+		type = guard
+		home = 704
+	}
+	regiment = {
+		name = "21st Regiment of Guard"
+		type = guard
+		home = 705
+	}
+	regiment = {
+		name = "22nd Regiment of Dragoon"
+		type = dragoon
+		home = 714
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 706
+	regiment = {
+		name = "23rd Regiment of Dragoon"
+		type = dragoon
+		home = 706
+	}
+	regiment = {
+		name = "24th Regiment of Artillery"
+		type = artillery
+		home = 706
+	}
+	regiment = {
+		name = "25th Regiment of Infantry"
+		type = infantry
+		home = 706
+	}
+	regiment = {
+		name = "26th Regiment of Dragoon"
+		type = dragoon
+		home = 708
+	}
+	regiment = {
+		name = "27th Regiment of Guard"
+		type = guard
+		home = 708
+	}
+}
+
+army = {
+	name = "9th Army"
+	location = 715
+	regiment = {
+		name = "28th Regiment of Guard"
+		type = guard
+		home = 711
+	}
+	regiment = {
+		name = "29th Regiment of Infantry"
+		type = infantry
+		home = 711
+	}
+	regiment = {
+		name = "30th Regiment of Guard"
+		type = guard
+		home = 716
+	}
+	regiment = {
+		name = "31st Regiment of Artillery"
+		type = artillery
+		home = 716
+	}
+}
+
+leader = {
+	name = "Tadeusz Preadzynski"
+	type = land
+	personality = unsound
+	background = school_of_defense
+}
+
+leader = {
+	name = "Roman Zeligowski"
+	type = land
+	personality = intuitive
+	background = cursed_luck
+}
+
+leader = {
+	name = "Maciej Wybicki"
+	type = land
+	personality = openminded
+	background = diplomat
+}
+
+leader = {
+	name = "Lech Langiewicz"
+	type = land
+	personality = resourceful
+	background = immoral
+}
+
+leader = {
+	name = "Waclaw Mierolawski"
+	type = land
+	personality = brilliant
+	background = hated
+}
+
+leader = {
+	name = "Romuald Klicki"
+	type = land
+	personality = cautious
+	background = natural_born_leader
+}
+
+leader = {
+	name = "Juliusz Chalasinski"
+	type = land
+	personality = wrathful
+	background = generals_aide
+}
+
+leader = {
+	name = "Leon Zamoyski"
+	type = land
+	personality = fanatic
+	background = eccentric_genius
+}
+
+leader = {
+	name = "Bonawentura Br-Komorowski"
+	type = land
+	personality = chickenhearted
+	background = generals_aide
+}
+
+leader = {
+	name = "Dezydery Klicki"
+	type = land
+	personality = competent
+	background = engineer
+}
+
+leader = {
+	name = "Michal Pilsudski"
+	type = land
+	personality = gutsy
+	background = aristocrat
+}
+
+leader = {
+	name = "Tomasz Rybinski"
+	type = sea
+	personality = resolute
+	background = expert_raider
+}
+
+leader = {
+	name = "Jakub Langiewicz"
+	type = sea
+	personality = unmanly
+	background = amateur
+}
+

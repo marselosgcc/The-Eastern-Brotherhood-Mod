@@ -1,0 +1,197 @@
+army = {
+	name = "1st Army"
+	location = 2348
+	regiment = {
+		name = "1st Regiment of Militia Guard"
+		type = irregular
+		home = 2348
+	}
+	regiment = {
+		name = "2nd Regiment of Militia Guard"
+		type = irregular
+		home = 2349
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2360
+	regiment = {
+		name = "3rd Regiment of Artillery"
+		type = artillery
+		home = 2356
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 2379
+	regiment = {
+		name = "4th Regiment of Cavalry"
+		type = cavalry
+		home = 2379
+	}
+	regiment = {
+		name = "5th Regiment of Militia Guard"
+		type = irregular
+		home = 2379
+	}
+}
+
+leader = {
+	name = "Marcial Senz"
+	type = land
+	personality = imperious
+	background = exranker
+}
+
+leader = {
+	name = "Torcuato Balcarce"
+	type = land
+	personality = vicious
+	background = toady
+}
+
+leader = {
+	name = "Pedro Jurez"
+	type = land
+	personality = inept
+	background = drillmaster
+}
+
+leader = {
+	name = "Emiliano Mitre"
+	type = land
+	personality = inefficient
+	background = uncommonly_young
+}
+
+leader = {
+	name = "Miguel Rondeau"
+	type = land
+	personality = heroic
+	background = womanizer
+}
+
+leader = {
+	name = "Cirilo Rivera"
+	type = land
+	personality = cautious
+	background = school_of_offense
+}
+
+leader = {
+	name = "Flix Yrigoyen"
+	type = land
+	personality = harsh
+	background = bootlicker
+}
+
+leader = {
+	name = "Gaspar Caballero"
+	type = sea
+	personality = spirited
+	background = womanizer
+}
+
+leader = {
+	name = "Faustino Rondeau"
+	type = sea
+	personality = bold
+	background = sad_sack
+}
+
+navy = {
+	name = "New Fleet"
+	location = 2348
+	ship = {
+		name = "NRS Ignacio"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Parana"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS L"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Esteban"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "NRS Cruz"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Flores"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Macha"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Williman"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Cochabamba"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Rivarola"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Claudio"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Evaristo"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Ram"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS D"
+		type = frigate
+	}
+
+	ship = {
+		name = "NRS Colon"
+		type = manowar
+	}
+
+	ship = {
+		name = "NRS Fortin Falcon"
+		type = manowar
+	}
+
+	ship = {
+		name = "NRS Cirilo"
+		type = manowar
+	}
+
+	ship = {
+		name = "NRS s"
+		type = manowar
+	}
+
+}

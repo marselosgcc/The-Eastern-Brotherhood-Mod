@@ -1,0 +1,48 @@
+army = {
+	name = "1st Army"
+	location = 2290
+	regiment = {
+		name = "1st Regiment of Guard"
+		type = guard
+		home = 2290
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2407
+	regiment = {
+		name = "2nd Regiment of Artillery"
+		type = artillery
+		home = 2407
+	}
+}
+
+leader = {
+	name = "Agustn Figueroa"
+	type = land
+	personality = inefficient
+	background = eccentric_genius
+}
+
+leader = {
+	name = "Miguel Guilarte"
+	type = land
+	personality = dauntless
+	background = cavalry_school
+}
+
+leader = {
+	name = "Miguel Sotomayor"
+	type = land
+	personality = scared
+	background = expert_raider
+}
+
+leader = {
+	name = "Emiliano Campero"
+	type = land
+	personality = shrinking_violet
+	background = aristocrat
+}
+

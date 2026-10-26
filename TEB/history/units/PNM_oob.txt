@@ -1,0 +1,44 @@
+army = {
+	name = "1st Army"
+	location = 2204
+	regiment = {
+		name = "1st Regiment of Infantry"
+		type = infantry
+		home = 2204
+	}
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 2204
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 2253
+	regiment = {
+		name = "3rd Regiment of Cavalry"
+		type = cavalry
+		home = 2254
+	}
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 2254
+	}
+}
+
+leader = {
+	name = "Eduard von Walbeeck"
+	type = land
+	personality = keen
+	background = sucker
+}
+
+leader = {
+	name = "Walter von Wesembeke"
+	type = sea
+	personality = earnest
+	background = uncommonly_young
+}
+

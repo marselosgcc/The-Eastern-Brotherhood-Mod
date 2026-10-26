@@ -1,29 +1,267 @@
-#Sphere of Influence
-#GPs
-ENL = { value = 50 }
-SWE = { value = -150 }
-AUS = { value = 120 }
-LOR = { value = 90 }
-NET = { value = 15 }
-FRA = { value = 20 }
-POL = { value = 200 }
-CAL = {
-	value = 100
-	level = 5
-	influence_value = 50
+army = {
+	name = "1st Army"
+	location = 944
+	regiment = {
+		name = "1st Regiment of Militia Guard"
+		type = irregular
+		home = 946
+	}
 }
-MGL = {
-	value = 200
-	level = 4
-	influence_value = 100
+
+army = {
+	name = "2nd Army"
+	location = 977
+	regiment = {
+		name = "2nd Regiment of Militia Guard"
+		type = irregular
+		home = 977
+	}
+	regiment = {
+		name = "3rd Regiment of Militia Guard"
+		type = irregular
+		home = 1019
+	}
+	regiment = {
+		name = "4th Regiment of Artillery"
+		type = artillery
+		home = 1019
+	}
 }
-MCK = {
-	value = 200
-	level = 4
-	influence_value = 50
+
+army = {
+	name = "3rd Army"
+	location = 998
+	regiment = {
+		name = "5th Regiment of Militia Guard"
+		type = irregular
+		home = 989
+	}
 }
-LSK = {
-	value = 50
-	level = 5
-	influence_value = 0
+
+army = {
+	name = "4th Army"
+	location = 994
+	regiment = {
+		name = "6th Regiment of Militia Guard"
+		type = irregular
+		home = 994
+	}
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 996
+	}
+	regiment = {
+		name = "8th Regiment of Infantry"
+		type = infantry
+		home = 2580
+	}
 }
+
+army = {
+	name = "5th Army"
+	location = 1003
+	regiment = {
+		name = "9th Regiment of Artillery"
+		type = artillery
+		home = 1003
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 1008
+	regiment = {
+		name = "10th Regiment of Militia Guard"
+		type = irregular
+		home = 1008
+	}
+	regiment = {
+		name = "11th Regiment of Militia Guard"
+		type = irregular
+		home = 1008
+	}
+	regiment = {
+		name = "12th Regiment of Infantry"
+		type = infantry
+		home = 1011
+	}
+	regiment = {
+		name = "13th Regiment of Artillery"
+		type = artillery
+		home = 1011
+	}
+	regiment = {
+		name = "14th Regiment of Artillery"
+		type = artillery
+		home = 1012
+	}
+	regiment = {
+		name = "15th Regiment of Infantry"
+		type = infantry
+		home = 1012
+	}
+	regiment = {
+		name = "16th Regiment of Militia Guard"
+		type = irregular
+		home = 1012
+	}
+	regiment = {
+		name = "17th Regiment of Artillery"
+		type = artillery
+		home = 1012
+	}
+	regiment = {
+		name = "18th Regiment of Artillery"
+		type = artillery
+		home = 1013
+	}
+	regiment = {
+		name = "19th Regiment of Cuirassier"
+		type = cuirassier
+		home = 1013
+	}
+	regiment = {
+		name = "20th Regiment of Militia Guard"
+		type = irregular
+		home = 1022
+	}
+	regiment = {
+		name = "21st Regiment of Cuirassier"
+		type = cuirassier
+		home = 1022
+	}
+}
+
+army = {
+	name = "7th Army"
+	location = 1009
+	regiment = {
+		name = "22nd Regiment of Militia Guard"
+		type = irregular
+		home = 1009
+	}
+	regiment = {
+		name = "23rd Regiment of Militia Guard"
+		type = irregular
+		home = 1014
+	}
+	regiment = {
+		name = "24th Regiment of Infantry"
+		type = infantry
+		home = 1016
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 1020
+	regiment = {
+		name = "25th Regiment of Artillery"
+		type = artillery
+		home = 1020
+	}
+	regiment = {
+		name = "26th Regiment of Infantry"
+		type = infantry
+		home = 1028
+	}
+	regiment = {
+		name = "27th Regiment of Artillery"
+		type = artillery
+		home = 1030
+	}
+}
+
+army = {
+	name = "9th Army"
+	location = 1025
+	regiment = {
+		name = "28th Regiment of Infantry"
+		type = infantry
+		home = 1021
+	}
+}
+
+army = {
+	name = "10th Army"
+	location = 1058
+	regiment = {
+		name = "29th Regiment of Artillery"
+		type = artillery
+		home = 1058
+	}
+}
+
+army = {
+	name = "11th Army"
+	location = 1063
+	regiment = {
+		name = "30th Regiment of Infantry"
+		type = infantry
+		home = 1063
+	}
+	regiment = {
+		name = "31st Regiment of Cuirassier"
+		type = cuirassier
+		home = 2686
+	}
+	regiment = {
+		name = "32nd Regiment of Militia Guard"
+		type = irregular
+		home = 2698
+	}
+}
+
+army = {
+	name = "12th Army"
+	location = 1075
+	regiment = {
+		name = "33rd Regiment of Militia Guard"
+		type = irregular
+		home = 1075
+	}
+}
+
+leader = {
+	name = "Igor Shuvalov"
+	type = land
+	personality = disciplined
+	background = bureaucrat_speed
+}
+
+leader = {
+	name = "Viktor Grishin"
+	type = land
+	personality = unruly
+	background = school_of_defense
+}
+
+leader = {
+	name = "Andrei Alexseyev"
+	type = land
+	personality = steadfast
+	background = womanizer
+}
+
+leader = {
+	name = "Pavel Voroshilov"
+	type = land
+	personality = vicious
+	background = school_of_offense
+}
+
+leader = {
+	name = "Giorgi Lazarev"
+	type = land
+	personality = diplomatic
+	background = pawn
+}
+
+leader = {
+	name = "Igor Badanov"
+	type = sea
+	personality = intuitive
+	background = priest
+}
+

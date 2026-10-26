@@ -74,3 +74,4 @@ mechanical_production = 1
 
 
 
+oob = "PNM_oob.txt"

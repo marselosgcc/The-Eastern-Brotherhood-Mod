@@ -1,0 +1,375 @@
+army = {
+	name = "1st Army"
+	location = 1502
+	regiment = {
+		name = "1st Regiment of Militia Guard"
+		type = irregular
+		home = 1502
+	}
+	regiment = {
+		name = "2nd Regiment of Cavalry"
+		type = cavalry
+		home = 1502
+	}
+	regiment = {
+		name = "3rd Regiment of Infantry"
+		type = infantry
+		home = 1503
+	}
+}
+
+army = {
+	name = "2nd Army"
+	location = 1505
+	regiment = {
+		name = "4th Regiment of Militia Guard"
+		type = irregular
+		home = 1505
+	}
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 1505
+	}
+	regiment = {
+		name = "6th Regiment of Militia Guard"
+		type = irregular
+		home = 1505
+	}
+	regiment = {
+		name = "7th Regiment of Cavalry"
+		type = cavalry
+		home = 1506
+	}
+	regiment = {
+		name = "8th Regiment of Artillery"
+		type = artillery
+		home = 1506
+	}
+	regiment = {
+		name = "9th Regiment of Infantry"
+		type = infantry
+		home = 1506
+	}
+	regiment = {
+		name = "10th Regiment of Artillery"
+		type = artillery
+		home = 1507
+	}
+	regiment = {
+		name = "11th Regiment of Cavalry"
+		type = cavalry
+		home = 1507
+	}
+	regiment = {
+		name = "12th Regiment of Artillery"
+		type = artillery
+		home = 1507
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 1521
+	regiment = {
+		name = "13th Regiment of Infantry"
+		type = infantry
+		home = 1521
+	}
+	regiment = {
+		name = "14th Regiment of Militia Guard"
+		type = irregular
+		home = 1521
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 1526
+	regiment = {
+		name = "15th Regiment of Cavalry"
+		type = cavalry
+		home = 1526
+	}
+	regiment = {
+		name = "16th Regiment of Infantry"
+		type = infantry
+		home = 1526
+	}
+}
+
+army = {
+	name = "5th Army"
+	location = 1529
+	regiment = {
+		name = "17th Regiment of Infantry"
+		type = infantry
+		home = 1529
+	}
+	regiment = {
+		name = "18th Regiment of Militia Guard"
+		type = irregular
+		home = 1529
+	}
+}
+
+army = {
+	name = "6th Army"
+	location = 1579
+	regiment = {
+		name = "19th Regiment of Militia Guard"
+		type = irregular
+		home = 1577
+	}
+	regiment = {
+		name = "20th Regiment of Militia Guard"
+		type = irregular
+		home = 1579
+	}
+	regiment = {
+		name = "21st Regiment of Militia Guard"
+		type = irregular
+		home = 1579
+	}
+	regiment = {
+		name = "22nd Regiment of Artillery"
+		type = artillery
+		home = 1579
+	}
+	regiment = {
+		name = "23rd Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "24th Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "25th Regiment of Infantry"
+		type = infantry
+		home = 1579
+	}
+	regiment = {
+		name = "26th Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "27th Regiment of Militia Guard"
+		type = irregular
+		home = 1579
+	}
+	regiment = {
+		name = "28th Regiment of Infantry"
+		type = infantry
+		home = 1579
+	}
+	regiment = {
+		name = "29th Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "30th Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "31st Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "32nd Regiment of Cavalry"
+		type = cavalry
+		home = 1579
+	}
+	regiment = {
+		name = "33rd Regiment of Infantry"
+		type = infantry
+		home = 1579
+	}
+	regiment = {
+		name = "34th Regiment of Artillery"
+		type = artillery
+		home = 1579
+	}
+	regiment = {
+		name = "35th Regiment of Cavalry"
+		type = cavalry
+		home = 1583
+	}
+}
+
+army = {
+	name = "7th Army"
+	location = 1578
+	regiment = {
+		name = "36th Regiment of Cavalry"
+		type = cavalry
+		home = 1578
+	}
+	regiment = {
+		name = "37th Regiment of Infantry"
+		type = infantry
+		home = 1578
+	}
+	regiment = {
+		name = "38th Regiment of Infantry"
+		type = infantry
+		home = 1580
+	}
+	regiment = {
+		name = "39th Regiment of Infantry"
+		type = infantry
+		home = 1580
+	}
+	regiment = {
+		name = "40th Regiment of Cavalry"
+		type = cavalry
+		home = 1582
+	}
+	regiment = {
+		name = "41st Regiment of Militia Guard"
+		type = irregular
+		home = 1584
+	}
+	regiment = {
+		name = "42nd Regiment of Infantry"
+		type = infantry
+		home = 1586
+	}
+	regiment = {
+		name = "43rd Regiment of Infantry"
+		type = infantry
+		home = 1586
+	}
+}
+
+army = {
+	name = "8th Army"
+	location = 1601
+	regiment = {
+		name = "44th Regiment of Infantry"
+		type = infantry
+		home = 1601
+	}
+	regiment = {
+		name = "45th Regiment of Militia Guard"
+		type = irregular
+		home = 1601
+	}
+	regiment = {
+		name = "46th Regiment of Artillery"
+		type = artillery
+		home = 1601
+	}
+	regiment = {
+		name = "47th Regiment of Cavalry"
+		type = cavalry
+		home = 1601
+	}
+	regiment = {
+		name = "48th Regiment of Militia Guard"
+		type = irregular
+		home = 1601
+	}
+	regiment = {
+		name = "49th Regiment of Militia Guard"
+		type = irregular
+		home = 1602
+	}
+	regiment = {
+		name = "50th Regiment of Artillery"
+		type = artillery
+		home = 1602
+	}
+	regiment = {
+		name = "51st Regiment of Cavalry"
+		type = cavalry
+		home = 1602
+	}
+	regiment = {
+		name = "52nd Regiment of Infantry"
+		type = infantry
+		home = 1603
+	}
+	regiment = {
+		name = "53rd Regiment of Artillery"
+		type = artillery
+		home = 1603
+	}
+}
+
+leader = {
+	name = "Cheng Dong"
+	type = land
+	personality = ballsy
+	background = megalomaniac
+}
+
+leader = {
+	name = "Liu Ye"
+	type = land
+	personality = careless
+	background = uncommonly_young
+}
+
+leader = {
+	name = "Cheng Hu"
+	type = land
+	personality = merciless
+	background = immoral
+}
+
+leader = {
+	name = "Wang Zhao"
+	type = land
+	personality = merciless
+	background = butcher
+}
+
+leader = {
+	name = "Liu Tian"
+	type = land
+	personality = careful
+	background = eccentric_genius
+}
+
+leader = {
+	name = "Kong Jiang"
+	type = land
+	personality = hellbent
+	background = incompetent
+}
+
+leader = {
+	name = "Li Shen"
+	type = land
+	personality = intelligent
+	background = brownnoser
+}
+
+leader = {
+	name = "Tan Jin"
+	type = land
+	personality = gallant
+	background = adventurer
+}
+
+leader = {
+	name = "Dong Sun"
+	type = land
+	personality = reserved
+	background = politician
+}
+
+leader = {
+	name = "Ma Wei"
+	type = sea
+	personality = harsh
+	background = debutante
+}
+

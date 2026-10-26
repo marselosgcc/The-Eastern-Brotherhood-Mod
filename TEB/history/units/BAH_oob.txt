@@ -194,3 +194,58 @@ ship = {
 		type = frigate
 	}
 }
+
+navy = {
+	name = "New Fleet"
+	location = 2436
+	ship = {
+		name = "HMS Itamar"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Aleixo"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Ronaldo"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Marco"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS Oliveira"
+		type = clipper_transport
+	}
+
+	ship = {
+		name = "HMS dos Reis"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Sabara"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Leandro"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS Oliveira"
+		type = frigate
+	}
+
+	ship = {
+		name = "HMS F"
+		type = frigate
+	}
+
+}

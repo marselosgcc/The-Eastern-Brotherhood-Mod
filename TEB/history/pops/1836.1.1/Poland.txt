@@ -992,7 +992,13 @@
 	serfs = {
 		culture = pomeranian
 		religion = catholic
-		size = 23825
+		size = 63825
+	}
+
+	serfs = {
+		culture = pomeranian
+		religion = orthodox
+		size = 10000
 	}
 
 		clergymen = {
@@ -2444,25 +2450,25 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 2550
+		size = 9550
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 950
+		size = 10950
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 125
+		size = 4125
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 4900
+		size = 14900
 	}
 
 	farmers = {
@@ -2474,7 +2480,7 @@
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 40000
+		size = 100000
 	}
 	
 	soldiers = {
@@ -2698,7 +2704,7 @@
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 80000
+		size = 154000
 	}
 	
 	officers = {
@@ -2758,7 +2764,7 @@
 	craftsmen = {
 		culture = polish
 		religion = catholic
-		size = 4000
+		size = 24000
 	}
 	
 	craftsmen = {
@@ -2919,19 +2925,19 @@
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 875
+		size = 3875
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 4400
+		size = 14400
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 900
+		size = 3900
 	}
 
 	farmers = {
@@ -2943,7 +2949,7 @@
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 40000
+		size = 80000
 	}
 
 	clergymen = {

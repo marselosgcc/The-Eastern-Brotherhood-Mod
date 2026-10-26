@@ -359,7 +359,7 @@
 	farmers = {
 		culture = byelorussian
 		religion = orthodox
-		size = 43000
+		size = 63000
 	}
 
 	aristocrats = {
@@ -377,19 +377,19 @@
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 1000
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 150
+		size = 15150
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 3000
 	}
 	
 	aristocrats = {
@@ -462,6 +462,18 @@
 		culture = ashkenazi
 		religion = jewish
 		size = 6125
+	}
+	
+	farmers = {
+		culture = polish
+		religion = catholic
+		size = 24000
+	}
+	
+	farmers = {
+		culture = polish
+		religion = orthodox
+		size = 3000
 	}
 }
 #Byelorussia Region (1364000)
@@ -817,7 +829,19 @@
 	serfs = {
 		culture = polish
 		religion = catholic
-		size = 1475
+		size = 15000
+	}
+	
+	farmers = {
+		culture = polish
+		religion = catholic
+		size = 15000
+	}
+	
+	serfs = {
+		culture = polish
+		religion = orthodox
+		size = 3000
 	}
 
 	clergymen = {

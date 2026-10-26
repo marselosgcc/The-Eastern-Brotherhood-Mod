@@ -735,7 +735,7 @@
 	soldiers = {
 		culture = quechua
 		religion = catholic
-		size = 50
+		size = 3000
 	}
 
 	farmers = {
@@ -747,31 +747,31 @@
 	aristocrats = {
 		culture = amazonian
 		religion = animist
-		size = 50
+		size = 350
 	}
 
 	clergymen = {
 		culture = amazonian
 		religion = animist
-		size = 75
+		size = 975
 	}
 
 	artisans = {
 		culture = amazonian
 		religion = animist
-		size = 150
+		size = 1500
 	}
 
 	soldiers = {
 		culture = amazonian
 		religion = animist
-		size = 25
+		size = 250
 	}
 
 	farmers = {
 		culture = amazonian
 		religion = animist
-		size = 2700
+		size = 11700
 	}
 
 }

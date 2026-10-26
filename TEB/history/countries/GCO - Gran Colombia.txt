@@ -74,3 +74,4 @@ basic_chemistry = 1
 
 
 
+oob = "GCO_oob.txt"

@@ -13,7 +13,7 @@ literacy = 0.18
 non_state_culture_literacy = 0.09
 is_releasable_vassal = no
 prestige = 20
-
+oob = "EGY_oob.txt"
 # Political reforms
 slavery = yes_slavery
 upper_house_composition = appointed

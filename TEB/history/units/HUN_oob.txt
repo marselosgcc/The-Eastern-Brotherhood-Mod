@@ -1,0 +1,213 @@
+army = {
+	name = "Royal Hungarian Army"
+	location = 799
+	regiment = {
+		name = "9th Regiment of Artillery"
+		type = artillery
+		home = 816
+	}
+	regiment = {
+		name = "11th Regiment of Cavalry"
+		type = cavalry
+		home = 809
+	}	
+	regiment = {
+		name = "4th Regiment of Infantry"
+		type = infantry
+		home = 808
+	}
+	regiment = {
+		name = "13th Regiment of Infantry"
+		type = infantry
+		home = 809
+	}
+	regiment = {
+		name = "15th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}	
+	regiment = {
+		name = "1st Regiment of Infantry"
+		type = infantry
+		home = 799
+	}
+	}
+army = {
+	name = "2nd Army"
+	location = 806
+	regiment = {
+		name = "2nd Regiment of Infantry"
+		type = infantry
+		home = 806
+	}
+	regiment = {
+		name = "3rd Regiment of Cavalry"
+		type = cavalry
+		home = 806
+	}
+}
+
+army = {
+	name = "3rd Army"
+	location = 815
+	regiment = {
+		name = "5th Regiment of Infantry"
+		type = infantry
+		home = 815
+	}
+	regiment = {
+		name = "6th Regiment of Infantry"
+		type = infantry
+		home = 815
+	}
+	regiment = {
+		name = "7th Regiment of Artillery"
+		type = artillery
+		home = 815
+	}
+	regiment = {
+		name = "8th Regiment of Artillery"
+		type = artillery
+		home = 816
+	}
+	regiment = {
+		name = "10th Regiment of Infantry"
+		type = infantry
+		home = 817
+	}
+}
+
+army = {
+	name = "4th Army"
+	location = 809
+	regiment = {
+		name = "12th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}
+	regiment = {
+		name = "16th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}
+	regiment = {
+		name = "17th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}
+	regiment = {
+		name = "18th Regiment of Cavalry"
+		type = cavalry
+		home = 809
+	}
+	regiment = {
+		name = "21st Regiment of Infantry"
+		type = infantry
+		home = 809
+	}
+	regiment = {
+		name = "22nd Regiment of Artillery"
+		type = artillery
+		home = 810
+	}
+	regiment = {
+		name = "23rd Regiment of Artillery"
+		type = artillery
+		home = 811
+	}
+	regiment = {
+		name = "24th Regiment of Infantry"
+		type = infantry
+		home = 812
+	}
+	regiment = {
+		name = "25th Regiment of Infantry"
+		type = infantry
+		home = 813
+	}
+	regiment = {
+		name = "26th Regiment of Infantry"
+		type = infantry
+		home = 814
+	}
+}
+
+army = {
+	name = "Dobruja Army"
+	location = 818
+	regiment = {
+		name = "27th Regiment of Infantry"
+		type = infantry
+		home = 818
+	}
+	regiment = {
+		name = "14th Regiment of Dragoon"
+		type = dragoon
+		home = 809
+	}
+	regiment = {
+		name = "19th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}
+	regiment = {
+		name = "20th Regiment of Artillery"
+		type = artillery
+		home = 809
+	}
+	regiment = {
+		name = "24th Regiment of Infantry"
+		type = infantry
+		home = 812
+	}
+}
+
+leader = {
+	name = "Bla Schweidel"
+	type = land
+	personality = yellow
+	background = innovative_tactician
+}
+
+leader = {
+	name = "Gyrgy Knezich"
+	type = land
+	personality = inspiring
+	background = politician
+}
+
+leader = {
+	name = "Simon Trk"
+	type = land
+	personality = aggressive
+	background = cartographer
+}
+
+leader = {
+	name = "Mihly Aulich"
+	type = land
+	personality = charismatic
+	background = yesman
+}
+
+leader = {
+	name = "Gbor Andrssy"
+	type = land
+	personality = tactful
+	background = clueless
+}
+
+leader = {
+	name = "Mykls Apponyi"
+	type = sea
+	personality = lilylivered
+	background = artillerist
+}
+
+leader = {
+	name = "Andrs Liszt"
+	type = sea
+	personality = chivalrous
+	background = hated
+}
+

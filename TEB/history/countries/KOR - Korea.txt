@@ -84,3 +84,4 @@ modern_winemaking = yes
 
 
 
+oob = "KOR_oob.txt"
