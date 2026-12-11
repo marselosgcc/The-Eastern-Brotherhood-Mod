@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = KZR
+add_core = KZR
+controller = KZR
 add_core = TUR
 trade_goods = opium
 life_rating = 35

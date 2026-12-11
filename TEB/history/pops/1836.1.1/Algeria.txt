@@ -980,8 +980,27 @@
 	farmers = {
 		culture = maghrebi
 		religion = sunni
-		size = 32950
+		size = 12950
 	}
+
+	artisans = {
+		culture = maghrebi
+		religion = ibadi
+		size = 3400
+	}
+
+	soldiers = {
+		culture = maghrebi
+		religion = ibadi
+		size = 2500
+	}
+
+	farmers = {
+		culture = berber
+		religion = ibadi
+		size = 30000
+	}
+
 
 	aristocrats = {
 		culture = berber
@@ -1116,6 +1135,30 @@
 		religion = sunni
 		size = 1850
 	}
+	
+	aristocrats = {
+		culture = berber
+		religion = ibadi
+		size = 250
+	}
+
+	clergymen = {
+		culture = berber
+		religion = ibadi
+		size = 300
+	}
+
+	soldiers = {
+		culture = berber
+		religion = ibadi
+		size = 1000
+	}
+
+	farmers = {
+		culture = berber
+		religion = ibadi
+		size = 9000
+	}
 
 	aristocrats = {
 		culture = maghrebi
@@ -1170,7 +1213,7 @@
 	farmers = {
 		culture = berber
 		religion = sunni
-		size = 11000
+		size = 21000
 	}
 
 	aristocrats = {
@@ -1271,7 +1314,7 @@
 	farmers = {
 		culture = berber
 		religion = sunni
-		size = 10200
+		size = 24200
 	}
 
 	aristocrats = {

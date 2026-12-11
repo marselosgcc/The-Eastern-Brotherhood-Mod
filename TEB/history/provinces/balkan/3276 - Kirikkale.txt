@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = CUM
+controller = CUM
+add_core = CUM
 add_core = TUR
 trade_goods = iron
 life_rating = 35

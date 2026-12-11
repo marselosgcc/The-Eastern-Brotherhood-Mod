@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = DYL
+add_core = DYL
+controller = DYL
+add_core = CUM
 add_core = TUR
 trade_goods = wool
 life_rating = 35

@@ -58,6 +58,15 @@ start_date = 1836.1.1
 
 end_date = 1936.1.1 
 }
+substate = { 
+first = CUM
+
+second = NVS
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
 vassal = { 
 first = SAX
 
@@ -68,9 +77,36 @@ start_date = 1836.1.1
 end_date = 1936.1.1 
 }
 vassal = { 
+first = CUM
+
+second = KNK
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+vassal = { 
+first = CUM
+
+second = CND
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+vassal = { 
 first = NET
 
 second = INO
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+vassal = { 
+first = CUM
+
+second = DYL
 
 start_date = 1836.1.1
 

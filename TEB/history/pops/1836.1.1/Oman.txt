@@ -5,31 +5,31 @@
 	aristocrats = {
 		culture = bedouin
 		religion = ibadi
-		size = 150
+		size = 250
 	}
 
 	bureaucrats = {
 		culture = bedouin
 		religion = ibadi
-		size = 25
+		size = 925
 	}
 
 	officers = {
 		culture = bedouin
 		religion = ibadi
-		size = 50
+		size = 450
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = ibadi
-		size = 50
+		size = 450
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = ibadi
-		size = 400
+		size = 4400
 	}
 
 	soldiers = {
@@ -47,31 +47,31 @@
 	farmers = {
 		culture = bedouin
 		religion = ibadi
-		size = 2625
+		size = 19625
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 550
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 2000
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 3000
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 3950
+		size = 7950
 	}
 
 	artisans = {
@@ -107,13 +107,13 @@
 	farmers = {
 		culture = persian
 		religion = shiite
-		size = 925
+		size = 3925
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = animist
-		size = 2000
+		size = 5000
 	}
 }
 #Suhar (16000/4000 POPS)   

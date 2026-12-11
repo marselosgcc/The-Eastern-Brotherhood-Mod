@@ -1,0 +1,21 @@
+capital = 880
+primary_culture = morozbekler
+religion = sunni
+government = absolute_monarchy
+plurality = 5.0
+nationalvalue = nv_autocracy
+literacy = 0.80
+civilized = yes
+
+wage_reform = no_minimum_wage
+school_reforms = no_schools
+ruling_party = generic_reactionary
+upper_house = {
+	fascist = 0
+	liberal = 25
+	conservative = 60
+	reactionary = 15
+	anarcho_liberal = 0
+	socialist = 0
+	communist = 0
+}

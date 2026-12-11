@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = NVS
+controller = NVS
+add_core = NVS
+add_core = CUM
 add_core = TUR
 trade_goods = fruit
 life_rating = 35

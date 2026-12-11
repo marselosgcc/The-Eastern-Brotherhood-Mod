@@ -1795,14 +1795,20 @@
 	
 	farmers = {
 		culture = anglo_canadian
-		religion = protestant
-		size = 50
+		religion = catholic
+		size = 3000
+	}
+	
+	farmers	= {
+		culture = french_canadian
+		religion = catholic
+		size = 2000
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 2000
+		size = 5000
 	}
 }
 #Barrie (4000/1000 POPS)
@@ -1885,25 +1891,49 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 250
+		size = 100
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 2500
+		size = 1000
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 3100
+		size = 3000
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 39000
+		size = 10000
+	}
+
+	clergymen = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 200
+	}
+
+	artisans = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 3000
+	}
+
+	soldiers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 1500
+	}
+
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 30000
 	}
 }
 #Windsor (36000/9000 POPS)
@@ -1987,25 +2017,31 @@
 	clergymen = {
 		culture = french_canadian
 		religion = protestant
-		size = 25
+		size = 325
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 250
+		size = 1250
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = protestant
-		size = 25
+		size = 2500
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 1700
+		size = 3700
+	}
+	
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 10000
 	}
 }
 #Ottawa (44000/11000 POPS)
@@ -2203,37 +2239,37 @@
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 5
+		size = 95
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 5
+		size = 55
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 5
+		size = 95
 	}
 	
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 15
+		size = 6000
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 560
+		size = 4560
 	}
 
 	farmers = {
 		culture = inuit
 		religion = animist
-		size = 390
+		size = 3390
 	}
 }
 #ruled by Britain in 1836
@@ -2472,7 +2508,7 @@
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 175
+		size = 1175
 	}
 
 	artisans = {
@@ -2484,13 +2520,19 @@
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 1150
 	}
 
 	labourers = {
 		culture = french_canadian
 		religion = catholic
-		size = 15675
+		size = 32675
+	}
+	
+	labourers = {
+		culture = french_canadian
+		religion = protestant
+		size = 2000
 	}
 }
 #Quebec City (188000/47000 POPS)
@@ -2676,7 +2718,7 @@
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 4660
+		size = 7660
 	}
 	farmers = {
 		culture = anglo_canadian
@@ -2685,9 +2727,21 @@
 
 	}
 	farmers = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 2501
+	}
+	
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 1000
+	}
+	
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 4000
 	}
 
 }
@@ -2859,19 +2913,19 @@
 	}
 
 	clergymen = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 100
 	}
 
 	artisans = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 2000
 	}
 
 	farmers = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 6900
 	}
@@ -2903,19 +2957,19 @@
 	}
 
 	clergymen = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 100
 	}
 
 	artisans = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 100
 	}
 
 	farmers = {
-		culture = irish
+		culture = anglo_canadian
 		religion = catholic
 		size = 800
 	}
@@ -2996,34 +3050,58 @@
 #Ruled by France 1836
 #Saint Pierre (2000/500 POPS)
 77 = {
+	bureaucrats = {
+		culture = scottish
+		religion = catholic
+		size = 100
+	}
+	
+	bureaucrats = {
+		culture = scottish
+		religion = reformed
+		size = 20
+	}
+	
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 4
+		size = 100
 	}
 
 	clergymen = {
-		culture = french
+		culture = anglo_canadian
 		religion = catholic
-		size = 1
+		size = 100
 	}
 
 	artisans = {
-		culture = basque
+		culture = scottish
 		religion = catholic
 		size = 45
 	}
 
 	labourers = {
-		culture = breton
+		culture = scottish
 		religion = catholic
-		size = 40
+		size = 200
+	}
+	
+	labourers = {
+		culture = scottish
+		religion = reformed
+		size = 50
 	}
 	
 	labourers = {
 		culture = anglo_canadian
-		religion = protestant
-		size = 10
+		religion = reformed
+		size = 500
+	}
+	
+	labourers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 1000
 	}
 
 }

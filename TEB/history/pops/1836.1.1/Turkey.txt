@@ -2775,37 +2775,37 @@
 880 = {
 	aristocrats = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 825
 	}
 
 	bureaucrats = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 125
 	}
 
 	officers = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 500
 	}
 
 	clergymen = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 1725
 	}
 
 	artisans = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 5650
 	}
 
 	soldiers = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 2750
 	}
 	
@@ -2823,7 +2823,7 @@
 
 	farmers = {
 		culture = morozbekler
-		religion = shiite
+		religion = sunni
 		size = 66825
 	}
 	
@@ -2836,31 +2836,31 @@
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 520
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 2000
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 1200
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 5150
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 925
+		size = 9925
 	}
 }
 #Bolu (96000/24000 POPS)

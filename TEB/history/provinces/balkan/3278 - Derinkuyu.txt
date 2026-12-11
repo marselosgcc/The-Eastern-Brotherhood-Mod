@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = KNK
+controller = KNK
+add_core = KNK
+add_core = CUM
 add_core = TUR
 trade_goods = grain
 life_rating = 35

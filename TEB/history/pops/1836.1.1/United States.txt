@@ -12009,51 +12009,57 @@
 #Bangor (156000/44000 POPS)
 249 = {
 	clergymen = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
 		size = 10
 	}
 
 	artisans = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
 		size = 100
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 25
+		size = 6000
 	}
 
 	farmers = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 1575
+		size = 13500
+	}
+
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 200
 	}
 	
 	clergymen = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 250
 	}
 
 	artisans = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 1900
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 375
 	}
 
 	farmers = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
-		size = 35475
+		size = 1500
 	}
 
 	clergymen = {
@@ -12077,58 +12083,65 @@
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 4000
+		size = 34000
+	}
+
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 1000
 	}
 }
+
 #ruled by the UK
 #Caribou (36000/9000 POPS)
 250 = {
 	clergymen = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 10
+		size = 100
 	}
 
 	artisans = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 10
+		size = 1000
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 25
+		size = 250
 	}
 
 	farmers = {
-		culture = yankee
+		culture = irochesi
 		religion = catholic
-		size = 175
+		size = 5175
 	}
 	
 	clergymen = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 75
 	}
 
 	artisans = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
-		size = 250
+		size = 1250
 	}
 
 	soldiers = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
 		size = 50
 	}
 
 	farmers = {
-		culture = yankee
+		culture = irochesi
 		religion = protestant
-		size = 4625
+		size = 125
 	}
 
 	clergymen = {
@@ -12140,13 +12153,13 @@
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 200
+		size = 2200
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 25
+		size = 2500
 	}
 
 	farmers = {
@@ -12159,6 +12172,18 @@
 		culture = french_canadian
 		religion = protestant
 		size = 2725
+	}
+	
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 8000
+	}
+
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 10000
 	}
 
 }

@@ -1,6 +1,6 @@
 capital = 860
 primary_culture = kumanlari
-culture = turkokurdish
+culture = morozbekler
 religion = manichaeism
 government = prussian_constitutionalism
 plurality = 5.0

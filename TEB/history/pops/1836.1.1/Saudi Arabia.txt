@@ -133,7 +133,7 @@
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 12000
 	}
 
 	farmers = {
@@ -277,6 +277,12 @@
 		religion = shiite
 		size = 25825
 	}
+	
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 20000
+	}
 }
 #Abha (56000/14000 POPS)
 1155 = {
@@ -402,10 +408,35 @@
 		size = 325
 	}
 
+	artisans = {
+		culture = bedouin
+		religion = shiite
+		size = 15000
+	}
+
+	clergymen = {
+		culture = bedouin
+		religion = sunni
+		size = 3000
+	}
+
+	aristocrats = {
+		culture = bedouin
+		religion = shiite
+		size = 1000
+	}
+
+	farmers = {
+		culture = bedouin
+		religion = shiite
+		size = 5000
+	}
+	
+
 	officers = {
 		culture = bedouin
 		religion = sunni
-		size = 75
+		size = 750
 	}
 
 	clergymen = {
@@ -428,7 +459,7 @@
 
 	soldiers = {
 		culture = bedouin
-		religion = sunni
+		religion = shiite
 		size = 1000
 	}
 
@@ -469,11 +500,17 @@
 		religion = sunni
 		size = 1200
 	}
+	
+	soldiers = {
+		culture = bedouin
+		religion = shiite
+		size = 200
+	}
 
 	farmers = {
 		culture = bedouin
 		religion = shiite
-		size = 100
+		size = 2500
 	}
 
 	farmers = {
@@ -562,6 +599,12 @@
 		culture = kefficho
 		religion = animist
 		size = 3000
+	}
+	
+	farmers = {
+		culture = bedouin
+		religion = shiite
+		size = 7000
 	}
 }
 #Sharawah (28000/7000 POPS)
@@ -776,6 +819,12 @@
 		culture = bedouin
 		religion = sunni
 		size = 3850
+	}
+	
+	farmers = {
+		culture = bedouin
+		religion = shiite
+		size = 200
 	}
 
 }

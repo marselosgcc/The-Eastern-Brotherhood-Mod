@@ -42,31 +42,37 @@
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 160
+		size = 1060
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 250
+		size = 1250
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 2000
+		size = 4000
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 4000
+		size = 12000
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
 		size = 68090
+	}
+	
+	farmers = {
+		culture = scottish
+		religion = catholic
+		size = 25000
 	}
 }
 
@@ -76,31 +82,61 @@
 	aristocrats = {
 		culture = scottish
 		religion = reformed
-		size = 40
+		size = 10
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = reformed
-		size = 225
+		size = 50
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 375
+		size = 100
 	}
 
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 1000
+		size = 500
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 5860
+		size = 2000
+	}
+	
+	aristocrats = {
+		culture = scottish
+		religion = catholic
+		size = 200
+	}
+
+	clergymen = {
+		culture = scottish
+		religion = catholic
+		size = 500
+	}
+
+	soldiers = {
+		culture = scottish
+		religion = catholic
+		size = 3000
+	}
+
+	artisans = {
+		culture = scottish
+		religion = catholic
+		size = 2000
+	}
+
+	farmers = {
+		culture = scottish
+		religion = catholic
+		size = 9000
 	}
 
 }
@@ -194,6 +230,12 @@
 		religion = reformed
 		size = 2500
 	}
+	
+	soldiers = {
+		culture = scottish
+		religion = catholic
+		size = 9200
+	}
 
 	farmers = {
 		culture = scottish
@@ -210,19 +252,19 @@
 	craftsmen = {
 		culture = scottish
 		religion = catholic
-		size = 1500
+		size = 22500
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 5000
+		size = 15000
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 26400
+		size = 46400
 	}
 
 	artisans = {
@@ -266,7 +308,7 @@
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 4000
+		size = 44000
 	}
 }
 #Glasgow (620000/155000 POPS)
@@ -372,29 +414,29 @@
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 5000
+		size = 35000
 	}
 
 }
-# Wales Region : 970000
+# welsh Region : 970000
 #Cardiff (380000/95000 POPS)
 273 = {
 	aristocrats = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
 		size = 500
 	}
 
 	capitalists = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
 		size = 100
 	}
 	
 	labourers = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
-		size = 66000
+		size = 36000
 	}
 
 	bureaucrats = {
@@ -404,7 +446,7 @@
 	}
 
 	officers = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
 		size = 350
 	}
@@ -416,19 +458,19 @@
 	}
 
 	clerks = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
 		size = 50
 	}
 
 	craftsmen = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
-		size = 1100
+		size = 10100
 	}
 
 	artisans = {
-		culture = british
+		culture = aenglisc
 		religion = protestant
 		size = 3500
 	}
@@ -436,12 +478,18 @@
 	soldiers = {
 		culture = welsh
 		religion = protestant
-		size = 1100
+		size = 4100
 	}
 
 	labourers = {
 		culture = welsh
-		religion = protestant
+		religion = catholic
+		size = 30000
+	}
+
+	labourers = {
+		culture = welsh
+		religion = catholic
 		size = 30000
 	}
 }
@@ -1708,16 +1756,16 @@
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 66625
+		size = 6662
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 70000
 	}
 	farmers = {
 		culture = aenglisc
-		religion = catholic
+		religion = protestant
 		size = 12000
 	}
 }
@@ -1953,27 +2001,41 @@
 		religion = protestant
 		size = 1500
 	}
-
-	labourers = {
+	
+	farmers = {
 		culture = british
 		religion = protestant
-		size = 146250
+		size = 1500
+	}
+
+	labourers = {
+		culture = welsh
+		religion = catholic
+		size = 90000
+	}
+	
+	labourers = {
+		culture = welsh
+		religion = protestant
+		size = 40000
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 1100
+		size = 25000
 	}
+	
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 30000
+		size = 60000
 	}
+	
 	farmers = {
 		culture = aenglisc
-		religion = catholic
-		size = 20000
+		religion = protestant
+		size = 5000
 	}
 
 }
@@ -2000,13 +2062,31 @@
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 40000
+		size = 500
+	}
+
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 10000
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
 		size = 500
+	}
+	
+	farmers = {
+		culture = welsh
+		religion = catholic
+		size = 20000
+	}
+	
+	farmers = {
+		culture = welsh
+		religion = protestant
+		size = 30000
 	}
 	
 	farmers = {

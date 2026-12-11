@@ -334,7 +334,7 @@
 	farmers = {
 		culture = azerbaijani
 		religion = sunni
-		size = 10900
+		size = 30900
 	}
 
 	aristocrats = {
@@ -426,11 +426,53 @@
 		religion = sunni
 		size = 6425
 	}
+
+	artisans = {
+		culture = kurdish
+		religion = yazidi
+		size = 1500
+	}
+
+	soldiers = {
+		culture = kurdish
+		religion = yazidi
+		size = 3500
+	}
+
+	farmers = {
+		culture = kurdish
+		religion = yazidi
+		size = 13000
+	}
+	
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 13000
+	}
+	
+	farmers = {
+		culture = kurdish
+		religion = catholic
+		size = 2000
+	}
+	
+	farmers = {
+		culture = kurdish
+		religion = syriac
+		size = 500
+	}
 	
 	farmers = {
 		culture = assyrian
 		religion = catholic
-		size = 1000
+		size = 20000
+	}
+	
+	farmers = {
+		culture = assyrian
+		religion = syriac
+		size = 500
 	}
 	
 	soldiers = {

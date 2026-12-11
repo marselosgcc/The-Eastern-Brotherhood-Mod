@@ -44,19 +44,19 @@
 	artisans = {
 		culture = berber
 		religion = sunni
-		size = 200
+		size = 4200
 	}
 
 	soldiers = {
 		culture = berber
 		religion = sunni
-		size = 25
+		size = 2500
 	}
 
 	farmers = {
 		culture = berber
 		religion = sunni
-		size = 4650
+		size = 13650
 	}
 
 }
@@ -1625,7 +1625,7 @@
 	farmers = {
 		culture = berber
 		religion = sunni
-		size = 8200
+		size = 15200
 	}
 
 }
