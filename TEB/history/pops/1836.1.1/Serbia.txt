@@ -361,61 +361,61 @@
 	aristocrats = {
 		culture = serb
 		religion = orthodox
-		size = 2200
+		size = 2860
 	}
 
 	bureaucrats = {
 		culture = serb
 		religion = orthodox
-		size = 100
+		size = 130
 	}
 
 	officers = {
 		culture = serb
 		religion = orthodox
-		size = 250
+		size = 325
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 900
+		size = 1170
 	}
 
 	artisans = {
 		culture = serb
 		religion = orthodox
-		size = 4000
+		size = 5200
 	}
 
 	soldiers = {
 		culture = serb
 		religion = orthodox
-		size = 2025
+		size = 2632
 	}
 
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 55925
+		size = 72702
 	}
 	
 	farmers = {
 		culture = gypsy
 		religion = catholic
-		size = 4500
+		size = 5850
 	}
 	
 	farmers = {
 		culture = gypsy
 		religion = orthodox
-		size = 22000
+		size = 28600
 	}
 	
 	soldiers = {
 		culture = gypsy
 		religion = orthodox
-		size = 6000
+		size = 7800
 	}
 }
 #Bor (220400/55000 POPS)

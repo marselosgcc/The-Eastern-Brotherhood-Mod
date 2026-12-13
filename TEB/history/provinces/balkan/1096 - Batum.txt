@@ -1,4 +1,5 @@
 owner = GEO
+add_core = TIM
 controller = GEO
 add_core = GEO
 trade_goods = fish

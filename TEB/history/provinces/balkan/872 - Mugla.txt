@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = AYD
+add_core = AYD
+controller = AYD
 add_core = TUR
 trade_goods = coal
 life_rating = 35

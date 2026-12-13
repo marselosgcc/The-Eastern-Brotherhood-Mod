@@ -95,6 +95,51 @@ start_date = 1836.1.1
 end_date = 1936.1.1 
 }
 vassal = { 
+first = AYD
+
+second = KZR
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+substate = { 
+first = TIM
+
+second = AMM
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+vassal = { 
+first = ZNG
+
+second = DIY
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+substate = { 
+first = SNC
+
+second = ATK
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+substate = { 
+first = SNC
+
+second = LTK
+
+start_date = 1836.1.1
+
+end_date = 1936.1.1 
+}
+vassal = { 
 first = NET
 
 second = INO

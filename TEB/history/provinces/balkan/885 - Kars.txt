@@ -1,4 +1,5 @@
 owner = ARM
+add_core = UCP
 controller = ARM
 add_core = ARM
 

@@ -888,85 +888,85 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = orthodox
-		size = 500
+		size = 1100
 	}
 
 	bureaucrats = {
 		culture = pomeranian
 		religion = orthodox
-		size = 1375
+		size = 3025
 	}
 
 	officers = {
 		culture = pomeranian
 		religion = catholic
-		size = 500 
+		size = 1100 
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 1075  
+		size = 2365  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = catholic
-		size = 12500
+		size = 27500
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 6000  
+		size = 13200  
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = catholic
-		size = 20100
+		size = 44220
 	}
 	
 	farmers = {
 		culture = western_slavic
 		religion = catholic
-		size = 2750
+		size = 6050
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 500 
+		size = 1100 
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3950
+		size = 8690
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 2500
+		size = 5500
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 5000
+		size = 11000
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 75 
+		size = 165 
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 18750
+		size = 41250
 	}
 }
 #Tuchel (180000/45000 POPS) 
@@ -1898,139 +1898,139 @@
 	aristocrats = {
 		culture = galicja
 		religion = orthodox
-		size = 1575
+		size = 2678
 	}
 
 	bureaucrats = {
 		culture = galicja
 		religion = orthodox
-		size = 225
+		size = 382
 	}
 
 	officers = {
 		culture = galicja
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	clergymen = {
 		culture = galicja
 		religion = orthodox
-		size = 925
+		size = 1572
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 4650
+		size = 7905
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = orthodox
-		size = 1000
+		size = 1700
 	}
 
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 84525
+		size = 143692
 	}
 
 	clergymen = {
 		culture = ukrainian
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	artisans = {
 		culture = ukrainian
 		religion = orthodox
-		size = 200
+		size = 340
 	}
 
 	soldiers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	farmers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 3700
+		size = 6290
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 170
 	}
 	
 	aristocrats = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 170
 	}
 	
 	officers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 170
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3600
+		size = 6120
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 170
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4250
+		size = 7225
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 	
 	officers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 	
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 170
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 920
+		size = 1564
 	}
 }
 #under the rule of Austria in 1836

@@ -5,157 +5,157 @@
 	aristocrats = {
 		culture = lithuanian
 		religion = orthodox
-		size = 500
+		size = 950
 	}
 	
 	officers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 150
+		size = 285
 	}
 	
 	bureaucrats = {
 		culture = lithuanian
 		religion = orthodox
-		size = 150
+		size = 285
 	}
 	
 	clergymen = {
 		culture = lithuanian
 		religion = orthodox
-		size = 150
+		size = 285
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = orthodox
-		size = 2500
+		size = 4750
 	}
 
 	soldiers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 1100
+		size = 2090
 	}
 
 	farmers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 12400
+		size = 23560
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 450
+		size = 855
 	}
 
 	bureaucrats = {
 		culture = polish
 		religion = orthodox
-		size = 225
+		size = 428
 	}
 
 	officers = {
 		culture = polish
 		religion = orthodox
-		size = 250
+		size = 475
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 190
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 3750
+		size = 7125
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 190
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 4325
+		size = 8218
 	}
 	
 	aristocrats = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 190
 	}
 	
 	officers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 190
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 150
+		size = 285
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3250
+		size = 6175
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 150
+		size = 285
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 12450
+		size = 23655
 	}
 	
 	aristocrats = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 	
 	officers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 190
 	}
 }
 #Kaunas (204000/51000 POPS)
@@ -163,109 +163,109 @@
 	aristocrats = {
 		culture = lithuanian
 		religion = orthodox
-		size = 950
+		size = 1330
 	}
 
 	clergymen = {
 		culture = lithuanian
 		religion = orthodox
-		size = 400
+		size = 560
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = orthodox
-		size = 1150
+		size = 1610
 	}
 
 	soldiers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 2100
+		size = 2940
 	}
 
 	farmers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 36500
+		size = 51100
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 250
+		size = 350
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 140
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 150
+		size = 210
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 140
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 550
+		size = 770
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 140
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1800
+		size = 2520
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 140
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 7050
+		size = 9870
 	}
 	
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 140
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 140
 	}
 
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 140
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 140
 	}
 }
 #Marjampole (240000/60000 POPS)

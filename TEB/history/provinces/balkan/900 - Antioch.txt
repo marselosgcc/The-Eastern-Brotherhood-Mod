@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = ATK
+add_core = KDS
+add_core = ATK
+controller = ATK
 add_core = TUR
 add_core = SYR
 add_core = ARU

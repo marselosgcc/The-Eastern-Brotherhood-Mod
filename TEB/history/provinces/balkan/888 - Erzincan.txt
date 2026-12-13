@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = UCP
+add_core = UCP
+add_core = TIM
+controller = UCP
 add_core = TUR
 add_core = ARM
 add_core = KDS

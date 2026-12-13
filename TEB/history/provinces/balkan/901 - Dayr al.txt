@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = ZNG
+add_core = ZNG
+controller = ZNG
 add_core = TUR
 add_core = KDS
 add_core = SYR

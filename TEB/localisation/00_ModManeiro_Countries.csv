@@ -460,11 +460,11 @@ CND_ADJ;Candar;;;;;;;;;;;;;x
 CND_absolute_monarchy;Candar;;;;;;;;;;;;;x
 CND_prussian_constitutionalism;Candar;;;;;;;;;;;;;x
 CND_hms_government;Candar;;;;;;;;;;;;;x
-CND_democracy;Candar;;;;;;;;;;;;;x
-CND_presidential_dictatorship;Candar;;;;;;;;;;;;;x
-CND_bourgeois_dictatorship;Candar;;;;;;;;;;;;;x
-CND_proletarian_dictatorship;Candar;;;;;;;;;;;;;x
-CND_fascist_dictatorship;Candar;;;;;;;;;;;;;x
+CND_democracy;Kastamonu;;;;;;;;;;;;;x
+CND_presidential_dictatorship;Kastamonu;;;;;;;;;;;;;x
+CND_bourgeois_dictatorship;Candar Republic;;;;;;;;;;;;;x
+CND_proletarian_dictatorship;Red Kastamonu;;;;;;;;;;;;;x
+CND_fascist_dictatorship;Pontic Empire;;;;;;;;;;;;;x
 CND_dominion;Candar;;;;;;;;;;;;;x
 CND_theocracy;Candar;;;;;;;;;;;;;x
 CND_colonial_company;Candar;;;;;;;;;;;;;x
@@ -481,16 +481,172 @@ DYL_fascist_dictatorship;Doryleion;;;;;;;;;;;;;x
 DYL_dominion;Doryleion;;;;;;;;;;;;;x
 DYL_theocracy;Doryleion;;;;;;;;;;;;;x
 DYL_colonial_company;Doryleion;;;;;;;;;;;;;x
-KZR;Kazareli;;;;;;;;;;;;;x
+KZR;Khazaria;;;;;;;;;;;;;x
 KZR_ADJ;Khazar;;;;;;;;;;;;;x
-KZR_absolute_monarchy;Kazareli;;;;;;;;;;;;;x
-KZR_prussian_constitutionalism;Kazareli;;;;;;;;;;;;;x
-KZR_hms_government;Kazareli;;;;;;;;;;;;;x
+KZR_absolute_monarchy;Khazar Khanate;;;;;;;;;;;;;x
+KZR_prussian_constitutionalism;Khazar Khanate;;;;;;;;;;;;;x
+KZR_hms_government;Khazaria;;;;;;;;;;;;;x
 KZR_democracy;Kazareli;;;;;;;;;;;;;x
-KZR_presidential_dictatorship;Kazareli;;;;;;;;;;;;;x
-KZR_bourgeois_dictatorship;Kazareli;;;;;;;;;;;;;x
-KZR_proletarian_dictatorship;Kazareli;;;;;;;;;;;;;x
-KZR_fascist_dictatorship;Kazareli;;;;;;;;;;;;;x
+KZR_presidential_dictatorship;Khazar Republic;;;;;;;;;;;;;x
+KZR_bourgeois_dictatorship;Kazareli Republic;;;;;;;;;;;;;x
+KZR_proletarian_dictatorship;SSR Khazaria;;;;;;;;;;;;;x
+KZR_fascist_dictatorship;South Khazaria;;;;;;;;;;;;;x
 KZR_dominion;Kazareli;;;;;;;;;;;;;x
-KZR_theocracy;Kazareli;;;;;;;;;;;;;x
+KZR_theocracy;Khazar Rabbinate;;;;;;;;;;;;;x
 KZR_colonial_company;Kazareli;;;;;;;;;;;;;x
+OTM;Osmanoglu;;;;;;;;;;;;;x
+OTM_ADJ;Ottoman;;;;;;;;;;;;;x
+OTM_absolute_monarchy;Osmanoglu-Karasir;;;;;;;;;;;;;x
+OTM_prussian_constitutionalism;Ottoman-Karasir;;;;;;;;;;;;;x
+OTM_hms_government;Karasir;;;;;;;;;;;;;x
+OTM_democracy;Ottoman;;;;;;;;;;;;;x
+OTM_presidential_dictatorship;Karasir;;;;;;;;;;;;;x
+OTM_bourgeois_dictatorship;Osmanoglu;;;;;;;;;;;;;x
+OTM_proletarian_dictatorship;Osmanoglu;;;;;;;;;;;;;x
+OTM_fascist_dictatorship;Ottoman Republic;;;;;;;;;;;;;x
+OTM_dominion;Osmanoglu;;;;;;;;;;;;;x
+OTM_theocracy;Ottoman Caliphate;;;;;;;;;;;;;x
+OTM_colonial_company;Ottoman-Karasir;;;;;;;;;;;;;x
+AYD;Aydin;;;;;;;;;;;;;x
+AYD_ADJ;Aydinli;;;;;;;;;;;;;x
+AYD_absolute_monarchy;Aydin;;;;;;;;;;;;;x
+AYD_prussian_constitutionalism;Aydin;;;;;;;;;;;;;x
+AYD_hms_government;Aydin;;;;;;;;;;;;;x
+AYD_democracy;Aydin;;;;;;;;;;;;;x
+AYD_presidential_dictatorship;Aydin;;;;;;;;;;;;;x
+AYD_bourgeois_dictatorship;Aydin;;;;;;;;;;;;;x
+AYD_proletarian_dictatorship;Aydin;;;;;;;;;;;;;x
+AYD_fascist_dictatorship;Aydin;;;;;;;;;;;;;x
+AYD_dominion;Aydin;;;;;;;;;;;;;x
+AYD_theocracy;Aydin;;;;;;;;;;;;;x
+AYD_colonial_company;Aydin;;;;;;;;;;;;;x
+TIM;Timurid;;;;;;;;;;;;;x
+TIM_ADJ;Timurid;;;;;;;;;;;;;x
+TIM_absolute_monarchy;Timurid;;;;;;;;;;;;;x
+TIM_prussian_constitutionalism;Timurid;;;;;;;;;;;;;x
+TIM_hms_government;Timurid;;;;;;;;;;;;;x
+TIM_democracy;Timurid;;;;;;;;;;;;;x
+TIM_presidential_dictatorship;Timurid;;;;;;;;;;;;;x
+TIM_bourgeois_dictatorship;Timurid;;;;;;;;;;;;;x
+TIM_proletarian_dictatorship;Timurid;;;;;;;;;;;;;x
+TIM_fascist_dictatorship;Timurid;;;;;;;;;;;;;x
+TIM_dominion;Timurid;;;;;;;;;;;;;x
+TIM_theocracy;Timurid;;;;;;;;;;;;;x
+TIM_colonial_company;Timurid;;;;;;;;;;;;;x
+SNC;Sancak;;;;;;;;;;;;;x
+SNC_ADJ;Sancakarli;;;;;;;;;;;;;x
+SNC_absolute_monarchy;Sancak;;;;;;;;;;;;;x
+SNC_prussian_constitutionalism;Sancak;;;;;;;;;;;;;x
+SNC_hms_government;Sancak;;;;;;;;;;;;;x
+SNC_democracy;Sancak;;;;;;;;;;;;;x
+SNC_presidential_dictatorship;Sancak;;;;;;;;;;;;;x
+SNC_bourgeois_dictatorship;Sancak;;;;;;;;;;;;;x
+SNC_proletarian_dictatorship;Sancak;;;;;;;;;;;;;x
+SNC_fascist_dictatorship;Sancak;;;;;;;;;;;;;x
+SNC_dominion;Sancak;;;;;;;;;;;;;x
+SNC_theocracy;Sancak;;;;;;;;;;;;;x
+SNC_colonial_company;Sancak;;;;;;;;;;;;;x
+ATK;Antiochia;;;;;;;;;;;;;x
+ATK_ADJ;Antiochese;;;;;;;;;;;;;x
+ATK_absolute_monarchy;Antiochia;;;;;;;;;;;;;x
+ATK_prussian_constitutionalism;Antiochia;;;;;;;;;;;;;x
+ATK_hms_government;Antiochia;;;;;;;;;;;;;x
+ATK_democracy;Antiochia;;;;;;;;;;;;;x
+ATK_presidential_dictatorship;Antiochia;;;;;;;;;;;;;x
+ATK_bourgeois_dictatorship;Antiochia;;;;;;;;;;;;;x
+ATK_proletarian_dictatorship;Antiochia;;;;;;;;;;;;;x
+ATK_fascist_dictatorship;Antiochia;;;;;;;;;;;;;x
+ATK_dominion;Antiochia;;;;;;;;;;;;;x
+ATK_theocracy;Antiochia;;;;;;;;;;;;;x
+ATK_colonial_company;Antiochia;;;;;;;;;;;;;x
+LTK;Latakia;;;;;;;;;;;;;x
+LTK_ADJ;Latak;;;;;;;;;;;;;x
+LTK_absolute_monarchy;Latakia;;;;;;;;;;;;;x
+LTK_prussian_constitutionalism;Latakia;;;;;;;;;;;;;x
+LTK_hms_government;Latakia;;;;;;;;;;;;;x
+LTK_democracy;Latakia;;;;;;;;;;;;;x
+LTK_presidential_dictatorship;Latakia;;;;;;;;;;;;;x
+LTK_bourgeois_dictatorship;Latakia;;;;;;;;;;;;;x
+LTK_proletarian_dictatorship;Latakia;;;;;;;;;;;;;x
+LTK_fascist_dictatorship;Latakia;;;;;;;;;;;;;x
+LTK_dominion;Latakia;;;;;;;;;;;;;x
+LTK_theocracy;Latakia;;;;;;;;;;;;;x
+LTK_colonial_company;Latakia;;;;;;;;;;;;;x
+ZNG;Zengid;;;;;;;;;;;;;x
+ZNG_ADJ;Zengid;;;;;;;;;;;;;x
+ZNG_absolute_monarchy;Zengid;;;;;;;;;;;;;x
+ZNG_prussian_constitutionalism;Zengid;;;;;;;;;;;;;x
+ZNG_hms_government;Zengid;;;;;;;;;;;;;x
+ZNG_democracy;Zengid;;;;;;;;;;;;;x
+ZNG_presidential_dictatorship;Zengid;;;;;;;;;;;;;x
+ZNG_bourgeois_dictatorship;Zengid;;;;;;;;;;;;;x
+ZNG_proletarian_dictatorship;Zengid;;;;;;;;;;;;;x
+ZNG_fascist_dictatorship;Zengid;;;;;;;;;;;;;x
+ZNG_dominion;Zengid;;;;;;;;;;;;;x
+ZNG_theocracy;Zengid;;;;;;;;;;;;;x
+ZNG_colonial_company;Zengid;;;;;;;;;;;;;x
+AMM;Armenia Minor;;;;;;;;;;;;;x
+AMM_ADJ;Armenian;;;;;;;;;;;;;x
+AMM_absolute_monarchy;Armenia Minor;;;;;;;;;;;;;x
+AMM_prussian_constitutionalism;Armenia Minor;;;;;;;;;;;;;x
+AMM_hms_government;Armenia Minor;;;;;;;;;;;;;x
+AMM_democracy;Armenia Minor;;;;;;;;;;;;;x
+AMM_presidential_dictatorship;Armenia Minor;;;;;;;;;;;;;x
+AMM_bourgeois_dictatorship;Armenia Minor;;;;;;;;;;;;;x
+AMM_proletarian_dictatorship;Armenia Minor;;;;;;;;;;;;;x
+AMM_fascist_dictatorship;Armenia Minor;;;;;;;;;;;;;x
+AMM_dominion;Armenia Minor;;;;;;;;;;;;;x
+AMM_theocracy;Armenia Minor;;;;;;;;;;;;;x
+AMM_colonial_company;Armenia Minor;;;;;;;;;;;;;x
+DIY;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_ADJ;Dustakid;;;;;;;;;;;;;x
+DIY_absolute_monarchy;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_prussian_constitutionalism;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_hms_government;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_democracy;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_presidential_dictatorship;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_bourgeois_dictatorship;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_proletarian_dictatorship;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_fascist_dictatorship;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_dominion;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_theocracy;Dustakid-Seljuk;;;;;;;;;;;;;x
+DIY_colonial_company;Dustakid-Seljuk;;;;;;;;;;;;;x
+RMM;Rum;;;;;;;;;;;;;x
+RMM_ADJ;Seljuk;;;;;;;;;;;;;x
+RMM_absolute_monarchy;Rum;;;;;;;;;;;;;x
+RMM_prussian_constitutionalism;Rum;;;;;;;;;;;;;x
+RMM_hms_government;Rum;;;;;;;;;;;;;x
+RMM_democracy;Rum;;;;;;;;;;;;;x
+RMM_presidential_dictatorship;Rum;;;;;;;;;;;;;x
+RMM_bourgeois_dictatorship;Rum;;;;;;;;;;;;;x
+RMM_proletarian_dictatorship;Rum;;;;;;;;;;;;;x
+RMM_fascist_dictatorship;Rum;;;;;;;;;;;;;x
+RMM_dominion;Rum;;;;;;;;;;;;;x
+RMM_theocracy;Rum;;;;;;;;;;;;;x
+RMM_colonial_company;Rum;;;;;;;;;;;;;x
+CPP;Cappadocia;;;;;;;;;;;;;x
+CPP_ADJ;CPP;;;;;;;;;;;;;x
+CPP_absolute_monarchy;Cappadocia;;;;;;;;;;;;;x
+CPP_prussian_constitutionalism;Cappadocia;;;;;;;;;;;;;x
+CPP_hms_government;Cappadocia;;;;;;;;;;;;;x
+CPP_democracy;Cappadocia;;;;;;;;;;;;;x
+CPP_presidential_dictatorship;Cappadocia;;;;;;;;;;;;;x
+CPP_bourgeois_dictatorship;Cappadocia;;;;;;;;;;;;;x
+CPP_proletarian_dictatorship;Cappadocia;;;;;;;;;;;;;x
+CPP_fascist_dictatorship;Cappadocia;;;;;;;;;;;;;x
+CPP_dominion;Cappadocia;;;;;;;;;;;;;x
+CPP_theocracy;Cappadocia;;;;;;;;;;;;;x
+CPP_colonial_company;Cappadocia;;;;;;;;;;;;;x
+UCP;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_ADJ;Kurdish;;;;;;;;;;;;;x
+UCP_absolute_monarchy;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_prussian_constitutionalism;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_hms_government;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_democracy;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_presidential_dictatorship;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_bourgeois_dictatorship;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_proletarian_dictatorship;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_fascist_dictatorship;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_dominion;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_theocracy;United Kurdish Principalities;;;;;;;;;;;;;x
+UCP_colonial_company;United Kurdish Principalities;;;;;;;;;;;;;x

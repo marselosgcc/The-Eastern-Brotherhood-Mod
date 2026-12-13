@@ -842,61 +842,111 @@
 	aristocrats = {
 		culture = pueblo
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = pueblo
 		religion = animist
-		size = 36
+		size = 33
 	}
 
 	artisans = {
 		culture = pueblo
 		religion = animist
-		size = 75
+		size = 70
 	}
 
 	soldiers = {
 		culture = pueblo
 		religion = animist
-		size = 12
+		size = 11
 	}
 
 	farmers = {
 		culture = pueblo
 		religion = animist
-		size = 1000
+		size = 931
 	}
 
 	aristocrats = {
 		culture = native_american_minor
 		religion = animist
-		size = 12
+		size = 11
 	}
 
 	clergymen = {
 		culture = native_american_minor
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	artisans = {
 		culture = native_american_minor
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = native_american_minor
 		religion = animist
-		size = 12
+		size = 11
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 850
+		size = 792
+	}
+	aristocrats = {
+		culture = dakotan
+		religion = animist
+		size = 2
+	}
+	clergymen = {
+		culture = dakotan
+		religion = animist
+		size = 3
+	}
+	artisans = {
+		culture = dakotan
+		religion = animist
+		size = 5
+	}
+	soldiers = {
+		culture = dakotan
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = dakotan
+		religion = animist
+		size = 69
+	}
+	aristocrats = {
+		culture = dakotan
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = dakotan
+		religion = animist
+		size = 2
+	}
+	artisans = {
+		culture = dakotan
+		religion = animist
+		size = 4
+	}
+	soldiers = {
+		culture = dakotan
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = dakotan
+		religion = animist
+		size = 58
 	}
 }
 #Matamoros (28000/7000 POPS)

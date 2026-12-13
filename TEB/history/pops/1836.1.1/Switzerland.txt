@@ -440,49 +440,49 @@
 	aristocrats = {
 		culture = swiss_italian
 		religion = catholic
-		size = 250
+		size = 488
 	}
 
 	bureaucrats = {
 		culture = swiss_italian
 		religion = catholic
-		size = 100
+		size = 195
 	}
 
 	officers = {
 		culture = swiss_italian
 		religion = catholic
-		size = 50
+		size = 98
 	}
 
 	clergymen = {
 		culture = swiss_italian
 		religion = catholic
-		size = 275
+		size = 536
 	}
 
 	artisans = {
 		culture = swiss_italian
 		religion = catholic
-		size = 11250
+		size = 21938
 	}
 
 	soldiers = {
 		culture = swiss_italian
 		religion = catholic
-		size = 1100
+		size = 2145
 	}
 
 	farmers = {
 		culture = swiss_italian
 		religion = catholic
-		size = 30675
+		size = 59816
 	}
 	
 	farmers = {
 		culture = swiss_italian
 		religion = reformed
-		size = 2400
+		size = 4680
 	}
 }
 #Chur (80000/20000 POPS)
@@ -490,63 +490,93 @@
 	aristocrats = {
 		culture = romansh
 		religion = catholic
-		size = 100
+		size = 250
 	}
 
 	clergymen = {
 		culture = romansh
 		religion = catholic
-		size = 275
+		size = 688
 	}
 
 	artisans = {
 		culture = romansh
 		religion = catholic
-		size = 650
+		size = 1625
 	}
 
 	soldiers = {
 		culture = swiss_german
 		religion = catholic
-		size = 1100
+		size = 1832
 	}
 
 	farmers = {
 		culture = romansh
 		religion = catholic
-		size = 8875
+		size = 22188
 	}
 
 	aristocrats = {
 		culture = swiss_german
 		religion = reformed
-		size = 50
+		size = 82
 	}
 
 	clergymen = {
 		culture = swiss_german
 		religion = reformed
-		size = 50
+		size = 85
 	}
 
 	artisans = {
 		culture = swiss_german
 		religion = reformed
-		size = 350
+		size = 582
 	}
 
 	soldiers = {
 		culture = swiss_german
 		religion = reformed
-		size = 75
+		size = 125
 	}
 
 	farmers = {
 		culture = swiss_german
 		religion = reformed
-		size = 6475
+		size = 10792
 	}
 
+	soldiers = {
+		culture = romansh
+		religion = catholic
+		size = 918
+	}
+	aristocrats = {
+		culture = romansh
+		religion = reformed
+		size = 42
+	}
+	clergymen = {
+		culture = romansh
+		religion = reformed
+		size = 40
+	}
+	artisans = {
+		culture = romansh
+		religion = reformed
+		size = 292
+	}
+	soldiers = {
+		culture = romansh
+		religion = reformed
+		size = 62
+	}
+	farmers = {
+		culture = romansh
+		religion = reformed
+		size = 5395
+	}
 }
 #Fribourg
 3250 = {

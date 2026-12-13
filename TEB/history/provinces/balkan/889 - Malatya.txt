@@ -1,5 +1,8 @@
-owner = TUR
-controller = TUR
+owner = RMM
+add_core = UCP
+add_core = RMM
+add_core = ZNG
+controller = RMM
 add_core = TUR
 add_core = KDS
 trade_goods = iron

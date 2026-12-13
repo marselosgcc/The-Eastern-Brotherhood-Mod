@@ -1815,55 +1815,100 @@
 	aristocrats = {
 		culture = greek
 		religion = catholic
-		size = 100
+		size = 96
 	}
 
 	clergymen = {
 		culture = greek
 		religion = catholic
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = greek
 		religion = catholic
-		size = 250
+		size = 240
 	}
 
 	soldiers = {
 		culture = greek
 		religion = catholic
-		size = 125
+		size = 120
 	}
 
 	farmers = {
 		culture = greek
 		religion = catholic
-		size = 500
+		size = 479
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 500
+		size = 479
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 9125
+		size = 8744
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 1
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 10
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 21
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 21
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 381
 	}
 }
 #Rhodes (32000/8000 POPS)

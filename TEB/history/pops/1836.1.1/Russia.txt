@@ -4905,10 +4905,9 @@
 		size = 350
 	}
 
-
 	farmers = {
-		culture = ukrainian
-		religion = orthodox
+		culture = russian
+		religion = sunni
 		size = 6600
 	}
 
@@ -4973,10 +4972,22 @@
 		size = 1500
 	}
 
+	clergymen = {
+		culture = circassian
+		religion = orthodox
+		size = 6000
+	}
+
 	artisans = {
 		culture = circassian
 		religion = sunni
 		size = 7500
+	}
+	
+	artisans = {
+		culture = circassian
+		religion = orthodox
+		size = 10000
 	}
 
 	soldiers = {
@@ -4988,7 +4999,13 @@
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 118250
+		size = 30000
+	}
+
+	farmers = {
+		culture = circassian
+		religion = orthodox
+		size = 67000
 	}
 }
 #Stavropol (188000/47000 POPS)
@@ -5146,6 +5163,18 @@
 		religion = sunni
 		size = 1425
 	}
+	
+	bureaucrats = {
+		culture = circassian
+		religion = orthodox
+		size = 3000
+	}
+	
+	bureaucrats = {
+		culture = circassian
+		religion = sunni
+		size = 50
+	}
 
 	clergymen = {
 		culture = circassian
@@ -5168,7 +5197,19 @@
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 212175
+		size = 160175
+	}
+
+	soldiers = {
+		culture = russian
+		religion = sunni
+		size = 3000
+	}
+
+	farmers = {
+		culture = circassian
+		religion = orthodox
+		size = 50025
 	}
 }
 #Dagestan Region (324000)
@@ -5362,27 +5403,39 @@
 #Vladikavkaz (76000/19000 POPS)
 1054 = {
 	bureaucrats = {
-		culture = russian
+		culture = georgian
+		religion = sunni
+		size = 1000
+	}
+
+	clergymen = {
+		culture = georgian
+		religion = sunni
+		size = 250
+	}
+	
+	bureaucrats = {
+		culture = georgian
+		religion = orthodox
+		size = 200
+	}
+
+	clergymen = {
+		culture = georgian
 		religion = orthodox
 		size = 100
 	}
 
-	clergymen = {
-		culture = russian
-		religion = orthodox
-		size = 25
-	}
-
 	artisans = {
 		culture = russian
-		religion = orthodox
-		size = 50
+		religion = sunni
+		size = 1500
 	}
 
 	soldiers = {
-		culture = russian
+		culture = circassian
 		religion = orthodox
-		size = 825
+		size = 2000
 	}
 
 	aristocrats = {
@@ -5412,13 +5465,19 @@
 	soldiers = {
 		culture = circassian
 		religion = sunni
-		size = 20000
+		size = 40000
 	}
 
 	farmers = {
 		culture = circassian
 		religion = animist
-		size = 104250
+		size = 84250
+	}
+	
+	farmers = {
+		culture = circassian
+		religion = orthodox
+		size = 1000
 	}
 }
 #Grozny (68000/17000 POPS)
@@ -5458,13 +5517,43 @@
 	aristocrats = {
 		culture = circassian
 		religion = sunni
-		size = 675
+		size = 625
+	}
+	
+	aristocrats = {
+		culture = circassian
+		religion = orthodox
+		size = 50
+	}
+	
+	bureaucrats = {
+		culture = georgian
+		religion = sunni
+		size = 300
+	}
+	
+	bureaucrats = {
+		culture = georgian
+		religion = orthodox
+		size = 100
+	}
+	
+	bureaucrats = {
+		culture = circassian
+		religion = sunni
+		size = 200
+	}
+	
+	clergymen = {
+		culture = circassian
+		religion = orthodox
+		size = 100
 	}
 
 	clergymen = {
 		culture = circassian
 		religion = sunni
-		size = 1350
+		size = 2250
 	}
 
 	officers = {
@@ -5476,24 +5565,30 @@
 	artisans = {
 		culture = circassian
 		religion = sunni
-		size = 1700
+		size = 27000
 	}
 
 	soldiers = {
 		culture = circassian
 		religion = sunni
-		size = 13350
+		size = 12350
+	}
+
+	soldiers = {
+		culture = circassian
+		religion = orthodox
+		size = 1000
 	}
 
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 175875
+		size = 155875
 	}
 	
 	farmers = {
 		culture = circassian
-		religion = sunni
+		religion = orthodox
 		size = 25875
 	}
 }

@@ -1,4 +1,5 @@
 owner = CAN
+add_core = NEN
 controller = CAN
 add_core = CAN
 trade_goods = timber

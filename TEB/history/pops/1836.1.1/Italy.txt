@@ -2388,25 +2388,25 @@
 	clergymen = {
 		culture = north_italian
 		religion = catholic
-		size = 100
+		size = 130
 	}
 
 	artisans = {
 		culture = north_italian
 		religion = catholic
-		size = 500
+		size = 650
 	}
 
 	soldiers = {
 		culture = north_italian
 		religion = catholic
-		size = 300
+		size = 390
 	}
 
 	farmers = {
 		culture = north_italian
 		religion = catholic
-		size = 30000
+		size = 39000
 	}
 
 }

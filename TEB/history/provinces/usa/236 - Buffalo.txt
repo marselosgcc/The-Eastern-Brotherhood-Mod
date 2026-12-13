@@ -1,4 +1,5 @@
 owner = USA
+add_core = NEN
 controller = USA
 add_core = USA
 trade_goods = timber

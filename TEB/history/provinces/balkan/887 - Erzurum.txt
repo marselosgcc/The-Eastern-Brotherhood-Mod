@@ -1,4 +1,6 @@
 owner = ARM
+add_core = UCP
+add_core = TIM
 controller = ARM
 add_core = ARM
 add_core = TUR

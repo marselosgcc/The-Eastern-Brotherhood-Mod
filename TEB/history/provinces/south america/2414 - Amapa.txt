@@ -1,4 +1,5 @@
 owner = ASY
+add_core = UCP
 controller = ASY
 add_core = ASY
 add_core = KDS

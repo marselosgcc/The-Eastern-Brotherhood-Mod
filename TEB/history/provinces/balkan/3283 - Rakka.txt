@@ -1,4 +1,5 @@
 owner = ASY
+add_core = ZNG
 controller = ASY
 add_core = ASY
 add_core = ARU

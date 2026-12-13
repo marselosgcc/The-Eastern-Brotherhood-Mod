@@ -1,4 +1,5 @@
 owner = DAR
+add_core = KBO
 controller = DAR
 add_core = DAR
 trade_goods = cotton

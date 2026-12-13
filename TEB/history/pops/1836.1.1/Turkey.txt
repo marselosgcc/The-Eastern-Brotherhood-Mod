@@ -139,85 +139,155 @@
 	aristocrats = {
 		culture = hungarian
 		religion = sunni
-		size = 1550
+		size = 1485
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 1250
+		size = 1198
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 7500
+		size = 7187
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 21275
+		size = 20386
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 1000
+		size = 958
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 5500
+		size = 5270
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 17100
+		size = 16385
 	}
 	
 	soldiers = {
 		culture = hungarian
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	clergymen = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 
 	artisans = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 
 	farmers = {
 		culture = hungarian
 		religion = orthodox
-		size = 30825
+		size = 29537
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 2500
+		size = 2396
+	}
+	aristocrats = {
+		culture = hungarian
+		religion = shiite
+		size = 65
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 52
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 313
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 889
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 42
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 230
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 715
+	}
+	soldiers = {
+		culture = hungarian
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	artisans = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	farmers = {
+		culture = hungarian
+		religion = shiite
+		size = 1288
+	}
+	artisans = {
+		culture = sephardic
+		religion = shiite
+		size = 104
 	}
 }
 #Gelibolu (80000/20000 POPS)
@@ -225,109 +295,199 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 375
+		size = 359
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 1000
+		size = 958
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 550
+		size = 527
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1054
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 30000
+		size = 28746
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 300
+		size = 287
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 15000
+		size = 14373
 	}
 	
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 	
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 10450
+		size = 10013
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 18225
+		size = 17463
 	}
 	
 	aristocrats = {
 		culture = hungarian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 	
 	soldiers = {
 		culture = hungarian
 		religion = orthodox
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = hungarian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	artisans = {
 		culture = hungarian
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	farmers = {
 		culture = hungarian
 		religion = orthodox
-		size = 5475
+		size = 5246
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 2500
+		size = 2396
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 16
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 23
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 46
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1254
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 13
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 627
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 437
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 762
+	}
+	aristocrats = {
+		culture = hungarian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	soldiers = {
+		culture = hungarian
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = hungarian
+		religion = shiite
+		size = 8
+	}
+	artisans = {
+		culture = hungarian
+		religion = shiite
+		size = 84
+	}
+	farmers = {
+		culture = hungarian
+		religion = shiite
+		size = 229
+	}
+	artisans = {
+		culture = sephardic
+		religion = shiite
+		size = 104
 	}
 }
 #Istanbul Region (1268000)
@@ -337,276 +497,446 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 2750
+		size = 2635
 	}
 
 	bureaucrats = {
 		culture = turkish
 		religion = sunni
-		size = 6700
+		size = 6420
 	}
 
 	officers = {
 		culture = turkish
 		religion = sunni
+		size = 1102
+	}
+
+	clergymen = {
+		culture = turkish
+		religion = sunni
+		size = 10780
+	}
+
+	artisans = {
+		culture = turkish
+		religion = sunni
+		size = 38329
+	}
+
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 20089
+	}
+
+	soldiers = {
+		culture = turkish
+		religion = sunni
+		size = 8624
+	}
+
+	farmers = {
+		culture = turkish
+		religion = sunni
+		size = 156835
+	}
+	
+	artisans = {
+		culture = turkish
+		religion = manichaeism
+		size = 9582
+	}
+
+	farmers = {
+		culture = turkish
+		religion = manichaeism
+		size = 34496
+	}
+
+	craftsmen = {
+		culture = turkish
+		religion = sunni
+		size = 2875
+	}
+
+	farmers = {
+		culture = turkish
+		religion = sunni
+		size = 156835
+	}
+
+
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 50184
+	}
+	
+	craftsmen = {
+		culture = turkish
+		religion = sunni
+		size = 33633
+	}
+	
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 7792
+	}
+
+	clerks = {
+		culture = turkish
+		religion = sunni
+		size = 4312
+	}
+
+	clerks = {
+		culture = turkish
+		religion = shiite
+		size = 4688
+	}
+	
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 1150
+	}
+	
+	officers = {
+		culture = greek
+		religion = orthodox
 		size = 1150
 	}
 
-	clergymen = {
-		culture = turkish
-		religion = sunni
-		size = 11250
-	}
-
-	artisans = {
-		culture = turkish
-		religion = sunni
-		size = 40000
-	}
-
-	artisans = {
-		culture = turkish
-		religion = shiite
-		size = 18000
-	}
-
-	soldiers = {
-		culture = turkish
-		religion = sunni
-		size = 9000
-	}
-
-	farmers = {
-		culture = turkish
-		religion = sunni
-		size = 163675
-	}
-	
-	artisans = {
-		culture = turkish
-		religion = manichaeism
-		size = 10000
-	}
-
-	farmers = {
-		culture = turkish
-		religion = manichaeism
-		size = 36000
-	}
-
-	craftsmen = {
-		culture = turkish
-		religion = sunni
-		size = 3000
-	}
-
-	farmers = {
-		culture = turkish
-		religion = sunni
-		size = 163675
-	}
-
-
-	farmers = {
-		culture = turkish
-		religion = shiite
-		size = 35000
-	}
-	
-	craftsmen = {
-		culture = turkish
-		religion = sunni
-		size = 35100
-	}
-	
-	craftsmen = {
-		culture = turkish
-		religion = shiite
-		size = 6200
-	}
-
-	clerks = {
-		culture = turkish
-		religion = sunni
-		size = 4500
-	}
-
-	clerks = {
-		culture = turkish
-		religion = shiite
-		size = 4500
-	}
-	
-	aristocrats = {
-		culture = greek
-		religion = orthodox
-		size = 1200
-	}
-	
-	officers = {
-		culture = greek
-		religion = orthodox
-		size = 1200
-	}
-
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 3000
+		size = 2875
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 5500
+		size = 5270
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 25000
+		size = 23955
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 40900
+		size = 39191
 	}
 	aristocrats = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 	
 	officers = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 	
 	soldiers = {
 		culture = hungarian
 		religion = orthodox
-		size = 3120
+		size = 2990
 	}
 
 	clergymen = {
 		culture = hungarian
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 
 	artisans = {
 		culture = hungarian
 		religion = orthodox
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = hungarian
 		religion = orthodox
-		size = 475
+		size = 455
 	}
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 225
+		size = 216
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 22775
+		size = 21823
 	}
 
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 100
+		size = 96
 	}
 	
 	soldiers = {
 		culture = sephardic
 		religion = jewish
-		size = 600
+		size = 575
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 1025
+		size = 982
 	}
 	
 	farmers = {
 		culture = sephardic
 		religion = jewish
-		size = 28300
+		size = 27117
 	}
 
 	clergymen = {
 		culture = north_italian
 		religion = catholic
-		size = 100
+		size = 96
 	}
 
 	artisans = {
 		culture = north_italian
 		religion = catholic
-		size = 7750
+		size = 7426
 	}
 	
 	soldiers = {
 		culture = north_italian
 		religion = catholic
-		size = 200
+		size = 192
 	}
 	
 	farmers = {
 		culture = north_italian
 		religion = catholic
-		size = 1000
+		size = 958
 	}
 
 	slaves = {
 		culture = greek
 		religion = orthodox
-		size = 500
+		size = 479
 	}
 
 	slaves = {
 		culture = circassian
 		religion = orthodox
-		size = 500
+		size = 479
 	}
 
 	slaves = {
 		culture = forest_bantu #african_minor
 		religion = animist
-		size = 3500
+		size = 3354
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 115
+	}
+	bureaucrats = {
+		culture = turkish
+		religion = shiite
+		size = 280
+	}
+	officers = {
+		culture = turkish
+		religion = shiite
+		size = 48
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 470
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 376
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 50
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 50
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 125
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 230
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 1045
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 1709
+	}
+	aristocrats = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	officers = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	soldiers = {
+		culture = hungarian
+		religion = shiite
+		size = 130
+	}
+	clergymen = {
+		culture = hungarian
+		religion = shiite
+		size = 50
+	}
+	artisans = {
+		culture = hungarian
+		religion = shiite
+		size = 209
+	}
+	farmers = {
+		culture = hungarian
+		religion = shiite
+		size = 20
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 9
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 209
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 952
+	}
+	clergymen = {
+		culture = sephardic
+		religion = shiite
+		size = 4
+	}
+	soldiers = {
+		culture = sephardic
+		religion = shiite
+		size = 25
+	}
+	artisans = {
+		culture = sephardic
+		religion = shiite
+		size = 43
+	}
+	farmers = {
+		culture = sephardic
+		religion = shiite
+		size = 1183
+	}
+	clergymen = {
+		culture = north_italian
+		religion = shiite
+		size = 4
+	}
+	artisans = {
+		culture = north_italian
+		religion = shiite
+		size = 324
+	}
+	soldiers = {
+		culture = north_italian
+		religion = shiite
+		size = 8
+	}
+	farmers = {
+		culture = north_italian
+		religion = shiite
+		size = 42
+	}
+	slaves = {
+		culture = greek
+		religion = shiite
+		size = 21
+	}
+	slaves = {
+		culture = circassian
+		religion = shiite
+		size = 21
+	}
+	slaves = {
+		culture = forest_bantu #african_minor
+		religion = shiite
+		size = 146
 	}
 }
 #Uskudar (188000/47000 POPS)
@@ -614,97 +944,162 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 450
+		size = 431
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 300
+		size = 287
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1054
 	}
 	
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2470
+		size = 2367
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 29250
+		size = 28028
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = shiite
-		size = 20000
+		size = 24314
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 74000
+		size = 70908
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 125
+		size = 120
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 125
+		size = 120
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 3500
+		size = 3354
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 8375
+		size = 8025
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 2500
+		size = 2396
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 3450
+		size = 3306
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 19
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 13
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 46
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 103
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 146
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 350
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 104
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 144
 	}
 }
 #Izmit (316000/79000 POPS)
@@ -712,85 +1107,155 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1054
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 575
+		size = 551
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 3375
+		size = 3234
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 800
+		size = 767
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 50250
+		size = 48150
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 450
+		size = 431
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 8475
+		size = 8121
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 125
+		size = 120
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 125
+		size = 120
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 700
+		size = 671
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 13375
+		size = 12816
 	}
 
 	slaves = {
 		culture = forest_bantu #african_minor
 		religion = animist
-		size = 500
+		size = 479
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 46
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 24
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 141
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 33
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2100
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 19
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 354
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 29
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 559
+	}
+	slaves = {
+		culture = forest_bantu #african_minor
+		religion = shiite
+		size = 21
 	}
 }
 #Hudavendigar Region (736000)
@@ -800,147 +1265,267 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 1150
+		size = 1102
 	}
 
 	bureaucrats = {
 		culture = turkish
 		religion = sunni
-		size = 325
+		size = 311
 	}
 
 	officers = {
 		culture = turkish
 		religion = sunni
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 750
+		size = 719
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 6000
+		size = 5749
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 25000
+		size = 23955
 	}
 	
 
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 1000
+		size = 958
 	}
 	
 
 	artisans = {
 		culture = turkish
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 	
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1054
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 65575
+		size = 62835
 	}
 	
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 5500
+		size = 5270
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 9850
+		size = 9438
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 2500
+		size = 2396
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 6425
+		size = 6157
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 500
+		size = 479
 	}
 
 	slaves = {
 		culture = armenian
 		religion = orthodox
-		size = 1000
+		size = 958
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 48
+	}
+	bureaucrats = {
+		culture = turkish
+		religion = shiite
+		size = 14
+	}
+	officers = {
+		culture = turkish
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 31
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 251
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1045
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 209
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 46
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2740
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 230
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 412
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 104
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 268
+	}
+	artisans = {
+		culture = sephardic
+		religion = shiite
+		size = 21
+	}
+	slaves = {
+		culture = armenian
+		religion = shiite
+		size = 42
 	}
 }
 #Balikesir (204000/51000 POPS)
@@ -948,92 +1533,167 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 650
+		size = 623
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 425
+		size = 407
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 2100
+		size = 2012
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 500
+		size = 479
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 78325
+		size = 75052
 	}
 
 	craftsmen = {
 		culture = turkish
 		religion = sunni
-		size = 13400
+		size = 12840
 	}
 	
 	
 	soldiers = {
 		culture = turkish
 		religion = manichaeism
-		size = 500
+		size = 479
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 
 	artisans = {
 		culture = turkish
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 48000
+		size = 45994
 	}
 
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 1000
+		size = 958
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 450
+		size = 431
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 8475
+		size = 8121
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 27
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 18
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 88
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 21
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 3273
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 560
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 21
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 84
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2006
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 19
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 354
 	}
 }
 #Chanakkale (132000/33000 POPS)
@@ -1041,75 +1701,135 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 350
+		size = 335
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 275
+		size = 264
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 1500
+		size = 1437
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 325
+		size = 311
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 27600
+		size = 26447
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 13000
+		size = 12457
 	}
 	
 
 	clergymen = {
 		culture = turkish
 		religion = manichaeism
-		size = 1000
+		size = 958
 	}
 	
 
 	soldiers = {
 		culture = turkish
 		religion = manichaeism
-		size = 1500
+		size = 1437
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 2800
+		size = 2683
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 15
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 11
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 63
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 14
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1153
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 543
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 63
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 117
 	}
 }
 #Karahisar Region (336000)
@@ -1119,127 +1839,212 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = jewish
-		size = 2750
+		size = 2635
 	}
 	
 	capitalists = {
 		culture = kumanlari
 		religion = jewish
-		size = 4300
+		size = 4120
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = jewish
-		size = 3400
+		size = 3258
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = jewish
-		size = 1750
+		size = 1677
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = jewish
-		size = 8950
+		size = 8576
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = jewish
-		size = 2000
+		size = 1916
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 20000
+		size = 19164
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 10000
+		size = 11772
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = jewish
-		size = 17400
+		size = 16673
 	}
 	
 	clerks = {
 		culture = sephardic
 		religion = jewish
-		size = 13000
+		size = 12457
 	}
 
 	clerks = {
 		culture = kumanlari
 		religion = jewish
-		size = 6000
+		size = 5749
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = jewish
-		size = 9000
+		size = 8624
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 930
+		size = 891
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 1100
+		size = 1054
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 115
+	}
+	capitalists = {
+		culture = kumanlari
+		religion = shiite
+		size = 180
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 142
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 73
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 374
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 84
+	}
+	clerks = {
+		culture = sephardic
+		religion = shiite
+		size = 543
+	}
+	clerks = {
+		culture = kumanlari
+		religion = shiite
+		size = 251
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 376
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 39
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 46
 	}
 }
 #Kutahya (112000/28000 POPS)
@@ -1247,109 +2052,199 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 	
 	aristocrats = {
 		culture = turkish
 		religion = manichaeism
-		size = 1175
+		size = 1126
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 1275
+		size = 1222
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 1350
+		size = 1294
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 2750
+		size = 2635
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 24725
+		size = 23692
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 730
+		size = 700
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = manichaeism
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = manichaeism
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = manichaeism
-		size = 410
+		size = 393
 	}
 
 	farmers = {
 		culture = greek
 		religion = manichaeism
-		size = 25000
+		size = 23955
 	}
 	
 	soldiers = {
 		culture = turkish
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 
 	artisans = {
 		culture = turkish
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 30000
+		size = 28746
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 49
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 53
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 56
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 115
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1033
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 30
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 1045
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 209
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 84
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 209
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1254
 	}
 }
 #Eskisehir (140000/35000 POPS)
@@ -1357,146 +2252,251 @@
 	aristocrats = {
 		culture = turkish
 		religion = manichaeism
-		size = 450
+		size = 431
 	}
 
 	bureaucrats = {
 		culture = turkish
 		religion = manichaeism
-		size = 525
+		size = 503
 	}
 
 	officers = {
 		culture = turkish
 		religion = manichaeism
-		size = 100
+		size = 96
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = manichaeism
-		size = 1275
+		size = 1222
 	}
 
 	artisans = {
 		culture = turkish
 		religion = manichaeism
-		size = 2750
+		size = 2635
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = manichaeism
-		size = 3500
+		size = 3354
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 55950
+		size = 53612
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 18975
+		size = 18182
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 30000
+		size = 33384
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 62000
+		size = 59409
 	}
 
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 13000
+		size = 12457
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 2000
+		size = 1916
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 5000
+		size = 4791
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 1000
+		size = 958
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 40000
+		size = 38329
 	}
 
 	craftsmen = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 	
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 930
+		size = 891
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 1100
+		size = 1054
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 19
+	}
+	bureaucrats = {
+		culture = turkish
+		religion = shiite
+		size = 22
+	}
+	officers = {
+		culture = turkish
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 53
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 115
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 146
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2338
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 543
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 84
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 209
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1671
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 39
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 46
 	}
 }
 #Aydin Region (988000)
@@ -1506,139 +2506,254 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 575
+		size = 551
 	}
 
 	bureaucrats = {
 		culture = turkish
 		religion = sunni
-		size = 425
+		size = 407
 	}
 
 	officers = {
 		culture = turkish
 		religion = sunni
-		size = 100
+		size = 96
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 550
+		size = 527
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 30000
+		size = 28746
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 	
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 500
+		size = 479
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 40350
+		size = 38664
 	}
 
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 2200
+		size = 2108
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 3200
+		size = 3066
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 	
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 7500
+		size = 7187
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 30000
+		size = 28746
 	}
 
 	craftsmen = {
 		culture = greek
 		religion = orthodox
-		size = 20000
+		size = 19164
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 400
+		size = 383
 	}
 
 	farmers = {
 		culture = greek
 		religion = catholic
-		size = 47500
+		size = 45515
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 400
+		size = 383
 	}
 	
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 580
+		size = 556
 	}
 
 	capitalists = {
 		culture = sephardic
 		religion = jewish
-		size = 600
+		size = 575
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 24
+	}
+	bureaucrats = {
+		culture = turkish
+		religion = shiite
+		size = 18
+	}
+	officers = {
+		culture = turkish
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 23
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 1254
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 21
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 1686
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 92
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 134
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 313
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 1254
+	}
+	craftsmen = {
+		culture = greek
+		religion = shiite
+		size = 836
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 1985
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 6
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 24
+	}
+	capitalists = {
+		culture = sephardic
+		religion = shiite
+		size = 25
 	}
 }
 #Manisa (244000/61000 POPS)
@@ -1646,55 +2761,100 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 2550
+		size = 2443
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 5500
+		size = 5270
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 7500
+		size = 7187
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 2000
+		size = 1916
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 46200
+		size = 44269
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 4120
+		size = 3948
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 23500
+		size = 22518
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 34500
+		size = 33058
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 107
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 230
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 313
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 84
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1931
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 172
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 982
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 1442
 	}
 }
 #Denizli (308000/77000 POPS)
@@ -1702,85 +2862,155 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 900
+		size = 862
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 400
+		size = 383
 	}
 	
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 725
+		size = 695
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 3650
+		size = 3497
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 67750
-	}
-	
-	soldiers = {
-		culture = greek
-		religion = orthodox
-		size = 200
-	}
-
-	clergymen = {
-		culture = greek
-		religion = orthodox
-		size = 120
-	}
-
-	artisans = {
-		culture = greek
-		religion = orthodox
-		size = 200
-	}
-
-	farmers = {
-		culture = greek
-		religion = orthodox
-		size = 3725
+		size = 64919
 	}
 	
 	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 192
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 115
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 192
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 3569
+	}
+	
+	soldiers = {
 		culture = turkish
 		religion = manichaeism
-		size = 1000
+		size = 958
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = manichaeism
-		size = 750
+		size = 719
 	}
 
 	artisans = {
 		culture = turkish
 		religion = manichaeism
-		size = 1900
+		size = 1821
 	}
 
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 45000
+		size = 43120
 	}
 
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 3000
+		size = 2875
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 38
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 17
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 30
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 153
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2831
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 156
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 42
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 31
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 79
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1880
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 125
 	}
 }
 #Mugla (96000/24000 POPS)
@@ -1788,61 +3018,101 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 275
+		size = 264
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1054
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 250
+		size = 240
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 20175
+		size = 19332
 	}
 
 	farmers = {
 		culture = turkish
 		religion = shiite
-		size = 12000
+		size = 12843
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 1000
+		size = 958
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 58750
+		size = 56295
+	}
+	aristocrats = {
+		culture = turkish
+		religion = shiite
+		size = 11
+	}
+	clergymen = {
+		culture = turkish
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = turkish
+		religion = shiite
+		size = 46
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 10
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 50
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 42
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 2455
 	}
 }
 #Karaman Region (820000)
@@ -1852,181 +3122,331 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 1150
+		size = 1102
 	}
 
 	bureaucrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2900
+		size = 2779
 	}
 
 	officers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 1250
+		size = 1198
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 3500
+		size = 3354
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 10850
+		size = 10397
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 7050
+		size = 6755
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 219000
+		size = 209849
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = orthodox
-		size = 20000
+		size = 19164
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 30000
+		size = 28746
 	}
 	
 	craftsmen = {
 		culture = turkish
 		religion = sunni
-		size = 12000
+		size = 11499
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 50000
+		size = 47911
 	}
 	
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 20000
+		size = 19164
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = sunni
-		size = 4500
+		size = 4312
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = sunni
-		size = 2250
+		size = 2156
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 47000
+		size = 45036
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 12000
+		size = 11499
 	}
 
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 	
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 350
+		size = 335
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 7075
+		size = 6779
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 930
+		size = 891
 	}
 
 	slaves = {
 		culture = forest_bantu #african_minor
 		religion = animist
-		size = 2000
+		size = 1916
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 48
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 121
+	}
+	officers = {
+		culture = kumanlari
+		religion = shiite
+		size = 52
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 146
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 453
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 295
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 9151
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 836
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 1254
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 501
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2089
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 125
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 836
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 188
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 94
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 1964
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 501
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 15
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 296
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 39
+	}
+	slaves = {
+		culture = forest_bantu #african_minor
+		religion = shiite
+		size = 84
 	}
 }
 #Burdur (200000/50000 POPS)
@@ -2034,115 +3454,210 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 650
+		size = 623
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 475
+		size = 455
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2350
+		size = 2252
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 23000
+		size = 22039
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 22500
+		size = 21560
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 9000
+		size = 8624
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 7000
+		size = 6707
 	}
 	
 	craftsmen = {
 		culture = turkish
 		religion = sunni
-		size = 7000
+		size = 6707
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 30000
+		size = 28746
 	}
 	
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 6800
+		size = 6516
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 10000
+		size = 9582
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 1875
+		size = 1797
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 930
+		size = 891
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 27
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 20
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 98
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 209
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 961
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 940
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 376
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 293
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 293
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 1254
+	}
+	soldiers = {
+		culture = turkish
+		religion = shiite
+		size = 284
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 418
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 78
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 39
 	}
 }
 #Antalya (204000/51000 POPS)
@@ -2150,91 +3665,166 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 575
+		size = 551
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 475
+		size = 455
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2400
+		size = 2300
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 525
+		size = 503
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 40000
+		size = 38329
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 2200
+		size = 2108
 	}
 	
 	clergymen = {
 		culture = kumanlari
 		religion = sunni
+		size = 96
+	}
+
+	artisans = {
+		culture = kumanlari
+		religion = sunni
+		size = 958
+	}
+
+	soldiers = {
+		culture = kumanlari
+		religion = sunni
+		size = 383
+	}
+
+	farmers = {
+		culture = kumanlari
+		religion = manichaeism
+		size = 42185
+	}
+	
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 1916
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 1150
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 6851
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 21847
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 24
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 20
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
 		size = 100
 	}
-
-	artisans = {
-		culture = kumanlari
-		religion = sunni
-		size = 1000
-	}
-
 	soldiers = {
 		culture = kumanlari
-		religion = sunni
-		size = 400
+		religion = shiite
+		size = 22
 	}
-
 	farmers = {
 		culture = kumanlari
-		religion = manichaeism
-		size = 44025
+		religion = shiite
+		size = 1671
 	}
-	
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 209
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 92
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 4
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 42
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 1840
+	}
 	soldiers = {
 		culture = greek
-		religion = orthodox
-		size = 2000
+		religion = shiite
+		size = 84
 	}
-
 	clergymen = {
 		culture = greek
-		religion = orthodox
-		size = 1200
+		religion = shiite
+		size = 50
 	}
-
 	artisans = {
 		culture = greek
-		religion = orthodox
-		size = 7150
+		religion = shiite
+		size = 299
 	}
-
 	farmers = {
 		culture = greek
-		religion = orthodox
-		size = 22800
+		religion = shiite
+		size = 953
 	}
 }
 #Central Anatolia Region (692000)
@@ -2244,169 +3834,269 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 700
+		size = 671
 	}
 
 	bureaucrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 4000
+		size = 3833
 	}
 
 	officers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 900
+		size = 862
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 5250
+		size = 5031
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 12200
+		size = 11690
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 148125
+		size = 141935
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 100000
+		size = 95821
 	}
 	
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 10000
+		size = 9582
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 40000
+		size = 47653
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 30070
+		size = 28813
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = shiite
-		size = 17900
+		size = 19972
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 15000
+		size = 14373
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 20000
+		size = 19164
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 14500
+		size = 13894
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 5000
+		size = 4791
 	}
 	
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 925
+		size = 886
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 250
+		size = 240
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 4700
+		size = 4504
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 29
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 167
+	}
+	officers = {
+		culture = kumanlari
+		religion = shiite
+		size = 38
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 219
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 510
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 209
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 4179
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 418
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 39
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 10
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 196
 	}
 }
 #Amasya (132000/33000 POPS)
@@ -2444,91 +4134,141 @@
 	farmers = {
 		culture = morozbekler
 		religion = shiite
-		size = 27200
+		size = 28871
 	}
 
 	farmers = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 40000
+		size = 38329
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 72000
+		size = 68991
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 7000
+		size = 6707
 	}
 	
 	craftsmen = {
 		culture = morozbekler
 		religion = shiite
-		size = 1000
+		size = 1435
 	}
 
 	craftsmen = {
 		culture = morozbekler
 		religion = sunni
-		size = 700
+		size = 671
 	}
 
 	craftsmen = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 9720
+		size = 9314
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 925
+		size = 886
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 100
+		size = 96
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 1875
+		size = 1797
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 3009
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 293
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 39
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 4
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 78
 	}
 }
 #Kayseri (96000/24000 POPS)
@@ -2536,115 +4276,210 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1125
+		size = 1078
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 3600
+		size = 3450
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2500
+		size = 2396
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 60000
+		size = 57493
 	}
 	
 	clergymen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 10000
+		size = 9582
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 7000
+		size = 6708
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 57000
+		size = 54618
 	}
 	
 	craftsmen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 12000
+		size = 11499
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 250
+		size = 240
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 4700
+		size = 4504
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 350
+		size = 335
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 6575
+		size = 6300
 	}
 
 	slaves = {
 		culture = circassian
 		religion = orthodox
-		size = 1000
+		size = 958
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 47
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 150
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 104
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 2507
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 84
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 418
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 292
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 2382
+	}
+	craftsmen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 501
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 10
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 196
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 15
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 275
+	}
+	slaves = {
+		culture = circassian
+		religion = shiite
+		size = 42
 	}
 }
 #Sivas (224000/56000 POPS)
@@ -2776,91 +4611,166 @@
 	aristocrats = {
 		culture = morozbekler
 		religion = sunni
-		size = 825
+		size = 791
 	}
 
 	bureaucrats = {
 		culture = morozbekler
 		religion = sunni
-		size = 125
+		size = 120
 	}
 
 	officers = {
 		culture = morozbekler
 		religion = sunni
-		size = 500
+		size = 479
 	}
 
 	clergymen = {
 		culture = morozbekler
 		religion = sunni
-		size = 1725
+		size = 1653
 	}
 
 	artisans = {
 		culture = morozbekler
 		religion = sunni
-		size = 5650
+		size = 5414
 	}
 
 	soldiers = {
 		culture = morozbekler
 		religion = sunni
-		size = 2750
+		size = 2635
 	}
 	
 	farmers = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 32000
+		size = 30663
 	}
 	
 	soldiers = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 4000
+		size = 3833
 	}
 
 	farmers = {
 		culture = morozbekler
 		religion = sunni
-		size = 66825
+		size = 64033
 	}
 	
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 520
+		size = 498
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 1200
+		size = 1150
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 5150
+		size = 4935
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 9925
+		size = 9510
+	}
+	aristocrats = {
+		culture = morozbekler
+		religion = shiite
+		size = 34
+	}
+	bureaucrats = {
+		culture = morozbekler
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = morozbekler
+		religion = shiite
+		size = 21
+	}
+	clergymen = {
+		culture = morozbekler
+		religion = shiite
+		size = 72
+	}
+	artisans = {
+		culture = morozbekler
+		religion = shiite
+		size = 236
+	}
+	soldiers = {
+		culture = morozbekler
+		religion = shiite
+		size = 115
+	}
+	farmers = {
+		culture = morozbekler
+		religion = shiite
+		size = 1337
+	}
+	soldiers = {
+		culture = morozbekler
+		religion = shiite
+		size = 167
+	}
+	farmers = {
+		culture = morozbekler
+		religion = shiite
+		size = 2792
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 22
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 84
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 50
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 215
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 415
 	}
 }
 #Bolu (96000/24000 POPS)
@@ -2880,13 +4790,13 @@
 	artisans = {
 		culture = morozbekler
 		religion = shiite
-		size = 1150
+		size = 1317
 	}
 	
 	artisans = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 
 	soldiers = {
@@ -2898,13 +4808,13 @@
 	farmers = {
 		culture = morozbekler
 		religion = shiite
-		size = 51125
+		size = 52421
 	}
 	
 	artisans = {
 		culture = morozbekler
 		religion = sunni
-		size = 1000
+		size = 958
 	}
 
 	soldiers = {
@@ -2916,37 +4826,57 @@
 	farmers = {
 		culture = morozbekler
 		religion = sunni
-		size = 25000
+		size = 23955
 	}
 	
 	farmers = {
 		culture = morozbekler
 		religion = manichaeism
-		size = 6000
+		size = 5749
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 200
+		size = 192
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 115
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 925
+		size = 886
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 8
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 39
 	}
 }
 #Trebizonde Region (540000)
@@ -3264,157 +5194,482 @@
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 600
+		size = 551
 	}
 
 	bureaucrats = {
 		culture = armenian
 		religion = orthodox
-		size = 200
+		size = 183
 	}
 
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 150
+		size = 138
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 500
+		size = 459
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 2500
+		size = 2295
 	}
 
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 700
+		size = 643
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 45350
+		size = 41642
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 101
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 101
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 101
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 300
+		size = 275
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 1500
+		size = 1378
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 28200
+		size = 25894
 	}
 	
 	farmers = {
 		culture = sephardic
 		religion = jewish
-		size = 300
-	}
-	
-	aristocrats = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	officers = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	soldiers = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	clergymen = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	artisans = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	farmers = {
-		culture = greek
-		religion = orthodox
-		size = 3000
-	}
-
-	aristocrats = {
-		culture = turkokurdish
-		religion = orthodox
-		size = 450
-	}
-
-	officers = {
-		culture = turkokurdish
-		religion = orthodox
-		size = 110
-	}
-
-	clergymen = {
-		culture = turkokurdish
-		religion = orthodox
-		size = 200
-	}
-
-	artisans = {
-		culture = turkokurdish
-		religion = orthodox
-		size = 1100
-	}
-
-	soldiers = {
-		culture = turkokurdish
-		religion = orthodox
 		size = 275
 	}
+	
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 101
+	}
+	
+	officers = {
+		culture = greek
+		religion = orthodox
+		size = 101
+	}
+	
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 101
+	}
+	
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 101
+	}
+	
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 101
+	}
+	
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 2755
+	}
+
+	aristocrats = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 413
+	}
+
+	officers = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 101
+	}
+
+	clergymen = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 183
+	}
+
+	artisans = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 1010
+	}
+
+	soldiers = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 253
+	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = orthodox
-		size = 19950
+		size = 18319
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 19
+	}
+	bureaucrats = {
+		culture = armenian
+		religion = shiite
+		size = 7
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 16
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 80
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 22
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 1440
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 4
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 4
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 9
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 47
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 896
+	}
+	farmers = {
+		culture = sephardic
+		religion = shiite
+		size = 9
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 95
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 14
+	}
+	officers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 7
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 35
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 9
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 634
+	}
+	aristocrats = {
+		culture = armenian
+		religion = manichaeism
+		size = 29
+	}
+	bureaucrats = {
+		culture = armenian
+		religion = manichaeism
+		size = 10
+	}
+	officers = {
+		culture = armenian
+		religion = manichaeism
+		size = 7
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 24
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 121
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 34
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 2192
+	}
+	aristocrats = {
+		culture = armenian
+		religion = manichaeism
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = manichaeism
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 15
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 72
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 1363
+	}
+	farmers = {
+		culture = sephardic
+		religion = manichaeism
+		size = 15
+	}
+	aristocrats = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	soldiers = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	farmers = {
+		culture = greek
+		religion = manichaeism
+		size = 145
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 22
+	}
+	officers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 10
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 53
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 13
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 964
+	}
+	aristocrats = {
+		culture = armenian
+		religion = manichaeism
+		size = 1
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 1
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 4
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 1
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 76
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 1
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 3
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 47
+	}
+	farmers = {
+		culture = sephardic
+		religion = manichaeism
+		size = 1
+	}
+	farmers = {
+		culture = greek
+		religion = manichaeism
+		size = 5
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 1
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 33
 	}
 }
 #Ardahan (448000/112000 POPS)
@@ -3494,7 +5749,7 @@
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 5000
+		size = 15000
 	}
 	
 	aristocrats = {
@@ -3524,7 +5779,19 @@
 	farmers = {
 		culture = turkokurdish
 		religion = orthodox
-		size = 35550
+		size = 5550
+	}
+
+	farmers = {
+		culture = morozbekler
+		religion = shiite
+		size = 2000
+	}
+
+	farmers = {
+		culture = morozbekler
+		religion = sunni
+		size = 20000
 	}
 	
 	farmers = {
@@ -3583,6 +5850,24 @@
 		culture = turkokurdish
 		religion = sunni
 		size = 10108
+	}
+	
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 500
+	}
+
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 5000
+	}
+
+	farmers = {
+		culture = morozbekler
+		religion = shiite
+		size = 4000
 	}
 	
 	soldiers = {
@@ -3686,7 +5971,7 @@
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 21175
+		size = 1175
 	}
 
 	soldiers = {
@@ -3712,6 +5997,19 @@
 		religion = yazidi
 		size = 33850
 	}
+	
+	farmers = {
+		culture = morozbekler
+		religion = shiite
+		size = 3000
+	}
+
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 1000
+	}
+
 
 	aristocrats = {
 		culture = turkokurdish
@@ -3770,13 +6068,13 @@
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 15000
+		size = 20000
 	}
 	
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 60000
+		size = 90000
 	}
 	
 	craftsmen = {
@@ -3956,169 +6254,579 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1750
+		size = 1607
 	}
 
 	bureaucrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1250
+		size = 1148
 	}
 
 	officers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1050
+		size = 964
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1000
+		size = 919
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 5500
+		size = 5050
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1750
+		size = 1607
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 12750
+		size = 11708
 	}
 	
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 100
+		size = 92
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 5000
+		size = 4591
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 2000
+		size = 1836
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 1000
+		size = 919
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 9500
+		size = 8723
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 44475
+		size = 40839
 	}
 	
 	aristocrats = {
 		culture = assyrian
 		religion = catholic
-		size = 1000
+		size = 919
 	}
 	
 	officers = {
 		culture = assyrian
 		religion = catholic
-		size = 500
+		size = 459
 	}
 	
 	soldiers = {
 		culture = assyrian
 		religion = syriac
-		size = 2000
+		size = 1836
 	}
 
 	clergymen = {
 		culture = assyrian
 		religion = catholic
-		size = 500
+		size = 459
 	}
 
 	artisans = {
 		culture = assyrian
 		religion = catholic
-		size = 300
+		size = 275
 	}
 
 	farmers = {
 		culture = assyrian
 		religion = catholic
-		size = 5300
+		size = 4867
 	}
 
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1550
+		size = 1423
 	}
 
 	bureaucrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1075
+		size = 987
 	}
 
 	officers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 750
+		size = 689
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 100
+		size = 92
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1500
+		size = 1378
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2850
+		size = 2617
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 30600
+		size = 28098
 	}
 
 	farmers = {
 		culture = assyrian
 		religion = syriac
-		size = 30000
+		size = 27547
 	}
 
 	slaves = {
 		culture = armenian
 		religion = orthodox
-		size = 1000
+		size = 919
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 55
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 40
+	}
+	officers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 33
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 31
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 175
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 55
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 405
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 3
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 159
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 64
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 31
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 302
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 1413
+	}
+	aristocrats = {
+		culture = assyrian
+		religion = shiite
+		size = 31
+	}
+	officers = {
+		culture = assyrian
+		religion = shiite
+		size = 16
+	}
+	soldiers = {
+		culture = assyrian
+		religion = shiite
+		size = 64
+	}
+	clergymen = {
+		culture = assyrian
+		religion = shiite
+		size = 16
+	}
+	artisans = {
+		culture = assyrian
+		religion = shiite
+		size = 9
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 168
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 49
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 34
+	}
+	officers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 24
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 3
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 47
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 90
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 972
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 953
+	}
+	slaves = {
+		culture = armenian
+		religion = shiite
+		size = 31
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 85
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 60
+	}
+	officers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 51
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 48
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 266
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 85
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 616
+	}
+	aristocrats = {
+		culture = armenian
+		religion = manichaeism
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = manichaeism
+		size = 242
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 97
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 48
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 459
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 2149
+	}
+	aristocrats = {
+		culture = assyrian
+		religion = manichaeism
+		size = 48
+	}
+	officers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 24
+	}
+	soldiers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 97
+	}
+	clergymen = {
+		culture = assyrian
+		religion = manichaeism
+		size = 24
+	}
+	artisans = {
+		culture = assyrian
+		religion = manichaeism
+		size = 15
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 256
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 75
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 52
+	}
+	officers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 36
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 5
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 72
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 138
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 1479
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 1450
+	}
+	slaves = {
+		culture = armenian
+		religion = manichaeism
+		size = 48
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 3
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	officers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 9
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 3
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 21
+	}
+	officers = {
+		culture = armenian
+		religion = manichaeism
+		size = 8
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 3
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 2
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 16
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 74
+	}
+	aristocrats = {
+		culture = assyrian
+		religion = manichaeism
+		size = 2
+	}
+	officers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 1
+	}
+	soldiers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 3
+	}
+	clergymen = {
+		culture = assyrian
+		religion = manichaeism
+		size = 1
+	}
+	artisans = {
+		culture = assyrian
+		religion = manichaeism
+		size = 1
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 9
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 3
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	officers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 1
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 3
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 5
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 51
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 50
+	}
+	slaves = {
+		culture = armenian
+		religion = manichaeism
+		size = 2
 	}
 }
 #Bitlis (76000/19000 POPS)
@@ -4126,109 +6834,324 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 100
+		size = 92
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 75
+		size = 69
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 200
+		size = 183
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 75
+		size = 69
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 3550
+		size = 3259
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 100
+		size = 92
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 50
+		size = 46
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 350
+		size = 321
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 6500
+		size = 5969
 	}
 	
 	soldiers = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 92
 	}
 
 	clergymen = {
 		culture = assyrian
 		religion = catholic
-		size = 50
+		size = 46
 	}
 
 	artisans = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 92
 	}
 
 	farmers = {
 		culture = assyrian
 		religion = catholic
-		size = 1775
+		size = 1630
 	}
 
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 125
+		size = 115
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 50
+		size = 46
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 300
+		size = 275
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 525
+		size = 482
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 5000
+		size = 4591
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 3
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 2
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 7
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 2
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 113
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 3
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 2
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 11
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 206
+	}
+	soldiers = {
+		culture = assyrian
+		religion = shiite
+		size = 3
+	}
+	clergymen = {
+		culture = assyrian
+		religion = shiite
+		size = 2
+	}
+	artisans = {
+		culture = assyrian
+		religion = shiite
+		size = 3
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 56
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 2
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 9
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 159
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 4
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 10
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 4
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 172
+	}
+	soldiers = {
+		culture = armenian
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = manichaeism
+		size = 2
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 17
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 314
+	}
+	soldiers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 5
+	}
+	clergymen = {
+		culture = assyrian
+		religion = manichaeism
+		size = 2
+	}
+	artisans = {
+		culture = assyrian
+		religion = manichaeism
+		size = 5
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 86
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 6
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 2
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 15
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 25
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 242
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 6
+	}
+	artisans = {
+		culture = armenian
+		religion = manichaeism
+		size = 1
+	}
+	farmers = {
+		culture = armenian
+		religion = manichaeism
+		size = 11
+	}
+	farmers = {
+		culture = assyrian
+		religion = manichaeism
+		size = 3
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 1
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 1
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = manichaeism
+		size = 8
 	}
 }
 #Hakkari (92000/23000 POPS)
@@ -4707,127 +7630,217 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 650
+		size = 623
 	}
 
 	bureaucrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 150
+		size = 144
 	}
 
 	officers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 100
+		size = 96
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 500
+		size = 479
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2550
+		size = 2443
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2625
+		size = 2515
 	}
 	
 	farmers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 13000
+		size = 12457
 	}
 	
 	craftsmen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 20000
+		size = 19164
 	}
 	
 	farmers = {
 		culture = turkokurdish
 		religion = shiite
-		size = 30000
+		size = 32397
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 44375
+		size = 42521
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 2600
+		size = 2491
 	}
 
 	aristocrats = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 	
 	officers = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 	
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 450
+		size = 431
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 8075
+		size = 7738
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 27
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 6
+	}
+	officers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 4
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 21
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 107
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 110
+	}
+	craftsmen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 125
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 836
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 109
+	}
+	aristocrats = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 19
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 337
 	}
 }
 #Mersin (96000/24000 POPS)
@@ -4835,25 +7848,25 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 275
+		size = 264
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 	
 	officers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 300
+		size = 287
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2250
+		size = 2156
 	}
 
 	clergymen = {
@@ -4865,97 +7878,162 @@
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 1100
+		size = 1054
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 225
+		size = 216
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 12750
+		size = 12217
 	}
 	
 	farmers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 37000
+		size = 35454
 	}
 	
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 6000
+		size = 5749
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = shiite
-		size = 1100
+		size = 1146
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 11000
+		size = 10540
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = shiite
-		size = 2250
+		size = 2259
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 9000
+		size = 10264
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 17500
+		size = 16769
 	}
 
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 144
 	}
 	
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 105
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 100
+		size = 96
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 1575
+		size = 1509
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 11
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 84
+	}
+	officers = {
+		culture = kumanlari
+		religion = shiite
+		size = 13
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 94
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 1546
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 251
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 460
+	}
+	aristocrats = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	officers = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	soldiers = {
+		culture = greek
+		religion = shiite
+		size = 6
+	}
+	clergymen = {
+		culture = greek
+		religion = shiite
+		size = 5
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 4
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 66
 	}
 }
 #Marash (192000/48000 POPS)
@@ -4963,61 +8041,111 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 525
+		size = 503
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 425
+		size = 407
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2000
+		size = 1916
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1525
+		size = 1461
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 37525
+		size = 35957
 	}
 	
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 3150
+		size = 3018
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 3100
+		size = 2970
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 1100
+		size = 1054
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 3000
+		size = 2875
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 45650
+		size = 43742
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 22
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 18
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 84
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 64
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 1568
+	}
+	farmers = {
+		culture = circassian
+		religion = shiite
+		size = 132
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 130
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 46
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 125
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 1908
 	}
 }
 #Halab Region (756000) #see Syria.txt for balance of region 
@@ -5027,91 +8155,156 @@
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 450
+		size = 431
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 350
+		size = 335
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1750
+		size = 1677
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 425
+		size = 407
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 29025
+		size = 27812
 	}
 
 	aristocrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 250
+		size = 240
 	}
 
 	clergymen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 175
+		size = 168
 	}
 
 	artisans = {
 		culture = turkokurdish
 		religion = sunni
-		size = 850
+		size = 814
 	}
 
 	soldiers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 200
+		size = 192
 	}
 
 	farmers = {
 		culture = turkokurdish
 		religion = shiite
-		size = 45525
+		size = 46738
 	}
 	
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 1100
+		size = 1054
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 1100
+		size = 1054
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 10500
+		size = 10061
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 19425
+		size = 18613
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 19
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 15
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 73
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 125
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 18
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 10
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 7
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 36
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 8
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 46
+	}
+	clergymen = {
+		culture = armenian
+		religion = shiite
+		size = 46
+	}
+	artisans = {
+		culture = armenian
+		religion = shiite
+		size = 439
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 812
 	}
 }
 #Urfa (348000/87000 POPS)
@@ -5507,19 +8700,19 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 400
+		size = 383
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = shiite
-		size = 2200
+		size = 2207
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 170
+		size = 163
 	}
 	
 	clergymen = {
@@ -5531,55 +8724,65 @@
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2900
+		size = 2779
 	}
 	
 	soldiers = {
 		culture = kumanlari
 		religion = shiite
-		size = 22000
+		size = 22121
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = shiite
-		size = 1200
+		size = 1325
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 17000
+		size = 16290
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = shiite
-		size = 6000
+		size = 6835
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 3000
+		size = 2875
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 20000
+		size = 19164
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = shiite
 		size = 7000
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 836
 	}
 }
 3276 = {
@@ -5587,91 +8790,126 @@
 	aristocrats = {
 		culture = kumanlari
 		religion = sunni
-		size = 400
+		size = 383
 	}
 	
 	farmers = {
 		culture = sephardic
 		religion = jewish
-		size = 1500
+		size = 1437
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 20000
+		size = 19164
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 22000
+		size = 23546
 	}
 	
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 17000
+		size = 16290
 	}
 	
 	farmers = {
 		culture = turkish
 		religion = manichaeism
-		size = 55000
+		size = 52702
 	}
 	
 	craftsmen = {
 		culture = turkish
 		religion = manichaeism
-		size = 7000
+		size = 6708
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = sunni
-		size = 1320
+		size = 1265
 	}
 	
 	clergymen = {
 		culture = kumanlari
 		religion = sunni
-		size = 1700
+		size = 1629
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 20000
+		size = 19164
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = shiite
-		size = 9000
+		size = 10337
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 12000
+		size = 11499
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = sunni
-		size = 7200
+		size = 6899
 	}
 	
 	soldiers = {
 		culture = kumanlari
 		religion = shiite
-		size = 9000
+		size = 9125
 	}
 	
 	soldiers = {
 		culture = kumanlari
 		religion = sunni
-		size = 3000
+		size = 2875
+	}
+	aristocrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 17
+	}
+	farmers = {
+		culture = sephardic
+		religion = shiite
+		size = 63
+	}
+	farmers = {
+		culture = turkish
+		religion = shiite
+		size = 2298
+	}
+	craftsmen = {
+		culture = turkish
+		religion = shiite
+		size = 292
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 55
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 71
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 301
 	}
 }
 3277 = {
@@ -5679,67 +8917,122 @@
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 1500
+		size = 1437
 	}
 	
 	bureaucrats = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 550
+		size = 527
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 6900
+		size = 6612
 	}
 	
 	artisans = {
 		culture = kumanlari
 		religion = sunni
-		size = 3100
+		size = 2970
 	}
 	
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 700
+		size = 671
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2700
+		size = 2587
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 30000
+		size = 28746
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = sunni
-		size = 40000
+		size = 38329
 	}
 	
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 2500
+		size = 2396
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 4000
+		size = 3833
 	}
 	
 	craftsmen = {
 		culture = kumanlari
 		religion = sunni
-		size = 11000
+		size = 10540
+	}
+	clergymen = {
+		culture = kumanlari
+		religion = shiite
+		size = 63
+	}
+	bureaucrats = {
+		culture = kumanlari
+		religion = shiite
+		size = 23
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 288
+	}
+	artisans = {
+		culture = kumanlari
+		religion = shiite
+		size = 130
+	}
+	artisans = {
+		culture = greek
+		religion = shiite
+		size = 29
+	}
+	soldiers = {
+		culture = kumanlari
+		religion = shiite
+		size = 113
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 1254
+	}
+	farmers = {
+		culture = kumanlari
+		religion = shiite
+		size = 1671
+	}
+	farmers = {
+		culture = greek
+		religion = shiite
+		size = 104
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 167
+	}
+	craftsmen = {
+		culture = kumanlari
+		religion = shiite
+		size = 460
 	}
 }
 3278 = {
@@ -5764,175 +9057,260 @@
 	clergymen = {
 		culture = kumanlari
 		religion = shiite
-		size = 1000
+		size = 1084
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = shiite
-		size = 2000
+		size = 2209
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = shiite
-		size = 2200
+		size = 2242
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = shiite
-		size = 20000
+		size = 25307
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = shiite
-		size = 13000
+		size = 13125
 	}
 
 	clergymen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 
 	artisans = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 
 	soldiers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 1000
+		size = 958
 	}
 
 	farmers = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 127000
+		size = 121693
 	}
 
 	craftsmen = {
 		culture = kumanlari
 		religion = manichaeism
-		size = 3000
+		size = 2875
 	}
 }
 3279 = {
 	aristocrats = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 800
+		size = 767
 	}
 	clergymen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 2700
+		size = 2587
 	}
 	bureaucrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 1000
+		size = 958
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 15000
+		size = 14373
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = yazidi
-		size = 6000
+		size = 5749
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 36400
+		size = 34879
 	}
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 35000
+		size = 33537
 	}
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 4500
+		size = 4312
 	}
 	soldiers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 1500
+		size = 1437
 	}
 	craftsmen = {
 		culture = armenian
 		religion = orthodox
-		size = 2000
+		size = 1916
 	}
 	craftsmen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 5000
+		size = 4791
 	}
 	craftsmen = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2000
+		size = 1916
 	}
 	craftsmen = {
 		culture = greek
 		religion = orthodox
-		size = 1500
+		size = 1437
+	}
+	aristocrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 33
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 113
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 42
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 627
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 251
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 1521
+	}
+	farmers = {
+		culture = armenian
+		religion = shiite
+		size = 1463
+	}
+	soldiers = {
+		culture = armenian
+		religion = shiite
+		size = 188
+	}
+	soldiers = {
+		culture = turkokurdish
+		religion = shiite
+		size = 63
+	}
+	craftsmen = {
+		culture = armenian
+		religion = shiite
+		size = 84
+	}
+	craftsmen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 209
+	}
+	craftsmen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 84
+	}
+	craftsmen = {
+		culture = greek
+		religion = shiite
+		size = 63
 	}
 }
 3280 = {
 	bureaucrats = {
 		culture = turkokurdish
 		religion = sunni
-		size = 2100
+		size = 2012
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 50000
+		size = 47911
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = sunni
-		size = 12000
+		size = 11499
 	}
 	craftsmen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 6000
+		size = 5749
 	}
 	clergymen = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 2000
+		size = 1916
 	}
 	artisans = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 6000
+		size = 5749
 	}
 	farmers = {
 		culture = turkokurdish
 		religion = shiite
-		size = 12000
+		size = 14590
 	}
 	soldiers = {
 		culture = turkokurdish
 		religion = shiite
-		size = 2000
+		size = 2167
 	}
 	soldiers = {
 		culture = turkokurdish
 		religion = manichaeism
-		size = 4000
+		size = 3833
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = shiite
+		size = 88
+	}
+	craftsmen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 251
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = shiite
+		size = 84
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = shiite
+		size = 251
 	}
 }
 3281 = {
@@ -5945,31 +9323,31 @@
 	bureaucrats = {
 		culture = turkokurdish
 		religion = shiite
-		size = 1000
+		size = 847
 	}
 	
 	bureaucrats	= {
 		culture = morozbekler
 		religion = shiite
-		size = 2300
+		size = 1947
 	}
 	
 	soldiers = {
 		culture = morozbekler
 		religion = sunni
-		size = 6000
+		size = 5079
 	}
 	
 	officers = {
 		culture = morozbekler
 		religion = sunni
-		size = 190
+		size = 161
 	}
 	
 	soldiers = {
 		culture = morozbekler
 		religion = shiite
-		size = 3000
+		size = 2540
 	}
 	
 	clergymen = {
@@ -5981,19 +9359,19 @@
 	clergymen = {
 		culture = turkokurdish
 		religion = shiite
-		size = 400
+		size = 339
 	}
 	
 	clergymen = {
 		culture = morozbekler
 		religion = shiite
-		size = 1300
+		size = 1100
 	}
 	
 	clergymen = {
 		culture = morozbekler
 		religion = sunni
-		size = 2000
+		size = 1693
 	}
 	
 	artisans = {
@@ -6005,19 +9383,19 @@
 	artisans = {
 		culture = turkokurdish
 		religion = shiite
-		size = 900
+		size = 762
 	}
 	
 	artisans = {
 		culture = morozbekler
 		religion = shiite
-		size = 3000
+		size = 2540
 	}
 	
 	artisans = {
 		culture = morozbekler
 		religion = sunni
-		size = 1000
+		size = 847
 	}
 	
 	farmers = {
@@ -6029,25 +9407,100 @@
 	farmers = {
 		culture = turkokurdish
 		religion = shiite
-		size = 30000
+		size = 25397
 	}
 	
 	farmers = {
 		culture = morozbekler
 		religion = shiite
-		size = 10000
+		size = 8466
 	}
 	
 	farmers = {
 		culture = morozbekler
 		religion = sunni
-		size = 25000
+		size = 21165
 	}
 	
 	craftsmen = {
 		culture = morozbekler
 		religion = sunni
-		size = 11000
+		size = 9312
+	}
+	bureaucrats = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 153
+	}
+	bureaucrats	= {
+		culture = morozbekler
+		religion = orthodox
+		size = 353
+	}
+	soldiers = {
+		culture = morozbekler
+		religion = orthodox
+		size = 921
+	}
+	officers = {
+		culture = morozbekler
+		religion = orthodox
+		size = 29
+	}
+	soldiers = {
+		culture = morozbekler
+		religion = orthodox
+		size = 460
+	}
+	clergymen = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 61
+	}
+	clergymen = {
+		culture = morozbekler
+		religion = orthodox
+		size = 200
+	}
+	clergymen = {
+		culture = morozbekler
+		religion = orthodox
+		size = 307
+	}
+	artisans = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 138
+	}
+	artisans = {
+		culture = morozbekler
+		religion = orthodox
+		size = 460
+	}
+	artisans = {
+		culture = morozbekler
+		religion = orthodox
+		size = 153
+	}
+	farmers = {
+		culture = turkokurdish
+		religion = orthodox
+		size = 4603
+	}
+	farmers = {
+		culture = morozbekler
+		religion = orthodox
+		size = 1534
+	}
+	farmers = {
+		culture = morozbekler
+		religion = orthodox
+		size = 3835
+	}
+	craftsmen = {
+		culture = morozbekler
+		religion = orthodox
+		size = 1688
 	}
 }
 3282 = {

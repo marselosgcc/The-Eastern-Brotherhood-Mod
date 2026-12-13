@@ -1,5 +1,8 @@
-owner = TUR
-controller = TUR
+owner = DIY
+add_core = UCP
+add_core = DIY
+add_core = ZNG
+controller = DIY
 add_core = TUR
 add_core = KDS
 add_core = ASY

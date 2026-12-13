@@ -3,19 +3,19 @@
 #Erivan (128000/32000 POPS)
 1098 = {
 	bureaucrats = {
-		culture = russian
+		culture = armenian 
 		religion = orthodox
-		size = 50
+		size = 450
 	}
 
 	clergymen = {
-		culture = russian
+		culture = armenian 
 		religion = orthodox
 		size = 10
 	}
 
 	soldiers = {
-		culture = russian
+		culture = armenian 
 		religion = orthodox
 		size = 75
 	}
@@ -47,7 +47,7 @@
 	soldiers = {
 		culture = armenian
 		religion = orthodox
-		size = 125
+		size = 10125
 	}
 
 	farmers = {
@@ -83,7 +83,7 @@
 	soldiers = {
 		culture = azerbaijani
 		religion = sunni
-		size = 100
+		size = 3100
 	}
 
 	farmers = {

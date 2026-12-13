@@ -4,27 +4,47 @@
 	bureaucrats = {
 		culture = icelandic
 		religion = protestant
-		size = 15
+		size = 10
 	}
 
 	clergymen = {
 		culture = icelandic
 		religion = protestant
-		size = 75
+		size = 50
 	}
 
 	artisans = {
 		culture = icelandic
 		religion = protestant
-		size = 135
+		size = 90
 	}
 
 	farmers = {
 		culture = icelandic
 		religion = protestant
-		size = 1575
+		size = 1050
 	}
 
+	bureaucrats = {
+		culture = icelandic
+		religion = reformed
+		size = 5
+	}
+	clergymen = {
+		culture = icelandic
+		religion = reformed
+		size = 25
+	}
+	artisans = {
+		culture = icelandic
+		religion = reformed
+		size = 45
+	}
+	farmers = {
+		culture = icelandic
+		religion = reformed
+		size = 525
+	}
 }
 #Jutland Region : 548000
 #Aarhus (248000/62000 POPS)

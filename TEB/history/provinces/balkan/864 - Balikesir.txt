@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = AYD
+add_core = AYD
+add_core = OTM
+controller = AYD
 add_core = TUR
 trade_goods = grain
 life_rating = 35

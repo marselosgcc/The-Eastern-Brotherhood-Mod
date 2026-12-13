@@ -4,37 +4,117 @@
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 200
+		size = 131
 	}
 
 	officers = {
 		culture = scottish
 		religion = catholic
-		size = 500
+		size = 326
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 1100
+		size = 717
 	}
 
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 3400
+		size = 3324
 	}
 
 	labourers = {
 		culture = scottish
 		religion = catholic
-		size = 40000
+		size = 26067
 	}
 	
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 2000
+		size = 1303
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 3
+	}
+	officers = {
+		culture = aenglisc
+		religion = catholic
+		size = 7
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 17
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 76
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 597
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 30
+	}
+	aristocrats = {
+		culture = scottish
+		religion = reformed
+		size = 65
+	}
+	officers = {
+		culture = scottish
+		religion = reformed
+		size = 163
+	}
+	soldiers = {
+		culture = scottish
+		religion = reformed
+		size = 358
+	}
+	labourers = {
+		culture = scottish
+		religion = reformed
+		size = 13037
+	}
+	farmers = {
+		culture = scottish
+		religion = reformed
+		size = 652
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 1
+	}
+	officers = {
+		culture = aenglisc
+		religion = reformed
+		size = 4
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 8
+	}
+	labourers = {
+		culture = aenglisc
+		religion = reformed
+		size = 299
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 15
 	}
 }
 #Inverness (328000/82000 POPS)
@@ -42,37 +122,107 @@
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 1060
+		size = 691
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 1250
+		size = 815
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 4000
+		size = 2607
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 12000
+		size = 7820
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 68090
+		size = 74713
 	}
 	
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 25000
+		size = 16292
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 16
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 19
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 59
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 179
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 1712
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 373
+	}
+	aristocrats = {
+		culture = scottish
+		religion = reformed
+		size = 345
+	}
+	clergymen = {
+		culture = scottish
+		religion = reformed
+		size = 407
+	}
+	soldiers = {
+		culture = scottish
+		religion = reformed
+		size = 1304
+	}
+	artisans = {
+		culture = scottish
+		religion = reformed
+		size = 3911
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 8
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 9
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 30
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 90
 	}
 }
 
@@ -82,63 +232,133 @@
 	aristocrats = {
 		culture = scottish
 		religion = reformed
-		size = 10
+		size = 75
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = reformed
-		size = 50
+		size = 212
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 100
+		size = 65
 	}
 
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 500
+		size = 1141
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 2000
+		size = 4888
 	}
 	
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 200
+		size = 131
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 500
+		size = 326
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 3000
+		size = 1955
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 2000
+		size = 1303
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 9000
+		size = 5865
 	}
 
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 5
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 26
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 112
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 7
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 45
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 30
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 135
+	}
+	soldiers = {
+		culture = scottish
+		religion = reformed
+		size = 33
+	}
+	soldiers = {
+		culture = scottish
+		religion = reformed
+		size = 978
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 1
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 1
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 22
+	}
 }
 
 #Dundee (364000/91000 POPS)
@@ -146,33 +366,88 @@
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 300
+		size = 195
 	}
 
 	bureaucrats = {
 		culture = scottish
 		religion = reformed
-		size = 1100
+		size = 1075
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 8000
+		size = 5213
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 2000
+		size = 1303
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 78200
+		size = 76448
 	}
 
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 5
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 25
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 120
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 30
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 1752
+	}
+	aristocrats = {
+		culture = scottish
+		religion = reformed
+		size = 98
+	}
+	artisans = {
+		culture = scottish
+		religion = reformed
+		size = 2607
+	}
+	soldiers = {
+		culture = scottish
+		religion = reformed
+		size = 652
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 2
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 60
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 15
+	}
 }
 #Strathclyde-Lothian Region : 1632000
 #Edinburgh (480000/120000 POPS)
@@ -180,97 +455,207 @@
 	aristocrats = {
 		culture = scottish
 		religion = catholic
-		size = 1100
+		size = 858
 	}
 
 	officers = {
 		culture = scottish
 		religion = reformed
-		size = 1200
+		size = 608
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 1375
+		size = 1072
 	}
 
 	capitalists = {
 		culture = scottish
 		religion = catholic
-		size = 550
+		size = 429
 	}
 
 	bureaucrats = {
 		culture = scottish
 		religion = reformed
-		size = 2100
+		size = 1064
 	}
 
 	clerks = {
 		culture = scottish
 		religion = reformed
-		size = 400
+		size = 203
 	}
 
 	craftsmen = {
 		culture = scottish
 		religion = reformed
-		size = 8000
+		size = 4055
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 6000
+		size = 4680
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = reformed
-		size = 2500
+		size = 1267
 	}
 	
 	soldiers = {
 		culture = scottish
 		religion = catholic
-		size = 9200
+		size = 7859
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 51175
+		size = 25939
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 100
+		size = 78
 	}
 
 	craftsmen = {
 		culture = scottish
 		religion = catholic
-		size = 22500
+		size = 19735
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 15000
+		size = 11700
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 46400
+		size = 50169
 	}
 
 	artisans = {
 		culture = irish
 		religion = catholic
-		size = 1100
+		size = 858
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 572
+	}
+	officers = {
+		culture = aenglisc
+		religion = reformed
+		size = 405
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 715
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = catholic
+		size = 286
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 710
+	}
+	clerks = {
+		culture = aenglisc
+		religion = reformed
+		size = 135
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = reformed
+		size = 2703
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 3120
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 845
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 5239
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 17293
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 52
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = catholic
+		size = 13157
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 7800
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 33446
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 572
+	}
+	officers = {
+		culture = scottish
+		religion = catholic
+		size = 328
+	}
+	bureaucrats = {
+		culture = scottish
+		religion = catholic
+		size = 574
+	}
+	clerks = {
+		culture = scottish
+		religion = catholic
+		size = 109
+	}
+	officers = {
+		culture = aenglisc
+		religion = catholic
+		size = 219
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 382
+	}
+	clerks = {
+		culture = aenglisc
+		religion = catholic
+		size = 73
 	}
 }
 #Stirling (364000/91000 POPS)
@@ -278,37 +663,67 @@
 	aristocrats = {
 		culture = scottish
 		religion = reformed
-		size = 200
+		size = 196
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = reformed
-		size = 200
+		size = 196
 	}
 
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 6500
+		size = 6355
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = reformed
-		size = 1100
+		size = 1075
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 79100
+		size = 91669
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 44000
+		size = 28673
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 4
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 4
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 145
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 25
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 2101
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 657
 	}
 }
 #Glasgow (620000/155000 POPS)
@@ -316,73 +731,138 @@
 	aristocrats = {
 		culture = scottish
 		religion = reformed
-		size = 800
+		size = 782
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = reformed
-		size = 1500
+		size = 1499
 	}
 
 	clerks = {
 		culture = scottish
 		religion = reformed
-		size = 10850
+		size = 10607
 	}
 
 	craftsmen = {
 		culture = scottish
 		religion = reformed
-		size = 55000
+		size = 53767
 	}
 
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 10000
+		size = 6517
 	}
 	
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 10000
+		size = 13687
 	}
 	
 	artisans = {
 		culture = scottish
 		religion = catholic
-		size = 2000
+		size = 1303
 	}
 
 	soldiers = {
 		culture = scottish
 		religion = reformed
-		size = 3000
+		size = 2933
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 53150
+		size = 53557
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = catholic
-		size = 100
+		size = 65
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 4900
+		size = 3194
 	}
 
 	craftsmen = {
 		culture = irish
 		religion = catholic
-		size = 10000
+		size = 6517
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 18
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 35
+	}
+	clerks = {
+		culture = aenglisc
+		religion = reformed
+		size = 243
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = reformed
+		size = 1308
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 149
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 314
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 30
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 67
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 1226
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 73
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = catholic
+		size = 149
+	}
+	craftsmen = {
+		culture = irish
+		religion = reformed
+		size = 3259
 	}
 }
 #Dumfries (168000/42000 POPS) 
@@ -390,33 +870,88 @@
 	aristocrats = {
 		culture = scottish
 		religion = reformed
-		size = 100
+		size = 51
 	}
 
 	clergymen = {
 		culture = scottish
 		religion = reformed
-		size = 100
+		size = 51
 	}
 
 	artisans = {
 		culture = scottish
 		religion = reformed
-		size = 2000
+		size = 1014
 	}
 
 	farmers = {
 		culture = scottish
 		religion = reformed
-		size = 33800
+		size = 17133
 	}
 
 	farmers = {
 		culture = scottish
 		religion = catholic
-		size = 35000
+		size = 36531
 	}
 
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 34
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 34
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 676
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 11422
+	}
+	farmers = {
+		culture = aenglisc
+		religion = catholic
+		size = 24354
+	}
+	aristocrats = {
+		culture = scottish
+		religion = catholic
+		size = 27
+	}
+	clergymen = {
+		culture = scottish
+		religion = catholic
+		size = 27
+	}
+	artisans = {
+		culture = scottish
+		religion = catholic
+		size = 546
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 18
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 18
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 364
+	}
 }
 # welsh Region : 970000
 #Cardiff (380000/95000 POPS)
@@ -424,73 +959,133 @@
 	aristocrats = {
 		culture = aenglisc
 		religion = protestant
-		size = 500
+		size = 333
 	}
 
 	capitalists = {
 		culture = aenglisc
 		religion = protestant
-		size = 100
+		size = 67
 	}
 	
 	labourers = {
 		culture = aenglisc
 		religion = protestant
-		size = 36000
+		size = 23998
 	}
 
 	bureaucrats = {
 		culture = welsh
 		religion = protestant
-		size = 1025
+		size = 683
 	}
 
 	officers = {
 		culture = aenglisc
 		religion = protestant
-		size = 350
+		size = 233
 	}
 
 	clergymen = {
 		culture = welsh
 		religion = protestant
-		size = 375
+		size = 250
 	}
 
 	clerks = {
 		culture = aenglisc
 		religion = protestant
-		size = 50
+		size = 33
 	}
 
 	craftsmen = {
 		culture = aenglisc
 		religion = protestant
-		size = 10100
+		size = 6733
 	}
 
 	artisans = {
 		culture = aenglisc
 		religion = protestant
-		size = 3500
+		size = 2333
 	}
 
 	soldiers = {
 		culture = welsh
 		religion = protestant
-		size = 4100
+		size = 2733
 	}
 
 	labourers = {
 		culture = welsh
 		religion = catholic
-		size = 30000
+		size = 19998
 	}
 
 	labourers = {
 		culture = welsh
 		religion = catholic
-		size = 30000
+		size = 19998
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 167
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = reformed
+		size = 33
+	}
+	labourers = {
+		culture = aenglisc
+		religion = reformed
+		size = 12002
+	}
+	bureaucrats = {
+		culture = welsh
+		religion = reformed
+		size = 342
+	}
+	officers = {
+		culture = aenglisc
+		religion = reformed
+		size = 117
+	}
+	clergymen = {
+		culture = welsh
+		religion = reformed
+		size = 125
+	}
+	clerks = {
+		culture = aenglisc
+		religion = reformed
+		size = 17
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = reformed
+		size = 3367
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 1167
+	}
+	soldiers = {
+		culture = welsh
+		religion = reformed
+		size = 1367
+	}
+	labourers = {
+		culture = welsh
+		religion = reformed
+		size = 10002
+	}
+	labourers = {
+		culture = welsh
+		religion = reformed
+		size = 10002
 	}
 }
 #Cardigan (168000/42000 POPS)
@@ -498,31 +1093,56 @@
 	aristocrats = {
 		culture = welsh
 		religion = protestant
-		size = 250
+		size = 167
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 125
+		size = 83
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 
 	artisans = {
 		culture = welsh
 		religion = protestant
-		size = 2000
+		size = 1333
 	}
 
 	farmers = {
 		culture = welsh
 		religion = protestant
-		size = 38625
+		size = 25747
+	}
+	aristocrats = {
+		culture = welsh
+		religion = reformed
+		size = 83
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 42
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	artisans = {
+		culture = welsh
+		religion = reformed
+		size = 667
+	}
+	farmers = {
+		culture = welsh
+		religion = reformed
+		size = 12878
 	}
 }
 #Llandrindod (182000/45500 POPS)
@@ -530,43 +1150,78 @@
 	aristocrats = {
 		culture = welsh
 		religion = protestant
-		size = 250
+		size = 167
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 167
 	}
 	
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 150
+		size = 100
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 2000
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 2500
+		size = 1667
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 6250
+		size = 4166
 	}
 
 	farmers = {
 		culture = welsh
 		religion = protestant
-		size = 40250
+		size = 26831
+	}
+	aristocrats = {
+		culture = welsh
+		religion = reformed
+		size = 83
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 83
+	}
+	clerks = {
+		culture = british
+		religion = reformed
+		size = 50
+	}
+	craftsmen = {
+		culture = british
+		religion = reformed
+		size = 1000
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 833
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 2084
+	}
+	farmers = {
+		culture = welsh
+		religion = reformed
+		size = 13419
 	}
 }
 #Holyhead (240000/60000 POPS)
@@ -574,45 +1229,80 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 162
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 162
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 487
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 150
+		size = 97
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 1950
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 3100
+		size = 2015
 	}
 
 	farmers = {
 		culture = welsh
 		religion = protestant
-		size = 52500
+		size = 34117
 	}
 
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 88
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 88
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 263
+	}
+	clerks = {
+		culture = british
+		religion = catholic
+		size = 53
+	}
+	craftsmen = {
+		culture = british
+		religion = catholic
+		size = 1050
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 1085
+	}
+	farmers = {
+		culture = welsh
+		religion = catholic
+		size = 18383
+	}
 }
 
 #Lancashire Region : 1896000
@@ -621,139 +1311,259 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 90000
+		size = 95198
 	}
 	farmers = {
 		culture = aenglisc
 		religion = protestant
-		size = 10000
+		size = 6498
 	}
 	clergymen = {
 		culture = aenglisc
 		religion = catholic
-		size = 3000
+		size = 3121
 	}
 	artisans = {
 		culture = aenglisc
 		religion = catholic
-		size = 15000
+		size = 18077
 	}
 	artisans = {
 		culture = aenglisc
 		religion = protestant
-		size = 500
+		size = 814
 	}
 	officers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 255
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 1550
+		size = 790
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 
 	capitalists = {
 		culture = british
 		religion = protestant
-		size = 1250
+		size = 637
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 1750
+		size = 892
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 1000
+		size = 510
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 1000
+		size = 510
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 2500
+		size = 1275
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 1530
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 50850
+		size = 25928
 	}
 
 	clergymen = {
 		culture = british
 		religion = catholic
-		size = 50
+		size = 341
 	}
 
 	craftsmen = {
 		culture = british
 		religion = catholic
-		size = 1100
+		size = 1138
 	}
 
 	artisans = {
 		culture = british
 		religion = catholic
-		size = 1500
+		size = 2139
 	}
 
 	labourers = {
 		culture = british
 		religion = catholic
-		size = 6450
+		size = 19032
 	}
 
 	clergymen = {
 		culture = irish
 		religion = catholic
-		size = 125
+		size = 98
 	}
 
 	craftsmen = {
 		culture = irish
 		religion = catholic
-		size = 2250
+		size = 1765
 	}
 
 	artisans = {
 		culture = irish
 		religion = catholic
-		size = 10750
+		size = 8435
 	}
 
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 7875
+		size = 6179
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	officers = {
+		culture = aenglisc
+		religion = protestant
+		size = 70
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 217
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = protestant
+		size = 175
+	}
+	clerks = {
+		culture = aenglisc
+		religion = protestant
+		size = 245
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = protestant
+		size = 140
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 420
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 7117
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = catholic
+		size = 312
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 5223
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = catholic
+		size = 485
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 302
+	}
+	officers = {
+		culture = british
+		religion = catholic
+		size = 137
+	}
+	bureaucrats = {
+		culture = british
+		religion = catholic
+		size = 426
+	}
+	capitalists = {
+		culture = british
+		religion = catholic
+		size = 344
+	}
+	clerks = {
+		culture = british
+		religion = catholic
+		size = 481
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 824
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 83
+	}
+	officers = {
+		culture = aenglisc
+		religion = catholic
+		size = 38
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 117
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = catholic
+		size = 94
+	}
+	clerks = {
+		culture = aenglisc
+		religion = catholic
+		size = 132
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 226
 	}
 }
 #Manchester (744000/186000 POPS)
@@ -761,122 +1571,212 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 765
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 2100
+		size = 1071
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 1150
+		size = 586
 	}
 	
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 45000
+		size = 45700
 	}
 	
 	farmers = {
 		culture = aenglisc
 		religion = protestant
-		size = 2000
+		size = 1300
 	}
 	
 	craftsmen = {
 		culture = aenglisc
 		religion = protestant
-		size = 10000
+		size = 7653
 	}
 	
 	craftsmen = {
 		culture = aenglisc
 		religion = catholic
-		size = 25000
+		size = 29124
 	}
 	
 	clergymen = {
 		culture = aenglisc
 		religion = catholic
-		size = 5000
+		size = 5174
 	
 	}
 	
 	artisans = {
 		culture = aenglisc
 		religion = catholic
-		size = 2000
+		size = 2544
 	}
 	
 	soldiers = {
 		culture = aenglisc
 		religion = catholic
-		size = 9000
+		size = 9452
 	}
 	
 	bureaucrats = {
 		culture = aenglisc
 		religion = protestant
-		size = 1000
+		size = 650
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 8250
+		size = 4206
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 1000
+		size = 510
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 255
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 6000
+		size = 3059
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 653
+		size = 333
 	}
 
 	clergymen = {
 		culture = british
 		religion = catholic
-		size = 75
+		size = 636
 	}
 
 	labourers = {
 		culture = british
 		religion = catholic
-		size = 8850
+		size = 7123
 	}
 
 	artisans = {
 		culture = irish
 		religion = catholic
-		size = 2000
+		size = 1569
 	}
 
 	labourers = {
 		culture = irish
 		religion = catholic
-		size = 2075
+		size = 1628
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 210
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 294
+	}
+	clerks = {
+		culture = aenglisc
+		religion = protestant
+		size = 161
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 140
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 70
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 840
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 92
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 1955
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 447
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 412
+	}
+	clerks = {
+		culture = british
+		religion = catholic
+		size = 316
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 350
+	}
+	craftsmen = {
+		culture = british
+		religion = catholic
+		size = 2267
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 275
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 137
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 1649
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 113
+	}
+	clerks = {
+		culture = aenglisc
+		religion = catholic
+		size = 87
 	}
 }
 #Carlisle (216000/54000 POPS)
@@ -884,50 +1784,115 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 88
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 88
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 4000
+		size = 1413
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 176
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 46000
+		size = 16249
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 2000
+		size = 9842
 	}
 
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 1250
+		size = 680
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 30000
+		size = 38835
 	}
 
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 74
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 74
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 1187
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 149
+	}
+	farmers = {
+		culture = aenglisc
+		religion = protestant
+		size = 13644
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 48
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 48
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 761
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 95
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 40
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 40
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 639
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 80
+	}
 }
 #Yorkshire-Northumbria Region : 2190000
 #Newcastle-upon-Tyne (552000/138000 POPS)
@@ -935,42 +1900,42 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 487
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 30000
+		size = 19496
 	}
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 10000
+		size = 6498
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 5900
+		size = 3834
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 975
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 94850
+		size = 61638
 	}
 
 	labourers = {
@@ -983,55 +1948,115 @@
 		religion = catholic
 		size = 40000
 	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 385
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 263
+	}
+	craftsmen = {
+		culture = british
+		religion = catholic
+		size = 10504
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 3502
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 2066
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 525
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 33212
+	}
 }
 #Hull (512000/128000 POPS)
 281 = {
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 487
 	}
 
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 10000
+		size = 6498
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 1300
+		size = 845
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 104950
+		size = 68202
 	}
 
 	labourers = {
 		culture = british
 		religion = catholic
-		size = 15000
+		size = 51748
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
 		size = 30000
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 385
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 263
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 3502
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 455
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 385
 	}
 }
 #Leeds (468000/117000 POPS)
@@ -1039,60 +2064,140 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 383
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 625
+		size = 318
 	}
 
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 10000
+		size = 5099
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 383
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1250
+		size = 637
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 9262
+		size = 4722
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 3000
+		size = 2354
 	}
 	
 	artisans = {
 		culture = aenglisc
 		religion = catholic
-		size = 3000
+		size = 3810
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 100000
+		size = 132159
 	}
 	farmers = {
 		culture = aenglisc
 		religion = protestant
-		size = 90000
+		size = 58487
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 105
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 88
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 1400
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 105
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 175
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 1296
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 206
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 172
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 2747
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 206
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 344
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 2545
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 56
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 47
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 94
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 699
 	}
 }
 #Sheffield (658000/164500 POPS)
@@ -1100,59 +2205,59 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 2050
+		size = 1332
 	}
 
 	officers = {
 		culture = british
 		religion = protestant
-		size = 1250
+		size = 812
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 2150
+		size = 1397
 	}
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 25000
+		size = 16246
 	}
 	officers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 875
+		size = 569
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 10000
+		size = 6498
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 487
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 975
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 102825
+		size = 66821
 	}
 
 	farmers = {
@@ -1171,6 +2276,56 @@
 		size = 30000
 	}
 
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 718
+	}
+	officers = {
+		culture = british
+		religion = catholic
+		size = 438
+	}
+	bureaucrats = {
+		culture = british
+		religion = catholic
+		size = 753
+	}
+	craftsmen = {
+		culture = british
+		religion = catholic
+		size = 8754
+	}
+	officers = {
+		culture = british
+		religion = catholic
+		size = 385
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 306
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 3502
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 263
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 525
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 36004
+	}
 }
 #West Midlands Region : 1760000
 #Birmingham (644000/161000 POPS)
@@ -1178,49 +2333,49 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 863
 	}
 
 	officers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 392
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 2525
+		size = 1981
 	}
 
 	capitalists = {
 		culture = british
 		religion = protestant
-		size = 350
+		size = 275
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 1625
+		size = 1275
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 863
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 1600
+		size = 1255
 	}
 	
 	artisans = {
 		culture = aenglisc
 		religion = protestant
-		size = 10000
+		size = 10258
 	}
 	
 	craftsmen = {
@@ -1232,48 +2387,93 @@
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 1000
+		size = 785
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 200
+		size = 157
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 2354
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 11890
+		size = 9329
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 1100
+		size = 863
 	}
 
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 3000
+		size = 2354
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 85000
+		size = 85883
 	}
 	
 	clergymen = {
 		culture = aenglisc
 		religion = catholic
 		size = 3000
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 237
+	}
+	officers = {
+		culture = aenglisc
+		religion = protestant
+		size = 108
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 544
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = protestant
+		size = 75
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 350
+	}
+	clerks = {
+		culture = aenglisc
+		religion = protestant
+		size = 237
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = protestant
+		size = 345
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 646
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 2561
 	}
 }
 #Chester (368000/92000 POPS)
@@ -1281,48 +2481,123 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 383
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 625
+		size = 318
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 5000
+		size = 2549
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 82625
+		size = 42130
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 1100
+		size = 863
 	}
 
 	artisans = {
 		culture = irish
 		religion = catholic
-		size = 1100
+		size = 863
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 28000
+		size = 28237
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 105
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 88
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 700
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 11563
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 614
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 206
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 172
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 1374
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 302
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 22701
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 56
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 47
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 83
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 6231
 	}
 }
 #Shrewsbury (316000/79000 POPS)
@@ -1367,43 +2642,43 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 255
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 3500
+		size = 1784
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 1530
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 561
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 95000
+		size = 48440
 	}
 	farmers = {
 		culture = aenglisc
@@ -1411,6 +2686,111 @@
 		size = 26000
 	}
 
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 70
+	}
+	clerks = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = protestant
+		size = 490
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 420
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 154
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 13296
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 302
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 137
+	}
+	clerks = {
+		culture = british
+		religion = catholic
+		size = 302
+	}
+	craftsmen = {
+		culture = british
+		religion = catholic
+		size = 962
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 824
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 302
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 26100
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = catholic
+		size = 83
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = catholic
+		size = 38
+	}
+	clerks = {
+		culture = aenglisc
+		religion = catholic
+		size = 83
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = catholic
+		size = 264
+	}
+	artisans = {
+		culture = aenglisc
+		religion = catholic
+		size = 226
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = catholic
+		size = 83
+	}
+	labourers = {
+		culture = aenglisc
+		religion = catholic
+		size = 7164
+	}
 }
 #East Midlands Region : 1224000
 #Nottingham (484000/121000 POPS)
@@ -1418,67 +2798,67 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 589
 	}
 
 	officers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 863
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 589
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 392
 	}
 
 	capitalists = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 78
 	}
 
 	clerks = {
 		culture = british
 		religion = protestant
-		size = 200
+		size = 157
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 5000
+		size = 3923
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 2354
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 863
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 9970
+		size = 7823
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 5000
+		size = 3923
 	}
 	farmers = {
 		culture = aenglisc
@@ -1489,13 +2869,63 @@
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 50000
+		size = 51077
 	}
 
 	clergymen = {
 		culture = aenglisc
 		religion = catholic
 		size = 3000
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 161
+	}
+	officers = {
+		culture = aenglisc
+		religion = protestant
+		size = 237
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 161
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 108
+	}
+	capitalists = {
+		culture = aenglisc
+		religion = protestant
+		size = 22
+	}
+	clerks = {
+		culture = aenglisc
+		religion = protestant
+		size = 43
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = protestant
+		size = 1077
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 646
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 237
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 2147
 	}
 }
 #Leicester (404000/101000 POPS)
@@ -1540,31 +2970,31 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 325
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 325
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 6500
+		size = 4224
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 75500
+		size = 49064
 	}
 	farmers = {
 		culture = aenglisc
@@ -1577,6 +3007,31 @@
 		size = 14000
 	}
 
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 175
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 175
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 2276
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 385
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 26436
+	}
 }
 #East Anglia Region : 1260000
 #Cambridge (308000/77000 POPS)
@@ -1633,31 +3088,31 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 975
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 715
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 8500
+		size = 5524
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 975
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 156500
+		size = 101702
 	}
 	farmers = {
 		culture = aenglisc
@@ -1668,6 +3123,31 @@
 		culture = aenglisc
 		religion = catholic
 		size = 25000
+	}
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 525
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 385
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 2976
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 525
+	}
+	labourers = {
+		culture = british
+		religion = catholic
+		size = 54798
 	}
 }
 #Chelmsford (276000/69000 POPS)
@@ -1774,31 +3254,31 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 589
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 1500
+		size = 1177
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 4000
+		size = 3139
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 863
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 71750
+		size = 56298
 	}
 	farmers = {
 		culture = aenglisc
@@ -1806,6 +3286,31 @@
 		size = 32000
 	}
 
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 161
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 323
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 861
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 237
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 15452
+	}
 }
 #Cornwall-Dorset Region : 2032000
 #Bristol (404000/101000 POPS)
@@ -1886,47 +3391,87 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 625
+		size = 417
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 5000
+		size = 3333
 	}
 
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 12000
+		size = 7999
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 82375
+		size = 54911
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 12000
+		size = 7999
+	}
+	aristocrats = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 208
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 1667
+	}
+	craftsmen = {
+		culture = british
+		religion = reformed
+		size = 4001
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 27464
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 4001
 	}
 }
 #Bath (408000/102000 POPS)
@@ -1934,46 +3479,86 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 1750
+		size = 1167
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 1625
+		size = 1083
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 5000
+		size = 3333
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 	craftsmen = {
 		culture = british
 		religion = protestant
-		size = 12000
+		size = 7999
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 70625
+		size = 47079
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 10000
+		size = 6666
+	}
+	aristocrats = {
+		culture = british
+		religion = reformed
+		size = 583
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 542
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 1667
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	craftsmen = {
+		culture = british
+		religion = reformed
+		size = 4001
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 23546
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 3334
 	}
 }
 #Plymouth (812000/203000 POPS)
@@ -2044,65 +3629,120 @@
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 167
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 2000
+		size = 1333
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 333
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 333
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 10000
+		size = 6666
 	}
 
 	farmers = {
 		culture = british
 		religion = catholic
-		size = 500
+		size = 333
 	}
 	
 	farmers = {
 		culture = welsh
 		religion = catholic
-		size = 20000
+		size = 13332
 	}
 	
 	farmers = {
 		culture = welsh
 		religion = protestant
-		size = 30000
+		size = 19998
 	}
 	
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 1100
+		size = 733
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 83
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 667
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 167
+	}
+	farmers = {
+		culture = british
+		religion = reformed
+		size = 167
+	}
+	farmers = {
+		culture = british
+		religion = reformed
+		size = 3334
+	}
+	farmers = {
+		culture = british
+		religion = reformed
+		size = 167
+	}
+	farmers = {
+		culture = welsh
+		religion = reformed
+		size = 6668
+	}
+	farmers = {
+		culture = welsh
+		religion = reformed
+		size = 10002
+	}
+	farmers = {
+		culture = irish
+		religion = reformed
+		size = 367
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
 	}
 }
 
@@ -2321,42 +3961,77 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 500
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 625
+		size = 417
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 4000
+		size = 2666
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 90625
+		size = 60411
 	}
 
 	artisans = {
 		culture = irish
 		religion = catholic
-		size = 1100
+		size = 733
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
+	}
+	aristocrats = {
+		culture = british
+		religion = reformed
+		size = 250
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 208
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 1334
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 30214
+	}
+	artisans = {
+		culture = irish
+		religion = reformed
+		size = 367
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
 	}
 }
 #Brighton (404000/101000 POPS)
@@ -2364,42 +4039,77 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 500
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 400
+		size = 267
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 8000
+		size = 5333
 	}
 	
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 1250
+		size = 833
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 733
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 77500
+		size = 51662
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 25000
+		size = 16665
+	}
+	aristocrats = {
+		culture = british
+		religion = reformed
+		size = 250
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 133
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 2667
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 417
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 367
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 25838
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 8335
 	}
 }
 #Portsmouth
@@ -2407,49 +4117,89 @@
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 67
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 2000
+		size = 1333
 	}
 	
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 333
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 35000
+		size = 23331
 	}
 	
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 30000
+		size = 19998
 	}
 	
 	farmers = {
 		culture = aenglisc
 		religion = protestant
-		size = 10000
+		size = 6666
 	}
 	
 	craftsmen = {
 		culture = aenglisc
 		religion = catholic
-		size = 5000
+		size = 3333
 	}
 	
 	clergymen = {
 		culture = aenglisc
 		religion = protestant
-		size = 2000
+		size = 1333
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 33
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 667
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 167
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 11669
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 10002
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 3334
+	}
+	craftsmen = {
+		culture = aenglisc
+		religion = reformed
+		size = 1667
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 667
 	}
 }
 
@@ -2458,48 +4208,158 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 393
 	}
 
 	officers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 575
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 750
+		size = 393
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 500
+		size = 261
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 6000
+		size = 3138
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 575
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 73000
+		size = 38182
 	}
 	farmers = {
 		culture = aenglisc
 		religion = catholic
-		size = 20000
+		size = 13332
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 107
+	}
+	officers = {
+		culture = aenglisc
+		religion = protestant
+		size = 158
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = protestant
+		size = 107
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = protestant
+		size = 72
+	}
+	artisans = {
+		culture = aenglisc
+		religion = protestant
+		size = 861
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = protestant
+		size = 158
+	}
+	labourers = {
+		culture = aenglisc
+		religion = protestant
+		size = 10480
+	}
+	aristocrats = {
+		culture = british
+		religion = reformed
+		size = 196
+	}
+	officers = {
+		culture = british
+		religion = reformed
+		size = 288
+	}
+	bureaucrats = {
+		culture = british
+		religion = reformed
+		size = 196
+	}
+	clergymen = {
+		culture = british
+		religion = reformed
+		size = 131
+	}
+	artisans = {
+		culture = british
+		religion = reformed
+		size = 1570
+	}
+	soldiers = {
+		culture = british
+		religion = reformed
+		size = 288
+	}
+	labourers = {
+		culture = british
+		religion = reformed
+		size = 19096
+	}
+	farmers = {
+		culture = aenglisc
+		religion = reformed
+		size = 6668
+	}
+	aristocrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 54
+	}
+	officers = {
+		culture = aenglisc
+		religion = reformed
+		size = 79
+	}
+	bureaucrats = {
+		culture = aenglisc
+		religion = reformed
+		size = 54
+	}
+	clergymen = {
+		culture = aenglisc
+		religion = reformed
+		size = 36
+	}
+	artisans = {
+		culture = aenglisc
+		religion = reformed
+		size = 431
+	}
+	soldiers = {
+		culture = aenglisc
+		religion = reformed
+		size = 79
+	}
+	labourers = {
+		culture = aenglisc
+		religion = reformed
+		size = 5242
 	}
 }
 #Isle Of Man Region - 46000
@@ -2508,45 +4368,70 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 65
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 16
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 125
+		size = 81
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 3250
+		size = 2112
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 65
 	}
 
 	labourers = {
 		culture = british
 		religion = protestant
-		size = 7600
+		size = 4939
 	}
 
 	labourers = {
 		culture = british
 		religion = catholic
-		size = 300
+		size = 2961
 	}
 
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 35
+	}
+	bureaucrats = {
+		culture = british
+		religion = catholic
+		size = 9
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 44
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 1138
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 35
+	}
 }
 #Normandie Region
 #Channel Islands (72000/18000 POPS)

@@ -1,5 +1,7 @@
-owner = TUR
-controller = TUR
+owner = SNC
+add_core = KDS
+add_core = SNC
+controller = SNC
 add_core = TUR
 add_core = SYR
 add_core = ARU

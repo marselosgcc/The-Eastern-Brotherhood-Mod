@@ -1,5 +1,8 @@
-owner = TUR
-controller = TUR
+owner = LTK
+add_core = KDS
+add_core = ZNG
+add_core = LTK
+controller = LTK
 add_core = TUR
 add_core = LBN
 add_core = SYR

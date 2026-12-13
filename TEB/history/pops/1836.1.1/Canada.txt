@@ -1757,19 +1757,34 @@
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 20
+		size = 19
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 1000
+		size = 941
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 1000
+		size = 941
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 59
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 59
 	}
 }
 #Sudbury (8000/2000 POPS)
@@ -1784,31 +1799,56 @@
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 10
+		size = 9
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 20
+		size = 19
 	}
 	
 	farmers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 3000
+		size = 2823
 	}
 	
 	farmers	= {
 		culture = french_canadian
 		religion = catholic
-		size = 2000
+		size = 1882
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 5000
+		size = 4706
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 177
+	}
+	farmers	= {
+		culture = irochesi
+		religion = catholic
+		size = 118
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 294
 	}
 }
 #Barrie (4000/1000 POPS)
@@ -1834,15 +1874,25 @@
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 990
+		size = 932
 	}
 
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 58
+	}
 }
 #Pickle Lake (1200/3000 POPS)
 2594 = {
@@ -1885,55 +1935,100 @@
 	bureaucrats = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 250
+		size = 235
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 1000
+		size = 941
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 3000
+		size = 2823
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 10000
+		size = 9411
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 200
+		size = 188
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 3000
+		size = 2823
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 1500
+		size = 1412
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 30000
+		size = 28233
+	}
+	bureaucrats = {
+		culture = irochesi
+		religion = protestant
+		size = 15
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 59
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 177
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 589
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 12
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 177
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 88
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 1767
 	}
 }
 #Windsor (36000/9000 POPS)
@@ -1941,25 +2036,45 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 500
+		size = 471
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	labourers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 8350
+		size = 7858
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 29
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	labourers = {
+		culture = irochesi
+		religion = protestant
+		size = 492
 	}
 }
 #Hamilton (68000/17000 POPS)
@@ -1967,25 +2082,45 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 1100
+		size = 1035
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 200
+		size = 188
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 15700
+		size = 14775
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 65
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 12
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 925
 	}
 }
 #Kingston (72000/18000 POPS)
@@ -1993,55 +2128,100 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 150
+		size = 141
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 1750
+		size = 1647
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 175
+		size = 165
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 13925
+		size = 13105
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = protestant
-		size = 325
+		size = 306
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 1250
+		size = 1176
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = protestant
-		size = 2500
+		size = 2353
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 3700
+		size = 3482
 	}
 	
 	farmers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 10000
+		size = 9411
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 9
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 103
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 10
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 820
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 19
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 74
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 147
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 218
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 589
 	}
 }
 #Ottawa (44000/11000 POPS)
@@ -2049,51 +2229,91 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 300
+		size = 282
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 6550
+		size = 6164
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 200
+		size = 188
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 3700
+		size = 3482
 	}
 
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 18
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 386
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 12
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 218
+	}
 }
 #Quebec Region : 676000
 #uncolonized in 1836
@@ -2278,61 +2498,111 @@
 	bureaucrats = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 200
+		size = 188
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 125
+		size = 118
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 5000
+		size = 4706
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 250
+		size = 235
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 13425
+		size = 12634
 	}
 
 	bureaucrats = {
 		culture = french_canadian
 		religion = catholic
-		size = 100
+		size = 94
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 500
+		size = 471
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 6000
+		size = 5647
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 400
+		size = 376
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 36000
+		size = 33880
+	}
+	bureaucrats = {
+		culture = irochesi
+		religion = protestant
+		size = 12
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 7
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 294
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 15
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 791
+	}
+	bureaucrats = {
+		culture = irochesi
+		religion = catholic
+		size = 6
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 353
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 24
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 2120
 	}
 }
 #Chicoutimi (11200/2800 POPS)
@@ -2340,55 +2610,100 @@
 	aristocrats = {
 		culture = cree
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	clergymen = {
 		culture = cree
 		religion = animist
-		size = 20
+		size = 19
 	}
 
 	artisans = {
 		culture = cree
 		religion = animist
-		size = 40
+		size = 38
 	}
 
 	soldiers = {
 		culture = cree
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 715
+		size = 673
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 100
+		size = 94
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 25
+		size = 24
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 1825
+		size = 1718
+	}
+	aristocrats = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	artisans = {
+		culture = irochesi
+		religion = animist
+		size = 2
+	}
+	soldiers = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 42
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 6
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 107
 	}
 }
 #Sept-Iles (8000/2000 POPS)
@@ -2396,55 +2711,100 @@
 	aristocrats = {
 		culture = cree
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = cree
 		religion = animist
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = cree
 		religion = animist
-		size = 50
+		size = 47
 	}
 
 	soldiers = {
 		culture = cree
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 900
+		size = 847
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 50
+		size = 47
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 10
+		size = 9
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 915
+		size = 861
+	}
+	aristocrats = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	artisans = {
+		culture = irochesi
+		religion = animist
+		size = 3
+	}
+	soldiers = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 53
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 54
 	}
 }
 #Temiscaming (16000/4000 POPS)
@@ -2452,55 +2812,100 @@
 	aristocrats = {
 		culture = cree
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = cree
 		religion = animist
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = cree
 		religion = animist
-		size = 50
+		size = 47
 	}
 
 	soldiers = {
 		culture = cree
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 900
+		size = 847
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 75
+		size = 71
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 141
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 25
+		size = 24
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 2750
+		size = 2588
+	}
+	aristocrats = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	artisans = {
+		culture = irochesi
+		religion = animist
+		size = 3
+	}
+	soldiers = {
+		culture = irochesi
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = animist
+		size = 53
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 9
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 162
 	}
 }
 #Trois-Rivieres (68000/17000 POPS)
@@ -2508,31 +2913,56 @@
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 1175
+		size = 1106
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 1100
+		size = 1035
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 1150
+		size = 1082
 	}
 
 	labourers = {
 		culture = french_canadian
 		religion = catholic
-		size = 32675
+		size = 30750
 	}
 	
 	labourers = {
 		culture = french_canadian
 		religion = protestant
-		size = 2000
+		size = 1882
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 69
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 65
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 68
+	}
+	labourers = {
+		culture = irochesi
+		religion = catholic
+		size = 1925
+	}
+	labourers = {
+		culture = irochesi
+		religion = protestant
+		size = 118
 	}
 }
 #Quebec City (188000/47000 POPS)
@@ -2540,25 +2970,45 @@
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 500
+		size = 471
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 5000
+		size = 4706
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 500
+		size = 471
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 41000
+		size = 38585
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 294
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 29
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 2415
 	}
 }
 #Sherbrooke (68000/17000 POPS)
@@ -2566,49 +3016,89 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 400
+		size = 376
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 4450
+		size = 4188
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 250
+		size = 235
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 700
+		size = 659
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 141
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 10900
+		size = 10258
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 24
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 262
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 15
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 41
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 642
 	}
 }
 #Riviere du Loup (56000/14000 POPS)
@@ -2616,27 +3106,47 @@
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 141
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 750
+		size = 706
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 141
 	}
 
 	labourers = {
 		culture = french_canadian
 		religion = catholic
-		size = 4500
+		size = 4235
 	}
 
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 44
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 9
+	}
+	labourers = {
+		culture = irochesi
+		religion = catholic
+		size = 265
+	}
 }
 #New Brunswick Region : 148000
 #Ruled by Britain 1836
@@ -2645,55 +3155,100 @@
 	bureaucrats = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 75
+		size = 71
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 275
+		size = 259
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 750
+		size = 706
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 150
+		size = 141
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 17000
+		size = 15999
 	}
 
 	clergymen = {
 		culture = french_canadian
 		religion = catholic
-		size = 150
+		size = 141
 	}
 
 	artisans = {
 		culture = french_canadian
 		religion = catholic
-		size = 350
+		size = 329
 	}
 
 	soldiers = {
 		culture = french_canadian
 		religion = catholic
-		size = 100
+		size = 94
 	}
 
 	farmers = {
 		culture = french_canadian
 		religion = catholic
-		size = 10650
+		size = 10023
+	}
+	bureaucrats = {
+		culture = irochesi
+		religion = protestant
+		size = 4
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 16
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 44
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 9
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 1001
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 21
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 627
 	}
 }
 #Bathurst (64000/16000 POPS)
@@ -2752,25 +3307,45 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 1500
+		size = 1412
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 6350
+		size = 5976
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 88
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 374
 	}
 }
 #Canada - Nova Scotia Region : 147000
@@ -2780,43 +3355,78 @@
 	bureaucrats = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 100
+		size = 94
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 4000
+		size = 3764
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 200
+		size = 188
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 14600
+		size = 13740
 	}
 
 	labourers = {
 		culture = french_canadian
 		religion = catholic
-		size = 1100
+		size = 1035
 	}
 
 	labourers = {
 		culture = afro_american
 		religion = protestant
-		size = 750
+		size = 706
+	}
+	bureaucrats = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 236
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 12
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 860
+	}
+	labourers = {
+		culture = irochesi
+		religion = catholic
+		size = 65
+	}
+	labourers = {
+		culture = irochesi
+		religion = protestant
+		size = 44
 	}
 }
 #Truro (44000/11000 POPS)
@@ -2824,31 +3434,56 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 750
+		size = 706
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 125
+		size = 118
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 9075
+		size = 8541
 	}
 
 	labourers = {
 		culture = french_canadian
 		religion = catholic
-		size = 1100
+		size = 1035
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 44
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 7
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 534
+	}
+	labourers = {
+		culture = irochesi
+		religion = catholic
+		size = 65
 	}
 }
 #Cape Breton Island (20000/5000 POPS)
@@ -2856,27 +3491,47 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 250
+		size = 235
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 4650
+		size = 4376
 	}
 
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 15
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 3
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 274
+	}
 }
 #Newfoundland Region - 84000
 #Ruled by Britain in 1836

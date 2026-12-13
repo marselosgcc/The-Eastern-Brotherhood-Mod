@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = OTM
+add_core = OTM
+controller = OTM
 add_core = TUR
 add_core = GRE
 add_core = HUN

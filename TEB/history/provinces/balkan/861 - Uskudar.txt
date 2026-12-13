@@ -1,5 +1,6 @@
-owner = TUR
-controller = TUR
+owner = OTM
+add_core = OTM
+controller = OTM
 add_core = TUR
 trade_goods = grain
 life_rating = 35
