@@ -5,43 +5,78 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 2512
+		size = 2424
 	}
 
 	officers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 225
+		size = 217
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1238
+		size = 1195
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 4950
+		size = 4777
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1238
+		size = 1195
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 91838
+		size = 88624
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 21000
+		size = 20265
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 88
+	}
+	officers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 43
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 173
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 43
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 3214
+	}
+	slaves = {
+		culture = fang
+		religion = catholic
+		size = 735
 	}
 }
 #Buea (224000/56000 POPS)
@@ -49,37 +84,67 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1612
+		size = 1556
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 825
+		size = 796
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 3375
+		size = 3257
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 825
+		size = 796
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 59362
+		size = 57284
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 18000
+		size = 17370
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 56
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 118
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 29
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 2078
+	}
+	slaves = {
+		culture = fang
+		religion = catholic
+		size = 630
 	}
 }
 #Kribi (176000/44000 POPS)
@@ -87,73 +152,133 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 750
+		size = 724
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 375
+		size = 362
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1575
+		size = 1520
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 412
+		size = 398
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 31388
+		size = 30289
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 4500
+		size = 4343
 	}
 
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 488
+		size = 471
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 262
+		size = 253
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 1088
+		size = 1050
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 262
+		size = 253
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 17400
+		size = 16791
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 7500
+		size = 7238
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 26
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 13
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 55
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 1099
+	}
+	slaves = {
+		culture = forest_bantu
+		religion = catholic
+		size = 157
+	}
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 17
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 38
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 609
+	}
+	slaves = {
+		culture = fang
+		religion = catholic
+		size = 262
 	}
 }
 #Sanaga-Kadei Region (940000)
@@ -163,73 +288,133 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 788
+		size = 760
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 412
+		size = 398
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 1688
+		size = 1629
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 412
+		size = 398
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 25200
+		size = 24318
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 13500
+		size = 13028
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1725
+		size = 1665
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 862
+		size = 832
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 3488
+		size = 3366
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 900
+		size = 868
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 59025
+		size = 56959
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 21000
+		size = 20265
+	}
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 28
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 14
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 59
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 882
+	}
+	slaves = {
+		culture = fang
+		religion = catholic
+		size = 472
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 60
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 30
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 122
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 32
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 2066
+	}
+	slaves = {
+		culture = tiv
+		religion = catholic
+		size = 735
 	}
 }
 #Bafoussam (276000/69000 POPS)
@@ -237,37 +422,67 @@
 	aristocrats = {
 		culture = tiv
 		religion = sunni
-		size = 1375
+		size = 1327
 	}
 
 	clergymen = {
 		culture = tiv
 		religion = sunni
-		size = 700
+		size = 675
 	}
 
 	artisans = {
 		culture = tiv
 		religion = sunni
-		size = 2775
+		size = 2678
 	}
 
 	soldiers = {
 		culture = tiv
 		religion = sunni
-		size = 700
+		size = 675
 	}
 
 	farmers = {
 		culture = tiv
 		religion = sunni
-		size = 44450
+		size = 42894
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 19000
+		size = 18335
+	}
+	aristocrats = {
+		culture = tiv
+		religion = catholic
+		size = 48
+	}
+	clergymen = {
+		culture = tiv
+		religion = catholic
+		size = 25
+	}
+	artisans = {
+		culture = tiv
+		religion = catholic
+		size = 97
+	}
+	soldiers = {
+		culture = tiv
+		religion = catholic
+		size = 25
+	}
+	farmers = {
+		culture = tiv
+		religion = catholic
+		size = 1556
+	}
+	slaves = {
+		culture = tiv
+		religion = catholic
+		size = 665
 	}
 }
 #Bertoua (320000/80000 POPS)
@@ -275,73 +490,133 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 1225
+		size = 1182
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 625
+		size = 603
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 2500
+		size = 2413
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 625
+		size = 603
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 34025
+		size = 32834
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 17000
+		size = 16405
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 325
+		size = 314
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 175
+		size = 169
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 725
+		size = 700
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 175
+		size = 169
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 10600
+		size = 10229
 	}
 
 	slaves = {
 		culture = ubangian
 		religion = fetishist
-		size = 6000
+		size = 5790
+	}
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 43
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 22
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 87
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 22
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 1191
+	}
+	slaves = {
+		culture = fang
+		religion = catholic
+		size = 595
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 25
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 371
+	}
+	slaves = {
+		culture = ubangian
+		religion = catholic
+		size = 210
 	}
 }
 #Kwararafa Region (372000) #see Nigeria.txt for balance of region   
@@ -391,79 +666,144 @@
 	aristocrats = {
 		culture = fulbe
 		religion = sunni
-		size = 500
+		size = 482
 	}
 
 	bureaucrats = {
 		culture = fulbe
 		religion = sunni
-		size = 25
+		size = 24
 	}
 
 	officers = {
 		culture = fulbe
 		religion = sunni
-		size = 75
+		size = 72
 	}
 
 	clergymen = {
 		culture = fulbe
 		religion = sunni
-		size = 250
+		size = 241
 	}
 
 	artisans = {
 		culture = fulbe
 		religion = sunni
-		size = 1050
+		size = 1013
 	}
 
 	soldiers = {
 		culture = fulbe
 		religion = sunni
-		size = 275
+		size = 265
 	}
 
 	farmers = {
 		culture = fulbe
 		religion = sunni
-		size = 19825
+		size = 19131
 	}
 
 	aristocrats = {
 		culture = ubangian
 		religion = fetishist
-		size = 275
+		size = 265
 	}
 
 	clergymen = {
 		culture = ubangian
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	artisans = {
 		culture = ubangian
 		religion = fetishist
-		size = 575
+		size = 555
 	}
 
 	soldiers = {
 		culture = ubangian
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	farmers = {
 		culture = ubangian
 		religion = fetishist
-		size = 12850
+		size = 12400
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 4000
+		size = 3860
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 18
+	}
+	bureaucrats = {
+		culture = fulbe
+		religion = catholic
+		size = 1
+	}
+	officers = {
+		culture = fulbe
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 37
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 10
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 694
+	}
+	aristocrats = {
+		culture = ubangian
+		religion = catholic
+		size = 10
+	}
+	clergymen = {
+		culture = ubangian
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = ubangian
+		religion = catholic
+		size = 20
+	}
+	soldiers = {
+		culture = ubangian
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = ubangian
+		religion = catholic
+		size = 450
+	}
+	slaves = {
+		culture = tiv
+		religion = catholic
+		size = 140
 	}
 }
 #under rule of Kanem-Borno in 1836

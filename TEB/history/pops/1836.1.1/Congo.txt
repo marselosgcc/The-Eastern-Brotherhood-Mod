@@ -5,37 +5,67 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 1750
+		size = 1689
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 4000
+		size = 3860
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 1000
+		size = 965
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 72250
+		size = 69721
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 20000
+		size = 19300
+	}
+	aristocrats = {
+		culture = bakongo
+		religion = catholic
+		size = 61
+	}
+	clergymen = {
+		culture = bakongo
+		religion = catholic
+		size = 39
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 140
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 35
+	}
+	farmers = {
+		culture = bakongo
+		religion = catholic
+		size = 2529
+	}
+	slaves = {
+		culture = bakongo
+		religion = catholic
+		size = 700
 	}
 }
 #Madingou (160000/40000 POPS)
@@ -43,37 +73,67 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 750
+		size = 724
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 500
+		size = 482
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 1750
+		size = 1689
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 500
+		size = 482
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 26500
+		size = 25573
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 10000
+		size = 9650
+	}
+	aristocrats = {
+		culture = bakongo
+		religion = catholic
+		size = 26
+	}
+	clergymen = {
+		culture = bakongo
+		religion = catholic
+		size = 18
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 61
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 18
+	}
+	farmers = {
+		culture = bakongo
+		religion = catholic
+		size = 927
+	}
+	slaves = {
+		culture = bakongo
+		religion = catholic
+		size = 350
 	}
 }
 #Loango (320000/80000 POPS)
@@ -81,43 +141,78 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 2250
+		size = 2171
 	}
 	
 	bureaucrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 600
+		size = 579
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 1125
+		size = 1086
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 4875
+		size = 4704
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 1500
+		size = 1448
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 80250
+		size = 77441
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 30000
+		size = 28950
+	}
+	aristocrats = {
+		culture = bakongo
+		religion = catholic
+		size = 79
+	}
+	bureaucrats = {
+		culture = bakongo
+		religion = catholic
+		size = 21
+	}
+	clergymen = {
+		culture = bakongo
+		religion = catholic
+		size = 39
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 171
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 52
+	}
+	farmers = {
+		culture = bakongo
+		religion = catholic
+		size = 2809
+	}
+	slaves = {
+		culture = bakongo
+		religion = catholic
+		size = 1050
 	}
 }
 #uncolonized in 1836 
@@ -126,31 +221,56 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 125
+		size = 121
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 72
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 350
+		size = 338
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 72
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 6375
+		size = 6152
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 12
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 223
 	}
 }
 #Impfondo (32000/8000 POPS)
@@ -158,36 +278,66 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 96
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 400
+		size = 386
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 96
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 7300
+		size = 7045
 	}
 	
 	slaves = {
 		culture = ubangian
 		religion = fetishist
-		size = 500
+		size = 482
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 255
+	}
+	slaves = {
+		culture = ubangian
+		religion = catholic
+		size = 18
 	}
 }

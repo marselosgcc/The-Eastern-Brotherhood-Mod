@@ -87,66 +87,121 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 525
+		size = 507
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 450
+		size = 434
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 2250
+		size = 2171
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 525
+		size = 507
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 47250
+		size = 45596
 	}
 	
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1500
+		size = 1448
 	}
 	
 	slaves = {
 		culture = ibo
 		religion = fetishist
-		size = 750
+		size = 724
+	}
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 18
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 16
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 79
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 18
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 1654
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 52
+	}
+	slaves = {
+		culture = ibo
+		religion = catholic
+		size = 26
 	}
 }

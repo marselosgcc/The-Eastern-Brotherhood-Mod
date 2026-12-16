@@ -5,61 +5,111 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 75
+		size = 72
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 112
+		size = 108
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 225
+		size = 217
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 38
+		size = 37
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 4050
+		size = 3908
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 225
+		size = 217
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 675
+		size = 651
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 12300
+		size = 11870
+	}
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 142
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 24
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 430
 	}
 }
 #Mayumbe (32000/8000 POPS) 
@@ -67,31 +117,56 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 225
+		size = 217
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 112
+		size = 108
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 600
+		size = 579
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 112
+		size = 108
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 10950
+		size = 10567
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 21
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 383
 	}
 }
 #Moanda (28000/7000 POPS) 
@@ -99,31 +174,56 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 125
+		size = 121
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 72
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 350
+		size = 338
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 72
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 6375
+		size = 6152
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 12
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 223
 	}
 }
 #uncolonized in 1836
@@ -132,61 +232,111 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 225
+		size = 217
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 112
+		size = 108
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 600
+		size = 579
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 112
+		size = 108
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 10950
+		size = 10567
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 262
+		size = 253
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 750
+		size = 724
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 145
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 13688
+		size = 13209
 	}
 
+	aristocrats = {
+		culture = fang
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = fang
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = fang
+		religion = catholic
+		size = 21
+	}
+	soldiers = {
+		culture = fang
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = fang
+		religion = catholic
+		size = 383
+	}
+	aristocrats = {
+		culture = forest_bantu
+		religion = catholic
+		size = 9
+	}
+	clergymen = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = forest_bantu
+		religion = catholic
+		size = 26
+	}
+	soldiers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = forest_bantu
+		religion = catholic
+		size = 479
+	}
 }

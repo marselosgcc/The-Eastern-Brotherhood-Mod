@@ -5,55 +5,100 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 6175
+		size = 5959
 	}
 	
 	bureaucrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 700
+		size = 675
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 3575
+		size = 3450
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 10000
+		size = 9650
 	}
 	
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 4025
+		size = 3884
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 3000
+		size = 2895
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 575
+		size = 555
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 446950
+		size = 431307
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 77000
+		size = 74305
+	}
+	aristocrats = {
+		culture = bakongo
+		religion = catholic
+		size = 216
+	}
+	bureaucrats = {
+		culture = bakongo
+		religion = catholic
+		size = 25
+	}
+	clergymen = {
+		culture = bakongo
+		religion = catholic
+		size = 125
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 350
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 141
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 105
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 20
+	}
+	farmers = {
+		culture = bakongo
+		religion = catholic
+		size = 15643
+	}
+	slaves = {
+		culture = bakongo
+		religion = catholic
+		size = 2695
 	}
 }
 #Boma (396000/99000 POPS)
@@ -61,37 +106,67 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 960
+		size = 926
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 548
+		size = 529
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 2062
+		size = 1990
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 1650
+		size = 1592
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 523875
+		size = 505539
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 15000
+		size = 14475
+	}
+	aristocrats = {
+		culture = bakongo
+		religion = catholic
+		size = 34
+	}
+	clergymen = {
+		culture = bakongo
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = bakongo
+		religion = catholic
+		size = 72
+	}
+	soldiers = {
+		culture = bakongo
+		religion = catholic
+		size = 58
+	}
+	farmers = {
+		culture = bakongo
+		religion = catholic
+		size = 18336
+	}
+	slaves = {
+		culture = bakongo
+		religion = catholic
+		size = 525
 	}
 }
 #Kasai Region (5456000)
@@ -175,67 +250,122 @@
 	aristocrats = {
 		culture = lunda
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	clergymen = {
 		culture = lunda
 		religion = fetishist
-		size = 550
+		size = 531
 	}
 
 	artisans = {
 		culture = lunda
 		religion = fetishist
-		size = 2380
+		size = 2297
 	}
 
 	soldiers = {
 		culture = lunda
 		religion = fetishist
-		size = 1925
+		size = 1858
 	}
 
 	farmers = {
 		culture = lunda
 		religion = fetishist
-		size = 86660
+		size = 83627
 	}
 
 	aristocrats = {
 		culture = chokwe
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	clergymen = {
 		culture = chokwe
 		religion = fetishist
-		size = 550
+		size = 531
 	}
 
 	artisans = {
 		culture = chokwe
 		religion = fetishist
-		size = 2750
+		size = 2654
 	}
 
 	soldiers = {
 		culture = chokwe
 		religion = fetishist
-		size = 1650
+		size = 1592
 	}
 
 	farmers = {
 		culture = chokwe
 		religion = fetishist
-		size = 100140
+		size = 96635
 	}
 
 	slaves = {
 		culture = kavango
 		religion = fetishist
-		size = 17300
+		size = 16695
+	}
+	aristocrats = {
+		culture = lunda
+		religion = catholic
+		size = 39
+	}
+	clergymen = {
+		culture = lunda
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = lunda
+		religion = catholic
+		size = 83
+	}
+	soldiers = {
+		culture = lunda
+		religion = catholic
+		size = 67
+	}
+	farmers = {
+		culture = lunda
+		religion = catholic
+		size = 3033
+	}
+	aristocrats = {
+		culture = chokwe
+		religion = catholic
+		size = 39
+	}
+	clergymen = {
+		culture = chokwe
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = chokwe
+		religion = catholic
+		size = 96
+	}
+	soldiers = {
+		culture = chokwe
+		religion = catholic
+		size = 58
+	}
+	farmers = {
+		culture = chokwe
+		religion = catholic
+		size = 3505
+	}
+	slaves = {
+		culture = kavango
+		religion = catholic
+		size = 605
 	}
 }
 #under the rule of Luba in 1836
@@ -698,37 +828,67 @@
 	aristocrats = {
 		culture = mongo
 		religion = fetishist
-		size = 1650
+		size = 1592
 	}
 
 	clergymen = {
 		culture = mongo
 		religion = fetishist
-		size = 825
+		size = 796
 	}
 
 	artisans = {
 		culture = mongo
 		religion = fetishist
-		size = 3300
+		size = 3185
 	}
 
 	soldiers = {
 		culture = mongo
 		religion = fetishist
-		size = 2475
+		size = 2388
 	}
 
 	farmers = {
 		culture = mongo
 		religion = fetishist
-		size = 254535
+		size = 245626
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 15000
+		size = 14475
+	}
+	aristocrats = {
+		culture = mongo
+		religion = catholic
+		size = 58
+	}
+	clergymen = {
+		culture = mongo
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = mongo
+		religion = catholic
+		size = 115
+	}
+	soldiers = {
+		culture = mongo
+		religion = catholic
+		size = 87
+	}
+	farmers = {
+		culture = mongo
+		religion = catholic
+		size = 8909
+	}
+	slaves = {
+		culture = forest_bantu
+		religion = catholic
+		size = 525
 	}
 }
 #Nsheng (660000/165000 POPS)
@@ -736,43 +896,78 @@
 	aristocrats = {
 		culture = kuba
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	clergymen = {
 		culture = kuba
 		religion = fetishist
-		size = 550
+		size = 531
 	}
 
 	artisans = {
 		culture = kuba
 		religion = fetishist
-		size = 2200
+		size = 2123
 	}
 
 	soldiers = {
 		culture = kuba
 		religion = fetishist
-		size = 1650
+		size = 1592
 	}
 
 	farmers = {
 		culture = kuba
 		religion = fetishist
-		size = 169690
+		size = 163751
 	}
 	
 	farmers = {
 		culture = mongo
 		religion = fetishist
-		size = 60000
+		size = 57900
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 10000
+		size = 9650
+	}
+	aristocrats = {
+		culture = kuba
+		religion = catholic
+		size = 39
+	}
+	clergymen = {
+		culture = kuba
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = kuba
+		religion = catholic
+		size = 77
+	}
+	soldiers = {
+		culture = kuba
+		religion = catholic
+		size = 58
+	}
+	farmers = {
+		culture = kuba
+		religion = catholic
+		size = 5939
+	}
+	farmers = {
+		culture = mongo
+		religion = catholic
+		size = 2100
+	}
+	slaves = {
+		culture = forest_bantu
+		religion = catholic
+		size = 350
 	}
 }
 #Gemena (1232000/308000 POPS)
@@ -780,37 +975,67 @@
 	aristocrats = {
 		culture = mongo
 		religion = fetishist
-		size = 2000
+		size = 1930
 	}
 
 	clergymen = {
 		culture = mongo
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	artisans = {
 		culture = mongo
 		religion = fetishist
-		size = 4125
+		size = 3981
 	}
 
 	soldiers = {
 		culture = mongo
 		religion = fetishist
-		size = 1100
+		size = 1061
 	}
 
 	farmers = {
 		culture = mongo
 		religion = fetishist
-		size = 149750
+		size = 144509
 	}
 
 	slaves = {
 		culture = ubangian
 		religion = fetishist
-		size = 14670
+		size = 14157
+	}
+	aristocrats = {
+		culture = mongo
+		religion = catholic
+		size = 70
+	}
+	clergymen = {
+		culture = mongo
+		religion = catholic
+		size = 39
+	}
+	artisans = {
+		culture = mongo
+		religion = catholic
+		size = 144
+	}
+	soldiers = {
+		culture = mongo
+		religion = catholic
+		size = 39
+	}
+	farmers = {
+		culture = mongo
+		religion = catholic
+		size = 5241
+	}
+	slaves = {
+		culture = ubangian
+		religion = catholic
+		size = 513
 	}
 }
 #Ituri-Uele Region (3740000)
