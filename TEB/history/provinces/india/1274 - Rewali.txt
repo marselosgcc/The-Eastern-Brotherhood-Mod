@@ -1,4 +1,5 @@
 owner = MUG
+add_core = HND
 controller = MUG
 add_core = MUG
 trade_goods = cattle

@@ -638,79 +638,79 @@
 	soldiers = {
 		culture = serb
 		religion = orthodox
-		size = 1100
+		size = 1650
 	}
 
 	clergymen = {
 		culture = serb
 		religion = orthodox
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = serb
 		religion = orthodox
-		size = 1500
+		size = 2250
 	}
 
 	farmers = {
 		culture = serb
 		religion = orthodox
-		size = 38425
+		size = 57638
 	}
 	
 	soldiers = {
 		culture = hungarian
 		religion = orthodox
-		size = 2000
+		size = 3000
 	}
 
 	clergymen = {
 		culture = hungarian
 		religion = orthodox
-		size = 3000
+		size = 4500
 	}
 
 	artisans = {
 		culture = hungarian
 		religion = orthodox
-		size = 8500
+		size = 12750
 	}
 
 	farmers = {
 		culture = hungarian
 		religion = orthodox
-		size = 28550
+		size = 42825
 	}
 
 	aristocrats = {
 		culture = serb
 		religion = catholic
-		size = 450
+		size = 675
 	}
 
 	clergymen = {
 		culture = serb
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = serb
 		religion = catholic
-		size = 2500
+		size = 3750
 	}
 
 	soldiers = {
 		culture = serb
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = serb
 		religion = catholic
-		size = 4575
+		size = 6862
 	}
 }
 #Kosovo-Sanjak Region (466000)

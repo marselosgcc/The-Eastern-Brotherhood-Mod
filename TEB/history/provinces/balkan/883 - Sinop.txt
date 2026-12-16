@@ -1,4 +1,5 @@
 owner = TIM
+add_core = CND
 add_core = TIM
 controller = TIM
 add_core = TUR

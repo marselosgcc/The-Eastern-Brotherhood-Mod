@@ -5,73 +5,133 @@
 	aristocrats = {
 		culture = tigray
 		religion = sunni
-		size = 50
+		size = 40
 	}
 
 	clergymen = {
 		culture = tigray
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	artisans = {
 		culture = tigray
 		religion = sunni
-		size = 150
+		size = 120
 	}
 
 	soldiers = {
 		culture = tigray
 		religion = sunni
-		size = 25
+		size = 20
 	}
 
 	farmers = {
 		culture = tigray
 		religion = sunni
-		size = 2700
+		size = 2160
 	}
 
 	bureaucrats = {
 		culture = misri
 		religion = sunni
-		size = 5
+		size = 4
 	}
 
 	soldiers = {
 		culture = misri
 		religion = sunni
-		size = 20
+		size = 16
 	}
 
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 200
+		size = 160
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 25
+		size = 20
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 3600
+		size = 2880
+	}
+	aristocrats = {
+		culture = tigray
+		religion = coptic
+		size = 10
+	}
+	clergymen = {
+		culture = tigray
+		religion = coptic
+		size = 15
+	}
+	artisans = {
+		culture = tigray
+		religion = coptic
+		size = 30
+	}
+	soldiers = {
+		culture = tigray
+		religion = coptic
+		size = 5
+	}
+	farmers = {
+		culture = tigray
+		religion = coptic
+		size = 540
+	}
+	bureaucrats = {
+		culture = misri
+		religion = coptic
+		size = 1
+	}
+	soldiers = {
+		culture = misri
+		religion = coptic
+		size = 4
+	}
+	aristocrats = {
+		culture = bedouin
+		religion = coptic
+		size = 15
+	}
+	clergymen = {
+		culture = bedouin
+		religion = coptic
+		size = 15
+	}
+	artisans = {
+		culture = bedouin
+		religion = coptic
+		size = 40
+	}
+	soldiers = {
+		culture = bedouin
+		religion = coptic
+		size = 5
+	}
+	farmers = {
+		culture = bedouin
+		religion = coptic
+		size = 720
 	}
 }
 #Assab (44000/11000 POPS)  
@@ -79,61 +139,111 @@
 	aristocrats = {
 		culture = tigray
 		religion = sunni
-		size = 125
+		size = 100
 	}
 
 	clergymen = {
 		culture = tigray
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	artisans = {
 		culture = tigray
 		religion = sunni
-		size = 350
+		size = 280
 	}
 
 	soldiers = {
 		culture = tigray
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	farmers = {
 		culture = tigray
 		religion = sunni
-		size = 6375
+		size = 5100
 	}
 
 	aristocrats = {
 		culture = afar
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	clergymen = {
 		culture = afar
 		religion = sunni
-		size = 75
+		size = 60
 	}
 
 	artisans = {
 		culture = afar
 		religion = sunni
-		size = 200
+		size = 160
 	}
 
 	soldiers = {
 		culture = afar
 		religion = sunni
-		size = 50
+		size = 40
 	}
 
 	farmers = {
 		culture = afar
 		religion = sunni
-		size = 3600
+		size = 2880
+	}
+	aristocrats = {
+		culture = tigray
+		religion = coptic
+		size = 25
+	}
+	clergymen = {
+		culture = tigray
+		religion = coptic
+		size = 15
+	}
+	artisans = {
+		culture = tigray
+		religion = coptic
+		size = 70
+	}
+	soldiers = {
+		culture = tigray
+		religion = coptic
+		size = 15
+	}
+	farmers = {
+		culture = tigray
+		religion = coptic
+		size = 1275
+	}
+	aristocrats = {
+		culture = afar
+		religion = coptic
+		size = 15
+	}
+	clergymen = {
+		culture = afar
+		religion = coptic
+		size = 15
+	}
+	artisans = {
+		culture = afar
+		religion = coptic
+		size = 40
+	}
+	soldiers = {
+		culture = afar
+		religion = coptic
+		size = 10
+	}
+	farmers = {
+		culture = afar
+		religion = coptic
+		size = 720
 	}
 }
 #under the rule of Ethiopia in 1836  
@@ -142,79 +252,79 @@
 	aristocrats = {
 		culture = tigray
 		religion = coptic
-		size = 225
+		size = 760
 	}
 
 	bureaucrats = {
 		culture = tigray
 		religion = coptic
-		size = 15
+		size = 50
 	}
 
 	officers = {
 		culture = tigray
 		religion = coptic
-		size = 25
+		size = 86
 	}
 
 	clergymen = {
 		culture = tigray
 		religion = coptic
-		size = 125
+		size = 423
 	}
 
 	artisans = {
 		culture = tigray
 		religion = coptic
-		size = 600
+		size = 2025
 	}
 
 	soldiers = {
 		culture = tigray
 		religion = coptic
-		size = 125
+		size = 423
 	}
 
 	farmers = {
 		culture = tigray
 		religion = coptic
-		size = 9825
+		size = 33160
 	}
 
 	aristocrats = {
 		culture = tigray
 		religion = sunni
-		size = 150
+		size = 507
 	}
 
 	clergymen = {
 		culture = tigray
 		religion = sunni
-		size = 75
+		size = 252
 	}
 
 	artisans = {
 		culture = tigray
 		religion = sunni
-		size = 400
+		size = 1350
 	}
 
 	soldiers = {
 		culture = tigray
 		religion = sunni
-		size = 75
+		size = 252
 	}
 
 	farmers = {
 		culture = tigray
 		religion = sunni
-		size = 8800
+		size = 29700
 	}
 
 	slaves = {
 		culture = cushitic
 		religion = sunni
-		size = 500
+		size = 1688
 	}
 }
 #Akordat (28000/7000 POPS)  
@@ -222,43 +332,43 @@
 	aristocrats = {
 		culture = tigray
 		religion = coptic
-		size = 125
+		size = 188
 	}
 
 	clergymen = {
 		culture = tigray
 		religion = coptic
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = tigray
 		religion = coptic
-		size = 350
+		size = 525
 	}
 
 	soldiers = {
 		culture = tigray
 		religion = coptic
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = tigray
 		religion = coptic
-		size = 6375
+		size = 9562
 	}
 	
 	slaves = {
 		culture = cushitic
 		religion = sunni
-		size = 500
+		size = 750
 	}
 	
 	slaves = {
 		culture = nilotic
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 }

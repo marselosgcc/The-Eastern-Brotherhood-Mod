@@ -5,85 +5,295 @@
 	aristocrats = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1525
+		size = 1289
 	}
 
 	clergymen = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1325
+		size = 1120
 	}
 
 	artisans = {
 		culture = nanfaren
 		religion = mahayana
-		size = 6600
+		size = 5577
 	}
 
 	soldiers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1325
+		size = 1120
 	}
 
 	farmers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 121225
+		size = 102432
 	}	
 
 	slaves = {
 		culture = nanfaren
 		religion = mahayana
-		size = 20000
+		size = 16899
 	}
 
 	aristocrats = {
 		culture = min
 		religion = mahayana
-		size = 3500
+		size = 2957
 	}
 
 	clergymen = {
 		culture = min
 		religion = mahayana
-		size = 2500
+		size = 2112
 	}
 
 	artisans = {
 		culture = min
 		religion = mahayana
-		size = 10000
+		size = 8449
 	}
 
 	artisans = {
 		culture = min
 		religion = mahayana
-		size = 2500
+		size = 2112
 	}
 
 	soldiers = {
 		culture = min
 		religion = mahayana
-		size = 2500
+		size = 2112
 	}
 
 	farmers = {
 		culture = min
 		religion = mahayana
-		size = 125000
+		size = 105621
 	}
 	
 	farmers = {
 		culture = hakka
 		religion = mahayana
-		size = 99775
+		size = 84307
 	}
 	
 	serfs = {
 		culture = hakka
 		religion = mahayana
-		size = 20000
+		size = 16899
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = confucian
+		size = 57
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = confucian
+		size = 50
+	}
+	artisans = {
+		culture = nanfaren
+		religion = confucian
+		size = 244
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = confucian
+		size = 50
+	}
+	farmers = {
+		culture = nanfaren
+		religion = confucian
+		size = 4488
+	}
+	slaves = {
+		culture = nanfaren
+		religion = confucian
+		size = 741
+	}
+	aristocrats = {
+		culture = min
+		religion = confucian
+		size = 130
+	}
+	clergymen = {
+		culture = min
+		religion = confucian
+		size = 93
+	}
+	artisans = {
+		culture = min
+		religion = confucian
+		size = 371
+	}
+	artisans = {
+		culture = min
+		religion = confucian
+		size = 93
+	}
+	soldiers = {
+		culture = min
+		religion = confucian
+		size = 93
+	}
+	farmers = {
+		culture = min
+		religion = confucian
+		size = 4629
+	}
+	farmers = {
+		culture = hakka
+		religion = confucian
+		size = 3694
+	}
+	serfs = {
+		culture = hakka
+		religion = confucian
+		size = 741
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 26
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = taiping
+		size = 22
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 113
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 22
+	}
+	farmers = {
+		culture = nanfaren
+		religion = taiping
+		size = 2091
+	}
+	slaves = {
+		culture = nanfaren
+		religion = taiping
+		size = 345
+	}
+	aristocrats = {
+		culture = min
+		religion = taiping
+		size = 60
+	}
+	clergymen = {
+		culture = min
+		religion = taiping
+		size = 43
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 173
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 43
+	}
+	soldiers = {
+		culture = min
+		religion = taiping
+		size = 43
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 2156
+	}
+	farmers = {
+		culture = hakka
+		religion = taiping
+		size = 1721
+	}
+	serfs = {
+		culture = hakka
+		religion = taiping
+		size = 345
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 5
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	farmers = {
+		culture = nanfaren
+		religion = taiping
+		size = 92
+	}
+	slaves = {
+		culture = nanfaren
+		religion = taiping
+		size = 15
+	}
+	aristocrats = {
+		culture = min
+		religion = taiping
+		size = 3
+	}
+	clergymen = {
+		culture = min
+		religion = taiping
+		size = 2
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 7
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 2
+	}
+	soldiers = {
+		culture = min
+		religion = taiping
+		size = 2
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 94
+	}
+	farmers = {
+		culture = hakka
+		religion = taiping
+		size = 76
+	}
+	serfs = {
+		culture = hakka
+		religion = taiping
+		size = 15
 	}
 }
 #Taitung (67k - 268k) #now part of Taiwan  
@@ -91,55 +301,180 @@
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 17000
+		size = 14364
 	}
 	
 	slaves = {
 		culture = asian_minor
 		religion = animist
-		size = 20000
+		size = 16899
 	}
 	
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 5000
+		size = 4225
 	}
 	
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 1000
+		size = 845
 	}
 	
 	aristocrats = {
 		culture = nanfaren
 		religion = mahayana
-		size = 150
+		size = 127
 	}
 	
 	clergymen = {
 		culture = nanfaren
 		religion = mahayana
-		size = 100
+		size = 85
 	}
 
 	artisans = {
 		culture = nanfaren
 		religion = mahayana
-		size = 750
+		size = 634
 	}
 
 	soldiers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1300
+		size = 1098
 	}
 
 	farmers = {
 		culture = min
 		religion = mahayana
-		size = 12925
+		size = 10921
+	}
+	farmers = {
+		culture = asian_minor
+		religion = confucian
+		size = 630
+	}
+	slaves = {
+		culture = asian_minor
+		religion = confucian
+		size = 741
+	}
+	soldiers = {
+		culture = asian_minor
+		religion = confucian
+		size = 185
+	}
+	aristocrats = {
+		culture = asian_minor
+		religion = confucian
+		size = 37
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = confucian
+		size = 5
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = confucian
+		size = 4
+	}
+	artisans = {
+		culture = nanfaren
+		religion = confucian
+		size = 27
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = confucian
+		size = 49
+	}
+	farmers = {
+		culture = min
+		religion = confucian
+		size = 479
+	}
+	farmers = {
+		culture = asian_minor
+		religion = taiping
+		size = 293
+	}
+	slaves = {
+		culture = asian_minor
+		religion = taiping
+		size = 345
+	}
+	soldiers = {
+		culture = asian_minor
+		religion = taiping
+		size = 86
+	}
+	aristocrats = {
+		culture = asian_minor
+		religion = taiping
+		size = 17
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 3
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = taiping
+		size = 2
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 13
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 22
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 223
+	}
+	farmers = {
+		culture = asian_minor
+		religion = taiping
+		size = 13
+	}
+	slaves = {
+		culture = asian_minor
+		religion = taiping
+		size = 15
+	}
+	soldiers = {
+		culture = asian_minor
+		religion = taiping
+		size = 4
+	}
+	aristocrats = {
+		culture = asian_minor
+		religion = taiping
+		size = 1
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 10
 	}
 }
 
@@ -182,116 +517,396 @@
 	aristocrats = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1500
+		size = 1267
 	}
 
 	bureaucrats = {
 		culture = nanfaren
 		religion = mahayana
-		size = 400
+		size = 338
 	}
 
 	officers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 725
+		size = 613
 	}
 
 	clergymen = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1225
+		size = 1036
 	}
 
 	artisans = {
 		culture = nanfaren
 		religion = mahayana
-		size = 6150
+		size = 5197
 	}
 
 	soldiers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 1250
+		size = 1057
 	}
 
 	farmers = {
 		culture = nanfaren
 		religion = mahayana
-		size = 70625
+		size = 59676
 	}
 
 	aristocrats = {
 		culture = min
 		religion = mahayana
-		size = 3000
+		size = 2535
 	}
 
 	clergymen = {
 		culture = min
 		religion = mahayana
-		size = 2400
+		size = 2028
 	}
 
 	artisans = {
 		culture = min
 		religion = mahayana
-		size = 30000
+		size = 25349
 	}
 
 	artisans = {
 		culture = min
 		religion = mahayana
-		size = 20000
+		size = 16899
 	}
 
 	soldiers = {
 		culture = min
 		religion = mahayana
-		size = 2400
+		size = 2028
 	}
 
 	farmers = {
 		culture = min
 		religion = mahayana
-		size = 200200
+		size = 169163
 	}
 	
 	aristocrats = {
 		culture = hakka
 		religion = mahayana
-		size = 16250
+		size = 13731
 	}
 
 	clergymen = {
 		culture = hakka
 		religion = mahayana
-		size = 1325
+		size = 1120
 	}
 
 	artisans = {
 		culture = hakka
 		religion = mahayana
-		size = 36600
+		size = 30926
 	}
 
 	soldiers = {
 		culture = hakka
 		religion = mahayana
-		size = 23025
+		size = 19455
 	}
 
 	farmers = {
 		culture = hakka
 		religion = mahayana
-		size = 49775
+		size = 42058
 	}
 	
 	serfs = {
 		culture = hakka
 		religion = mahayana
-		size = 10000
+		size = 8449
 	}
 	
+	aristocrats = {
+		culture = nanfaren
+		religion = confucian
+		size = 56
+	}
+	bureaucrats = {
+		culture = nanfaren
+		religion = confucian
+		size = 15
+	}
+	officers = {
+		culture = nanfaren
+		religion = confucian
+		size = 26
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = confucian
+		size = 45
+	}
+	artisans = {
+		culture = nanfaren
+		religion = confucian
+		size = 228
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = confucian
+		size = 46
+	}
+	farmers = {
+		culture = nanfaren
+		religion = confucian
+		size = 2615
+	}
+	aristocrats = {
+		culture = min
+		religion = confucian
+		size = 111
+	}
+	clergymen = {
+		culture = min
+		religion = confucian
+		size = 89
+	}
+	artisans = {
+		culture = min
+		religion = confucian
+		size = 1111
+	}
+	artisans = {
+		culture = min
+		religion = confucian
+		size = 741
+	}
+	soldiers = {
+		culture = min
+		religion = confucian
+		size = 89
+	}
+	farmers = {
+		culture = min
+		religion = confucian
+		size = 7413
+	}
+	aristocrats = {
+		culture = hakka
+		religion = confucian
+		size = 601
+	}
+	clergymen = {
+		culture = hakka
+		religion = confucian
+		size = 50
+	}
+	artisans = {
+		culture = hakka
+		religion = confucian
+		size = 1355
+	}
+	soldiers = {
+		culture = hakka
+		religion = confucian
+		size = 853
+	}
+	farmers = {
+		culture = hakka
+		religion = confucian
+		size = 1843
+	}
+	serfs = {
+		culture = hakka
+		religion = confucian
+		size = 371
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 26
+	}
+	bureaucrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 7
+	}
+	officers = {
+		culture = nanfaren
+		religion = taiping
+		size = 13
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = taiping
+		size = 21
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 106
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 22
+	}
+	farmers = {
+		culture = nanfaren
+		religion = taiping
+		size = 1218
+	}
+	aristocrats = {
+		culture = min
+		religion = taiping
+		size = 51
+	}
+	clergymen = {
+		culture = min
+		religion = taiping
+		size = 41
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 518
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 345
+	}
+	soldiers = {
+		culture = min
+		religion = taiping
+		size = 41
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 3452
+	}
+	aristocrats = {
+		culture = hakka
+		religion = taiping
+		size = 280
+	}
+	clergymen = {
+		culture = hakka
+		religion = taiping
+		size = 22
+	}
+	artisans = {
+		culture = hakka
+		religion = taiping
+		size = 631
+	}
+	soldiers = {
+		culture = hakka
+		religion = taiping
+		size = 397
+	}
+	farmers = {
+		culture = hakka
+		religion = taiping
+		size = 859
+	}
+	serfs = {
+		culture = hakka
+		religion = taiping
+		size = 173
+	}
+	aristocrats = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	officers = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	clergymen = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	artisans = {
+		culture = nanfaren
+		religion = taiping
+		size = 4
+	}
+	soldiers = {
+		culture = nanfaren
+		religion = taiping
+		size = 1
+	}
+	farmers = {
+		culture = nanfaren
+		religion = taiping
+		size = 53
+	}
+	aristocrats = {
+		culture = min
+		religion = taiping
+		size = 3
+	}
+	clergymen = {
+		culture = min
+		religion = taiping
+		size = 2
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 22
+	}
+	artisans = {
+		culture = min
+		religion = taiping
+		size = 15
+	}
+	soldiers = {
+		culture = min
+		religion = taiping
+		size = 2
+	}
+	farmers = {
+		culture = min
+		religion = taiping
+		size = 151
+	}
+	aristocrats = {
+		culture = hakka
+		religion = taiping
+		size = 13
+	}
+	clergymen = {
+		culture = hakka
+		religion = taiping
+		size = 1
+	}
+	artisans = {
+		culture = hakka
+		religion = taiping
+		size = 28
+	}
+	soldiers = {
+		culture = hakka
+		religion = taiping
+		size = 17
+	}
+	farmers = {
+		culture = hakka
+		religion = taiping
+		size = 38
+	}
+	serfs = {
+		culture = hakka
+		religion = taiping
+		size = 7
+	}
 }
 

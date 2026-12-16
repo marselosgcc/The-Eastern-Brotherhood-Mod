@@ -585,7 +585,17 @@
 	farmers = {
 		culture = polynesian
 		religion = animist
-		size = 30
+		size = 25
 	}
 
+	farmers = {
+		culture = polynesian
+		religion = confucian
+		size = 1
+	}
+	farmers = {
+		culture = polynesian
+		religion = taiping
+		size = 1
+	}
 }

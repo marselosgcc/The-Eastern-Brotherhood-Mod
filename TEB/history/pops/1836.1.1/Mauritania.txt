@@ -5,49 +5,49 @@
 	aristocrats = {
 		culture = maures
 		religion = sunni
-		size = 450
+		size = 675
 	}
 
 	bureaucrats = {
 		culture = maures
 		religion = sunni
-		size = 20
+		size = 30
 	}
 
 	officers = {
 		culture = maures
 		religion = sunni
-		size = 5
+		size = 8
 	}
 
 	clergymen = {
 		culture = maures
 		religion = sunni
-		size = 225
+		size = 338
 	}
 
 	artisans = {
 		culture = maures
 		religion = sunni
-		size = 925
+		size = 1388
 	}
 
 	soldiers = {
 		culture = maures
 		religion = sunni
-		size = 250
+		size = 375
 	}
 
 	farmers = {
 		culture = maures
 		religion = sunni
-		size = 18125
+		size = 27188
 	}
 
 	slaves = {
 		culture = berber
 		religion = sunni
-		size = 3000
+		size = 4500
 	}
 }
 #Rosso (72000/18000 POPS) 
@@ -55,37 +55,37 @@
 	aristocrats = {
 		culture = maures
 		religion = sunni
-		size = 350
+		size = 525
 	}
 
 	clergymen = {
 		culture = maures
 		religion = sunni
-		size = 175
+		size = 262
 	}
 
 	artisans = {
 		culture = maures
 		religion = sunni
-		size = 900
+		size = 1350
 	}
 
 	soldiers = {
 		culture = maures
 		religion = sunni
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = maures
 		religion = sunni
-		size = 11400
+		size = 17100
 	}
 
 	slaves = {
 		culture = wolof
 		religion = sunni
-		size = 5000
+		size = 7500
 	}
 }
 #uncolonized in 1836/ruled by Emir of Brakna  

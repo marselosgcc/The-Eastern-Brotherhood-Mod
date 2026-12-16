@@ -1486,109 +1486,109 @@
 	aristocrats = {
 		culture = harari
 		religion = sunni
-		size = 910
+		size = 1365
 	}
 
 	bureaucrats = {
 		culture = harari
 		religion = sunni
-		size = 25
+		size = 38
 	}
 
 	officers = {
 		culture = harari
 		religion = sunni
-		size = 25
+		size = 38
 	}
 
 	clergymen = {
 		culture = harari
 		religion = sunni
-		size = 285
+		size = 428
 	}
 
 	artisans = {
 		culture = harari
 		religion = sunni
-		size = 1900
+		size = 2850
 	}
 
 	soldiers = {
 		culture = harari
 		religion = sunni
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = harari
 		religion = sunni
-		size = 39215
+		size = 58822
 	}
 
 	aristocrats = {
 		culture = oromo
 		religion = sunni
-		size = 300
+		size = 450
 	}
 
 	clergymen = {
 		culture = oromo
 		religion = sunni
-		size = 165
+		size = 248
 	}
 
 	artisans = {
 		culture = oromo
 		religion = sunni
-		size = 700
+		size = 1050
 	}
 
 	soldiers = {
 		culture = oromo
 		religion = sunni
-		size = 1170
+		size = 1755
 	}
 
 	farmers = {
 		culture = oromo
 		religion = sunni
-		size = 11665
+		size = 17498
 	}
 	
 	slaves = {
 		culture = cushitic
 		religion = fetishist
-		size = 2200
+		size = 3300
 	}
 
 	aristocrats = {
 		culture = somali
 		religion = sunni
-		size = 950
+		size = 1425
 	}
 
 	clergymen = {
 		culture = somali
 		religion = sunni
-		size = 475
+		size = 712
 	}
 
 	artisans = {
 		culture = somali
 		religion = sunni
-		size = 2400
+		size = 3600
 	}
 
 	soldiers = {
 		culture = somali
 		religion = sunni
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = somali
 		religion = sunni
-		size = 32800
+		size = 49200
 	}
 }
 #uncolonized in 1836

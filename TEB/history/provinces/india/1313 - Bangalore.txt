@@ -1,4 +1,5 @@
 owner = EIC
+add_core = HND
 controller = EIC
 trade_goods = fruit
 life_rating = 35

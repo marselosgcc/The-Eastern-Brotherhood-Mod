@@ -1,4 +1,5 @@
 owner = FRA
+add_core = HND
 controller = FRA
 trade_goods = fish
 life_rating = 35

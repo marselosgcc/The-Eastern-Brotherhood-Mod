@@ -1,5 +1,7 @@
-owner = BLC
-controller = BLC
+owner = IRA
+add_core = IRA
+add_core = AFG
+controller = IRA
 add_core = BLC
 
 trade_goods = fish

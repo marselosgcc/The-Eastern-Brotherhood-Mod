@@ -5,79 +5,79 @@
 	aristocrats = {
 		culture = lao
 		religion = theravada
-		size = 800
+		size = 1200
 	}
 
 	bureaucrats = {
 		culture = lao
 		religion = theravada
-		size = 75
+		size = 112
 	}
 
 	officers = {
 		culture = lao
 		religion = theravada
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = lao
 		religion = theravada
-		size = 425
+		size = 638
 	}
 
 	artisans = {
 		culture = lao
 		religion = theravada
-		size = 2150
+		size = 3225
 	}
 
 	soldiers = {
 		culture = lao
 		religion = theravada
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = lao
 		religion = theravada
-		size = 37940
+		size = 56910
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 300
+		size = 450
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 800
+		size = 1200
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 10575
+		size = 15862
 	}
 	
 	slaves = {
 		culture = asian_minor
 		religion = animist
-		size = 6000
+		size = 9000
 	}
 }
 #Vientiane (88000/22000 POPS)   
@@ -85,67 +85,67 @@
 	aristocrats = {
 		culture = lao
 		religion = theravada
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = lao
 		religion = theravada
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = lao
 		religion = theravada
-		size = 750
+		size = 1125
 	}
 
 	soldiers = {
 		culture = lao
 		religion = theravada
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = lao
 		religion = theravada
-		size = 13700
+		size = 20550
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 125
+		size = 188
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 350
+		size = 525
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 3375
+		size = 5062
 	}
 
 	slaves = {
 		culture = asian_minor
 		religion = animist
-		size = 3000
+		size = 4500
 	}
 }
 #Savannakhet (80000/20000 POPS)   
@@ -153,61 +153,61 @@
 	aristocrats = {
 		culture = lao
 		religion = theravada
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = lao
 		religion = theravada
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = lao
 		religion = theravada
-		size = 750
+		size = 1125
 	}
 
 	soldiers = {
 		culture = lao
 		religion = theravada
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = lao
 		religion = theravada
-		size = 13700
+		size = 20550
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 250
+		size = 375
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 4550
+		size = 6825
 	}
 }
 #Salavan (168000/42000 POPS)   
@@ -215,67 +215,67 @@
 	aristocrats = {
 		culture = lao
 		religion = theravada
-		size = 450
+		size = 675
 	}
 
 	clergymen = {
 		culture = lao
 		religion = theravada
-		size = 250
+		size = 375
 	}
 
 	artisans = {
 		culture = lao
 		religion = theravada
-		size = 1200
+		size = 1800
 	}
 
 	soldiers = {
 		culture = lao
 		religion = theravada
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = lao
 		religion = theravada
-		size = 21096
+		size = 31644
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 325
+		size = 488
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 175
+		size = 262
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 900
+		size = 1350
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 11425
+		size = 17138
 	}
 
 	slaves = {
 		culture = asian_minor
 		religion = animist
-		size = 5000
+		size = 7500
 	}
 }
 #under the rule of Siam in 1836  

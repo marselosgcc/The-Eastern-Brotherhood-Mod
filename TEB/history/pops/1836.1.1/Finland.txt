@@ -86,42 +86,42 @@
 	clergymen = {
 		culture = finnish
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = finnish
 		religion = protestant
-		size = 475
+		size = 712
 	}
 
 	soldiers = {
 		culture = finnish
 		religion = protestant
-		size = 100
+		size = 150
 	}
 	artisans = {
 		culture = sami
 		religion = protestant
-		size = 1075
+		size = 1612
 	}
 
 	soldiers = {
 		culture = sami
 		religion = protestant
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = finnish
 		religion = protestant
-		size = 8425
+		size = 12638
 	}
 
 	farmers = {
 		culture = sami
 		religion = protestant
-		size = 29075
+		size = 43612
 	}
 }
 #Karelia Region (524000)

@@ -103,44 +103,149 @@
 9 = {
 	aristocrats = {
 		culture = cree
-		religion = animist
-		size = 15
+		religion = catholic
+		size = 62
 	}
 
 	clergymen = {
 		culture = cree
-		religion = animist
-		size = 20
+		religion = catholic
+		size = 82
 	}
 
 	artisans = {
 		culture = cree
-		religion = animist
-		size = 25
+		religion = catholic
+		size = 103
 	}
 
 	soldiers = {
 		culture = cree
-		religion = animist
-		size = 15
+		religion = catholic
+		size = 62
 	}
 
 	farmers = {
 		culture = cree
-		religion = animist
-		size = 520
+		religion = catholic
+		size = 2142
 	}
 
 	soldiers = {
 		culture = inuit
-		religion = animist
-		size = 30
+		religion = catholic
+		size = 124
 	}
 
 	farmers = {
 		culture = inuit
-		religion = animist
-		size = 720
+		religion = catholic
+		size = 2965
+	}
+	aristocrats = {
+		culture = cree
+		religion = protestant
+		size = 27
+	}
+	clergymen = {
+		culture = cree
+		religion = protestant
+		size = 36
+	}
+	artisans = {
+		culture = cree
+		religion = protestant
+		size = 43
+	}
+	soldiers = {
+		culture = cree
+		religion = protestant
+		size = 27
+	}
+	farmers = {
+		culture = cree
+		religion = protestant
+		size = 918
+	}
+	soldiers = {
+		culture = inuit
+		religion = protestant
+		size = 53
+	}
+	farmers = {
+		culture = inuit
+		religion = protestant
+		size = 1271
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 6
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 133
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 185
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 3
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 57
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 3
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 79
 	}
 }
 #Inuvik (4000/1000 POPS)
@@ -1874,13 +1979,13 @@
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 14
+		size = 13
 	}
 
 	farmers = {
 		culture = cree
 		religion = animist
-		size = 932
+		size = 857
 	}
 
 	farmers = {
@@ -1891,7 +1996,22 @@
 	farmers = {
 		culture = irochesi
 		religion = animist
-		size = 58
+		size = 53
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_canadian
+		religion = animist
+		size = 75
+	}
+	farmers = {
+		culture = french_canadian
+		religion = animist
+		size = 5
 	}
 }
 #Pickle Lake (1200/3000 POPS)
@@ -1935,100 +2055,190 @@
 	bureaucrats = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 235
+		size = 216
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 94
+		size = 86
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 941
+		size = 866
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 2823
+		size = 2597
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 9411
+		size = 8658
 	}
 
 	clergymen = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 188
+		size = 173
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 2823
+		size = 2597
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 1412
+		size = 1299
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = catholic
-		size = 28233
+		size = 25974
 	}
 	bureaucrats = {
 		culture = irochesi
 		religion = protestant
+		size = 14
+	}
+	clergymen = {
+		culture = irochesi
+		religion = protestant
+		size = 5
+	}
+	artisans = {
+		culture = irochesi
+		religion = protestant
+		size = 54
+	}
+	soldiers = {
+		culture = irochesi
+		religion = protestant
+		size = 163
+	}
+	farmers = {
+		culture = irochesi
+		religion = protestant
+		size = 542
+	}
+	clergymen = {
+		culture = irochesi
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = irochesi
+		religion = catholic
+		size = 163
+	}
+	soldiers = {
+		culture = irochesi
+		religion = catholic
+		size = 81
+	}
+	farmers = {
+		culture = irochesi
+		religion = catholic
+		size = 1626
+	}
+	bureaucrats = {
+		culture = french_canadian
+		religion = protestant
+		size = 19
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 8
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 75
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 226
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 753
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
 		size = 15
 	}
-	clergymen = {
-		culture = irochesi
-		religion = protestant
-		size = 6
-	}
 	artisans = {
-		culture = irochesi
-		religion = protestant
-		size = 59
+		culture = french_canadian
+		religion = catholic
+		size = 226
 	}
 	soldiers = {
-		culture = irochesi
-		religion = protestant
-		size = 177
+		culture = french_canadian
+		religion = catholic
+		size = 113
 	}
 	farmers = {
-		culture = irochesi
+		culture = french_canadian
+		religion = catholic
+		size = 2259
+	}
+	bureaucrats = {
+		culture = french_canadian
 		religion = protestant
-		size = 589
+		size = 1
 	}
 	clergymen = {
-		culture = irochesi
-		religion = catholic
-		size = 12
+		culture = french_canadian
+		religion = protestant
+		size = 1
 	}
 	artisans = {
-		culture = irochesi
-		religion = catholic
-		size = 177
+		culture = french_canadian
+		religion = protestant
+		size = 5
 	}
 	soldiers = {
-		culture = irochesi
-		religion = catholic
-		size = 88
+		culture = french_canadian
+		religion = protestant
+		size = 14
 	}
 	farmers = {
-		culture = irochesi
+		culture = french_canadian
+		religion = protestant
+		size = 47
+	}
+	clergymen = {
+		culture = french_canadian
 		religion = catholic
-		size = 1767
+		size = 1
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 7
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 141
 	}
 }
 #Windsor (36000/9000 POPS)
@@ -2036,25 +2246,25 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 47
+		size = 43
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 471
+		size = 433
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 94
+		size = 86
 	}
 
 	labourers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 7858
+		size = 7229
 	}
 	clergymen = {
 		culture = irochesi
@@ -2064,7 +2274,7 @@
 	artisans = {
 		culture = irochesi
 		religion = protestant
-		size = 29
+		size = 27
 	}
 	soldiers = {
 		culture = irochesi
@@ -2074,7 +2284,37 @@
 	labourers = {
 		culture = irochesi
 		religion = protestant
-		size = 492
+		size = 453
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 38
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 8
+	}
+	labourers = {
+		culture = french_canadian
+		religion = protestant
+		size = 629
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	labourers = {
+		culture = french_canadian
+		religion = protestant
+		size = 39
 	}
 }
 #Hamilton (68000/17000 POPS)
@@ -2082,25 +2322,25 @@
 	clergymen = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 94
+		size = 86
 	}
 
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 1035
+		size = 952
 	}
 
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 188
+		size = 173
 	}
 
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 14775
+		size = 13593
 	}
 	clergymen = {
 		culture = irochesi
@@ -2110,17 +2350,52 @@
 	artisans = {
 		culture = irochesi
 		religion = protestant
-		size = 65
+		size = 60
 	}
 	soldiers = {
 		culture = irochesi
 		religion = protestant
-		size = 12
+		size = 11
 	}
 	farmers = {
 		culture = irochesi
 		religion = protestant
-		size = 925
+		size = 851
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 8
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 83
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 15
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 1182
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 5
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 74
 	}
 }
 #Kingston (72000/18000 POPS)
@@ -2321,34 +2596,109 @@
 59 = {
 	aristocrats = {
 		culture = cree
-		religion = animist
-		size = 15
+		religion = catholic
+		size = 62
 	}
 
 	clergymen = {
 		culture = cree
-		religion = animist
-		size = 25
+		religion = catholic
+		size = 103
 	}
 
 	artisans = {
 		culture = cree
-		religion = animist
-		size = 60
+		religion = catholic
+		size = 248
 	}
 
 	soldiers = {
 		culture = cree
-		religion = animist
-		size = 15
+		religion = catholic
+		size = 62
 	}
 
 	farmers = {
 		culture = cree
-		religion = animist
-		size = 1075
+		religion = catholic
+		size = 4428
 	}
 
+	aristocrats = {
+		culture = cree
+		religion = protestant
+		size = 27
+	}
+	clergymen = {
+		culture = cree
+		religion = protestant
+		size = 43
+	}
+	artisans = {
+		culture = cree
+		religion = protestant
+		size = 105
+	}
+	soldiers = {
+		culture = cree
+		religion = protestant
+		size = 27
+	}
+	farmers = {
+		culture = cree
+		religion = protestant
+		size = 1898
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 15
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 276
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 3
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 7
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 118
+	}
 }
 #Erik Cove (2400/600 POPS)
 2592 = {
@@ -2394,62 +2744,212 @@
 2626 = {
 	aristocrats = {
 		culture = inuit
-		religion = animist
-		size = 10
+		religion = catholic
+		size = 40
 	}
 
 	clergymen = {
 		culture = inuit
-		religion = animist
-		size = 20
+		religion = catholic
+		size = 83
 	}
 
 	artisans = {
 		culture = inuit
-		religion = animist
-		size = 40
+		religion = catholic
+		size = 165
 	}
 
 	soldiers = {
 		culture = inuit
-		religion = animist
-		size = 20
+		religion = catholic
+		size = 83
 	}
 
 	farmers = {
 		culture = inuit
-		religion = animist
-		size = 600
+		religion = catholic
+		size = 2471
 	}
 
 	aristocrats = {
 		culture = cree
-		religion = animist
-		size = 10
+		religion = catholic
+		size = 40
 	}
 
 	clergymen = {
 		culture = cree
-		religion = animist
-		size = 20
+		religion = catholic
+		size = 83
 	}
 
 	artisans = {
 		culture = cree
-		religion = animist
-		size = 25
+		religion = catholic
+		size = 103
 	}
 
 	soldiers = {
 		culture = cree
-		religion = animist
-		size = 10
+		religion = catholic
+		size = 41
 	}
 
 	farmers = {
 		culture = cree
-		religion = animist
-		size = 500
+		religion = catholic
+		size = 2060
+	}
+	aristocrats = {
+		culture = inuit
+		religion = protestant
+		size = 18
+	}
+	clergymen = {
+		culture = inuit
+		religion = protestant
+		size = 35
+	}
+	artisans = {
+		culture = inuit
+		religion = protestant
+		size = 71
+	}
+	soldiers = {
+		culture = inuit
+		religion = protestant
+		size = 35
+	}
+	farmers = {
+		culture = inuit
+		religion = protestant
+		size = 1059
+	}
+	aristocrats = {
+		culture = cree
+		religion = protestant
+		size = 18
+	}
+	clergymen = {
+		culture = cree
+		religion = protestant
+		size = 35
+	}
+	artisans = {
+		culture = cree
+		religion = protestant
+		size = 43
+	}
+	soldiers = {
+		culture = cree
+		religion = protestant
+		size = 18
+	}
+	farmers = {
+		culture = cree
+		religion = protestant
+		size = 882
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 10
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 154
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 6
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 128
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 66
+	}
+	aristocrats = {
+		culture = french_canadian
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 3
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 55
 	}
 }
 
@@ -3634,38 +4134,128 @@
 
 	clergymen = {
 		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+
+	artisans = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+
+	soldiers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+	
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 38
+	}
+
+	farmers = {
+		culture = inuit
+		religion = catholic
+		size = 1730
+	}
+	
+	farmers = {
+		culture = cree
+		religion = catholic
+		size = 1112
+	}
+	clergymen = {
+		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-	
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 15
+		size = 16
 	}
-
 	farmers = {
 		culture = inuit
-		religion = animist
-		size = 700
+		religion = protestant
+		size = 741
 	}
-	
 	farmers = {
 		culture = cree
-		religion = animist
-		size = 450
+		religion = protestant
+		size = 476
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 205
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 1225
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 787
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 89
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 525
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 338
 	}
 }
 #Cartwright (6000/1500 POPS)
@@ -3673,32 +4263,107 @@
 
 	clergymen = {
 		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+
+	artisans = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+
+	soldiers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 12
+	}
+	
+	farmers = {
+		culture = anglo_canadian
+		religion = catholic
+		size = 38
+	}
+
+	farmers = {
+		culture = cree
+		religion = catholic
+		size = 2644
+	}
+	clergymen = {
+		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-
 	artisans = {
 		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-
 	soldiers = {
 		culture = anglo_canadian
 		religion = protestant
 		size = 5
 	}
-	
 	farmers = {
 		culture = anglo_canadian
 		religion = protestant
-		size = 15
+		size = 16
 	}
-
 	farmers = {
 		culture = cree
-		religion = animist
-		size = 1070
+		religion = protestant
+		size = 1133
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 193
+	}
+	farmers = {
+		culture = french_canadian
+		religion = catholic
+		size = 1873
+	}
+	clergymen = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	artisans = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	soldiers = {
+		culture = french_canadian
+		religion = protestant
+		size = 4
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 84
+	}
+	farmers = {
+		culture = french_canadian
+		religion = protestant
+		size = 802
 	}
 }
 #St Pierre & Miquelon (2000)

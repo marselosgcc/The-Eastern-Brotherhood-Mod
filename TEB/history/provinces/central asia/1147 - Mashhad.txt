@@ -1,6 +1,7 @@
-owner = BLC
-controller = BLC
+owner = IRA
+add_core = PER
+add_core = IRA
+controller = IRA
 
-add_core = BLC
 trade_goods = coal
 life_rating = 35

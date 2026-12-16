@@ -5,61 +5,346 @@
 	aristocrats = {
 		culture = british
 		religion = reformed
-		size = 100
+		size = 244
 	}
 
 	bureaucrats = {
 		culture = british
 		religion = reformed
-		size = 50
+		size = 122
 	}
 
 	clergymen = {
 		culture = british
 		religion = reformed
-		size = 25
+		size = 62
 	}
 
 	artisans = {
 		culture = british
 		religion = reformed
-		size = 350
+		size = 856
 	}
 
 	soldiers = {
 		culture = british
 		religion = reformed
-		size = 25
+		size = 62
 	}
 
 	farmers = {
 		culture = british
 		religion = reformed
-		size = 100
+		size = 244
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = reformed
-		size = 75
+		size = 184
 	}
 
 	artisans = {
 		culture = afro_caribbean
 		religion = reformed
-		size = 700
+		size = 1710
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = reformed
-		size = 150
+		size = 366
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = reformed
-		size = 13075
+		size = 31960
+	}
+	aristocrats = {
+		culture = dutch
+		religion = reformed
+		size = 6
+	}
+	bureaucrats = {
+		culture = dutch
+		religion = reformed
+		size = 4
+	}
+	clergymen = {
+		culture = dutch
+		religion = reformed
+		size = 2
+	}
+	artisans = {
+		culture = dutch
+		religion = reformed
+		size = 26
+	}
+	soldiers = {
+		culture = dutch
+		religion = reformed
+		size = 2
+	}
+	farmers = {
+		culture = dutch
+		religion = reformed
+		size = 6
+	}
+	clergymen = {
+		culture = dutch
+		religion = reformed
+		size = 6
+	}
+	artisans = {
+		culture = dutch
+		religion = reformed
+		size = 54
+	}
+	soldiers = {
+		culture = dutch
+		religion = reformed
+		size = 12
+	}
+	farmers = {
+		culture = dutch
+		religion = reformed
+		size = 988
+	}
+	aristocrats = {
+		culture = javan
+		religion = reformed
+		size = 26
+	}
+	bureaucrats = {
+		culture = javan
+		religion = reformed
+		size = 14
+	}
+	clergymen = {
+		culture = javan
+		religion = reformed
+		size = 8
+	}
+	artisans = {
+		culture = javan
+		religion = reformed
+		size = 96
+	}
+	soldiers = {
+		culture = javan
+		religion = reformed
+		size = 8
+	}
+	farmers = {
+		culture = javan
+		religion = reformed
+		size = 26
+	}
+	clergymen = {
+		culture = javan
+		religion = reformed
+		size = 20
+	}
+	artisans = {
+		culture = javan
+		religion = reformed
+		size = 190
+	}
+	soldiers = {
+		culture = javan
+		religion = reformed
+		size = 40
+	}
+	farmers = {
+		culture = javan
+		religion = reformed
+		size = 3552
+	}
+	aristocrats = {
+		culture = javan
+		religion = reformed
+		size = 2
+	}
+	artisans = {
+		culture = javan
+		religion = reformed
+		size = 2
+	}
+	farmers = {
+		culture = javan
+		religion = reformed
+		size = 2
+	}
+	artisans = {
+		culture = javan
+		religion = reformed
+		size = 6
+	}
+	soldiers = {
+		culture = javan
+		religion = reformed
+		size = 2
+	}
+	farmers = {
+		culture = javan
+		religion = reformed
+		size = 110
+	}
+	aristocrats = {
+		culture = british
+		religion = hindu
+		size = 106
+	}
+	bureaucrats = {
+		culture = british
+		religion = hindu
+		size = 52
+	}
+	clergymen = {
+		culture = british
+		religion = hindu
+		size = 26
+	}
+	artisans = {
+		culture = british
+		religion = hindu
+		size = 366
+	}
+	soldiers = {
+		culture = british
+		religion = hindu
+		size = 26
+	}
+	farmers = {
+		culture = british
+		religion = hindu
+		size = 106
+	}
+	clergymen = {
+		culture = afro_caribbean
+		religion = hindu
+		size = 78
+	}
+	artisans = {
+		culture = afro_caribbean
+		religion = hindu
+		size = 734
+	}
+	soldiers = {
+		culture = afro_caribbean
+		religion = hindu
+		size = 158
+	}
+	farmers = {
+		culture = afro_caribbean
+		religion = hindu
+		size = 13696
+	}
+	aristocrats = {
+		culture = dutch
+		religion = hindu
+		size = 4
+	}
+	bureaucrats = {
+		culture = dutch
+		religion = hindu
+		size = 2
+	}
+	artisans = {
+		culture = dutch
+		religion = hindu
+		size = 12
+	}
+	farmers = {
+		culture = dutch
+		religion = hindu
+		size = 4
+	}
+	clergymen = {
+		culture = dutch
+		religion = hindu
+		size = 4
+	}
+	artisans = {
+		culture = dutch
+		religion = hindu
+		size = 22
+	}
+	soldiers = {
+		culture = dutch
+		religion = hindu
+		size = 4
+	}
+	farmers = {
+		culture = dutch
+		religion = hindu
+		size = 424
+	}
+	aristocrats = {
+		culture = javan
+		religion = hindu
+		size = 12
+	}
+	bureaucrats = {
+		culture = javan
+		religion = hindu
+		size = 6
+	}
+	clergymen = {
+		culture = javan
+		religion = hindu
+		size = 2
+	}
+	artisans = {
+		culture = javan
+		religion = hindu
+		size = 40
+	}
+	soldiers = {
+		culture = javan
+		religion = hindu
+		size = 2
+	}
+	farmers = {
+		culture = javan
+		religion = hindu
+		size = 12
+	}
+	clergymen = {
+		culture = javan
+		religion = hindu
+		size = 8
+	}
+	artisans = {
+		culture = javan
+		religion = hindu
+		size = 82
+	}
+	soldiers = {
+		culture = javan
+		religion = hindu
+		size = 18
+	}
+	farmers = {
+		culture = javan
+		religion = hindu
+		size = 1522
+	}
+	artisans = {
+		culture = javan
+		religion = hindu
+		size = 2
+	}
+	artisans = {
+		culture = javan
+		religion = hindu
+		size = 2
+	}
+	farmers = {
+		culture = javan
+		religion = hindu
+		size = 48
 	}
 }
 #Mahdia (4000/1000 POPS)

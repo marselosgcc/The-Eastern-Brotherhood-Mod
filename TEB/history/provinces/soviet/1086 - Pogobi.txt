@@ -1,4 +1,5 @@
 owner = LSK
+add_core = JAP
 controller = LSK
 add_core = LSK
 add_core = CHI

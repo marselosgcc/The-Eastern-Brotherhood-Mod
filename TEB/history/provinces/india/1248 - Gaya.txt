@@ -1,4 +1,5 @@
 owner = BNG
+add_core = HND
 controller = BNG
 add_core = BNG
 trade_goods = cattle

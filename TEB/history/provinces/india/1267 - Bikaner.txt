@@ -1,4 +1,5 @@
 owner = PNJ
+add_core = HND
 controller = PNJ
 add_core = PNJ
 trade_goods = wool

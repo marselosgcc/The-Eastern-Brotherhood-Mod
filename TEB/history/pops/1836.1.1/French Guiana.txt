@@ -5,97 +5,97 @@
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 150
+		size = 1728
 	}
 
 	bureaucrats = {
 		culture = french
 		religion = catholic
-		size = 10
+		size = 112
 	}
 
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 10
+		size = 112
 	}
 
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 1152
 	}
 
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 50
+		size = 576
 	}
 
 	farmers = {
 		culture = french
 		religion = catholic
-		size = 80
+		size = 920
 	}
 
 	artisans = {
 		culture = afro_antillean
 		religion = catholic
-		size = 150
+		size = 1728
 	}
 
 	clergymen = {
 		culture = afro_antillean
 		religion = catholic
-		size = 25
+		size = 288
 	}
 
 	soldiers = {
 		culture = afro_antillean
 		religion = catholic
-		size = 50
+		size = 576
 	}
 
 	farmers = {
 		culture = afro_antillean
 		religion = catholic
-		size = 425
+		size = 4896
 	}
 
 	slaves = {
 		culture = afro_antillean
 		religion = catholic
-		size = 2950
+		size = 33984
 	}
 
 	aristocrats = {
 		culture = amazonian
 		religion = animist
-		size = 2
+		size = 16
 	}
 
 	clergymen = {
 		culture = amazonian
 		religion = animist
-		size = 3
+		size = 40
 	}
 
 	artisans = {
 		culture = amazonian
 		religion = animist
-		size = 10
+		size = 112
 	}
 
 	soldiers = {
 		culture = amazonian
 		religion = animist
-		size = 5
+		size = 56
 	}
 
 	farmers = {
 		culture = amazonian
 		religion = animist
-		size = 230
+		size = 2648
 	}
 }
 #Maripasoula (3000/750 POPS)

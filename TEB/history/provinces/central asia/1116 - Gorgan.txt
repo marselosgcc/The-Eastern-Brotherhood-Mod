@@ -1,6 +1,8 @@
-owner = BLC
-controller = BLC
-add_core = BLC
+owner = IRA
+add_core = PER
+add_core = IRA
+add_core = KHI
+controller = IRA
 
 trade_goods = wool
 life_rating = 35

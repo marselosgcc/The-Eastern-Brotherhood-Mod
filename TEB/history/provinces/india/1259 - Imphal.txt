@@ -1,4 +1,5 @@
 owner = BUR
+add_core = HND
 controller = BUR
 add_core = BUR
 trade_goods = cattle

@@ -5,37 +5,37 @@
 	aristocrats = {
 		culture = mande
 		religion = sunni
-		size = 900
+		size = 1350
 	}
 
 	clergymen = {
 		culture = mande
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	artisans = {
 		culture = mande
 		religion = sunni
-		size = 1900
+		size = 2850
 	}
 
 	soldiers = {
 		culture = mande
 		religion = sunni
-		size = 700
+		size = 1050
 	}
 
 	farmers = {
 		culture = mande
 		religion = sunni
-		size = 60000
+		size = 90000
 	}
 
 	slaves = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 6000
+		size = 9000
 	}
 }
 #Jallon Region (540000) #see Sierra Leone.txt for balance of Region

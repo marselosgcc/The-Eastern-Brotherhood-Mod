@@ -70,19 +70,120 @@
 	aristocrats = {
 		culture = turkmen
 		religion = shiite
-		size = 500
+		size = 450
 	}
 
 	clergymen = {
 		culture = turkmen
 		religion = shiite
-		size = 275
+		size = 248
 	}
 
 	artisans = {
 		culture = turkmen
 		religion = shiite
-		size = 1250
+		size = 1125
+	}
+
+	soldiers = {
+		culture = turkmen
+		religion = shiite
+		size = 270
+	}
+
+	farmers = {
+		culture = turkmen
+		religion = shiite
+		size = 23108
+	}
+
+	clergymen = {
+		culture = persian
+		religion = shiite
+		size = 22
+	}
+
+	artisans = {
+		culture = persian
+		religion = shiite
+		size = 180
+	}
+
+	soldiers = {
+		culture = persian
+		religion = shiite
+		size = 22
+	}
+
+	farmers = {
+		culture = persian
+		religion = shiite
+		size = 3375
+	}
+	aristocrats = {
+		culture = turkmen
+		religion = sunni
+		size = 300
+	}
+	clergymen = {
+		culture = turkmen
+		religion = sunni
+		size = 165
+	}
+	artisans = {
+		culture = turkmen
+		religion = sunni
+		size = 750
+	}
+	soldiers = {
+		culture = turkmen
+		religion = sunni
+		size = 180
+	}
+	farmers = {
+		culture = turkmen
+		religion = sunni
+		size = 15405
+	}
+	clergymen = {
+		culture = persian
+		religion = sunni
+		size = 15
+	}
+	artisans = {
+		culture = persian
+		religion = sunni
+		size = 120
+	}
+	soldiers = {
+		culture = persian
+		religion = sunni
+		size = 15
+	}
+	farmers = {
+		culture = persian
+		religion = sunni
+		size = 2250
+	}
+}
+#Kizil Arvut (88000/22000 POPS)   
+1205 = {
+	aristocrats = {
+		culture = turkmen
+		religion = shiite
+		size = 150
+	}
+
+	clergymen = {
+		culture = turkmen
+		religion = shiite
+		size = 75
+	}
+
+	artisans = {
+		culture = turkmen
+		religion = shiite
+		size = 600
 	}
 
 	soldiers = {
@@ -94,75 +195,19 @@
 	farmers = {
 		culture = turkmen
 		religion = shiite
-		size = 25675
-	}
-
-	clergymen = {
-		culture = persian
-		religion = shiite
-		size = 25
+		size = 9600
 	}
 
 	artisans = {
 		culture = persian
 		religion = shiite
-		size = 200
-	}
-
-	soldiers = {
-		culture = persian
-		religion = shiite
-		size = 25
+		size = 300
 	}
 
 	farmers = {
 		culture = persian
 		religion = shiite
-		size = 3750
-	}
-}
-#Kizil Arvut (88000/22000 POPS)   
-1205 = {
-	aristocrats = {
-		culture = turkmen
-		religion = shiite
-		size = 100
-	}
-
-	clergymen = {
-		culture = turkmen
-		religion = shiite
-		size = 50
-	}
-
-	artisans = {
-		culture = turkmen
-		religion = shiite
-		size = 400
-	}
-
-	soldiers = {
-		culture = turkmen
-		religion = shiite
-		size = 200
-	}
-
-	farmers = {
-		culture = turkmen
-		religion = shiite
-		size = 6400
-	}
-
-	artisans = {
-		culture = persian
-		religion = shiite
-		size = 200
-	}
-
-	farmers = {
-		culture = persian
-		religion = shiite
-		size = 700
+		size = 1050
 	}
 }
 #under the rule of Bukhara in 1836  
@@ -234,61 +279,61 @@
 	aristocrats = {
 		culture = turkmen
 		religion = shiite
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = turkmen
 		religion = shiite
-		size = 200
+		size = 300
 	}
 
 	artisans = {
 		culture = turkmen
 		religion = shiite
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = turkmen
 		religion = shiite
-		size = 250
+		size = 375
 	}
 
 	farmers = {
 		culture = turkmen
 		religion = shiite
-		size = 5000
+		size = 7500
 	}
 	
 	aristocrats = {
 		culture = persian
 		religion = shiite
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = persian
 		religion = shiite
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = persian
 		religion = shiite
-		size = 400
+		size = 600
 	}
 
 	soldiers = {
 		culture = persian
 		religion = shiite
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = persian
 		religion = shiite
-		size = 2425
+		size = 3638
 	}
 }
 

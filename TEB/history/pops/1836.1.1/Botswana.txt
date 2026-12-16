@@ -5,31 +5,31 @@
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 125
+		size = 634
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 75
+		size = 378
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 350
+		size = 1773
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 75
+		size = 378
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 6375
+		size = 32271
 	}
 }
 #Nokaneng (12000/3000 POPS) 
@@ -37,61 +37,61 @@
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 15
+		size = 22
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 900
+		size = 1350
 	}
 
 	aristocrats = {
 		culture = herero
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	clergymen = {
 		culture = herero
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = herero
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = herero
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	farmers = {
 		culture = herero
 		religion = fetishist
-		size = 1800
+		size = 2700
 	}
 }
 #Tshabong (12000/3000 POPS) 
@@ -99,61 +99,61 @@
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 1800
+		size = 2700
 	}
 
 	aristocrats = {
 		culture = khoisan
 		religion = fetishist
-		size = 15
+		size = 22
 	}
 
 	clergymen = {
 		culture = khoisan
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = fetishist
-		size = 900
+		size = 1350
 	}
 }
 #Mochidi (16000/4000 POPS) 
@@ -161,31 +161,31 @@
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 3650
+		size = 5475
 	}
 }
 #under the rule of Matabele in 1836
@@ -194,61 +194,61 @@
 	aristocrats = {
 		culture = nguni
 		religion = fetishist
-		size = 30
+		size = 68
 	}
 
 	clergymen = {
 		culture = nguni
 		religion = fetishist
-		size = 30
+		size = 68
 	}
 
 	artisans = {
 		culture = nguni
 		religion = fetishist
-		size = 100
+		size = 225
 	}
 
 	soldiers = {
 		culture = nguni
 		religion = fetishist
-		size = 40
+		size = 90
 	}
 
 	farmers = {
 		culture = nguni
 		religion = fetishist
-		size = 1800
+		size = 4050
 	}
 
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 30
+		size = 68
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 100
+		size = 225
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 20
+		size = 45
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 1800
+		size = 4050
 	}
 
 }

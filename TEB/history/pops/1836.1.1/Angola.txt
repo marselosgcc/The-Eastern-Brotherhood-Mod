@@ -285,67 +285,67 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 350
+		size = 525
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 6375
+		size = 9562
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 5000
+		size = 7500
 	}
 
 	aristocrats = {
 		culture = bakongo
 		religion = catholic
-		size = 425
+		size = 638
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = catholic
-		size = 225
+		size = 338
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = catholic
-		size = 900
+		size = 1350
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = catholic
-		size = 225
+		size = 338
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = catholic
-		size = 15225
+		size = 22838
 	}
 
 }
@@ -847,73 +847,73 @@
 	aristocrats = {
 		culture = lunda
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = lunda
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = lunda
 		religion = fetishist
-		size = 750
+		size = 1125
 	}
 
 	soldiers = {
 		culture = lunda
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = lunda
 		religion = fetishist
-		size = 8125
+		size = 12188
 	}
 
 	slaves = {
 		culture = lunda
 		religion = fetishist
-		size = 4700
+		size = 7050
 	}
 
 	aristocrats = {
 		culture = chokwe
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = chokwe
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = chokwe
 		religion = fetishist
-		size = 250
+		size = 375
 	}
 
 	soldiers = {
 		culture = chokwe
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = chokwe
 		religion = fetishist
-		size = 3600
+		size = 5400
 	}
 
 	slaves = {
 		culture = kavango
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 }

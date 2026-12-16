@@ -5,73 +5,253 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2500
+		size = 1050
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 315
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 575
+		size = 242
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1775
+		size = 746
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7550
+		size = 3171
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 7275
+		size = 3055
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 107225
+		size = 45034
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 800
+		size = 336
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 168
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2450
+		size = 1029
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 425
+		size = 179
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 36925
+		size = 15508
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 1030
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 248
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 190
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 688
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 3121
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2510
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 44865
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 59
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 179
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 31
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2705
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 350
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 105
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 249
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1057
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1019
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 15011
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 112
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 56
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 343
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 59
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 5170
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 344
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 82
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 63
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 229
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1040
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 837
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 14955
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 19
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 60
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 902
 	}
 }
 #Okayama (504000/126000 POPS)
@@ -79,61 +259,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1850
+		size = 1371
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1150
+		size = 852
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4800
+		size = 3556
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 5975
+		size = 4426
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 82425
+		size = 61067
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 20245
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 17
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 44
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 55
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 751
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 249
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 457
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 284
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1186
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1476
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 20356
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6748
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 251
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 83
 	}
 }
 #Yamaguchi (512000/128000 POPS)
@@ -141,85 +471,295 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2500
+		size = 1602
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 1025
+		size = 656
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2225
+		size = 1426
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5100
+		size = 3266
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1025
+		size = 656
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 112850
+		size = 72278
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 500
+		size = 320
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 350
+		size = 224
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1300
+		size = 833
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1921
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1921
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1921
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 6275
+		size = 4019
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 217675
+		size = 139417
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 322
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 123
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 283
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 672
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 837
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 23716
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 37
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 26
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 95
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 220
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 220
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 220
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 460
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 15948
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 534
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 219
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 475
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1089
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 219
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 24093
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 107
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 641
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 641
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 641
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1339
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 46472
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 66
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 27
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 58
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 67
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 3508
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 31
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 70
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 70
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 70
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 147
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 5093
 	}
 }
 #Matsue (548000/137000 POPS)
@@ -227,61 +767,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2075
+		size = 1387
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1075
+		size = 718
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5350
+		size = 3576
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 6075
+		size = 4061
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 92425
+		size = 61786
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 367
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 217
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1003
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 201
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 18267
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 174
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 91
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 448
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 497
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 7757
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 41
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 110
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 22
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2002
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 462
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 240
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1192
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1354
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 20596
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 123
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 72
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 334
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 67
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6089
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 58
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 150
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 166
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 2586
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 13
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 37
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 667
 	}
 }
 #Hokkaido - Ezo Region (60000 People )
@@ -290,67 +980,172 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 20
+		size = 15
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 20
+		size = 15
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 80
+		size = 59
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 280
+		size = 208
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 200
+		size = 149
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	aristocrats = {
 		culture = ainu
 		religion = animist
-		size = 20
+		size = 15
 	}
 
 	clergymen = {
 		culture = ainu
 		religion = animist
-		size = 20
+		size = 15
 	}
 
 	artisans = {
 		culture = ainu
 		religion = animist
-		size = 160
+		size = 119
 	}
 
 	soldiers = {
 		culture = ainu
 		religion = animist
-		size = 100
+		size = 74
 	}
 
 	farmers = {
 		culture = ainu
 		religion = animist
-		size = 3600
+		size = 2667
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	artisans = {
+		culture = ainu
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = ainu
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = ainu
+		religion = catholic
+		size = 33
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 20
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 69
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 49
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	aristocrats = {
+		culture = ainu
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = ainu
+		religion = mahayana
+		size = 5
+	}
+	artisans = {
+		culture = ainu
+		religion = mahayana
+		size = 39
+	}
+	soldiers = {
+		culture = ainu
+		religion = mahayana
+		size = 25
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 889
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 11
 	}
 }
 #Ishikara (15000/5000 POPS)
@@ -358,43 +1153,93 @@
 	aristocrats = {
 		culture = ainu
 		religion = animist
-		size = 30
+		size = 23
 	}
 
 	artisans = {
 		culture = ainu
 		religion = animist
-		size = 130
+		size = 96
 	}
 
 	farmers = {
 		culture = ainu
 		religion = animist
-		size = 4840
+		size = 3586
 	}
 	
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 10
+		size = 8
+	}
+	artisans = {
+		culture = ainu
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = ainu
+		religion = catholic
+		size = 44
+	}
+	aristocrats = {
+		culture = ainu
+		religion = mahayana
+		size = 7
+	}
+	artisans = {
+		culture = ainu
+		religion = mahayana
+		size = 32
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 1195
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 15
 	}
 }
 #Nemuru - Meakan (15000/4000 POPS)
@@ -402,49 +1247,109 @@
 	aristocrats = {
 		culture = ainu
 		religion = animist
-		size = 20
+		size = 15
 	}
 
 	artisans = {
 		culture = ainu
 		religion = animist
-		size = 100
+		size = 74
 	}
 
 	soldiers = {
 		culture = ainu
 		religion = animist
-		size = 100
+		size = 74
 	}
 
 	farmers = {
 		culture = ainu
 		religion = animist
-		size = 3780
+		size = 2800
 	}
 	
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 5
+		size = 4
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 10
+		size = 8
+	}
+	artisans = {
+		culture = ainu
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = ainu
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = ainu
+		religion = catholic
+		size = 35
+	}
+	aristocrats = {
+		culture = ainu
+		religion = mahayana
+		size = 5
+	}
+	artisans = {
+		culture = ainu
+		religion = mahayana
+		size = 25
+	}
+	soldiers = {
+		culture = ainu
+		religion = mahayana
+		size = 25
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 934
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = ainu
+		religion = mahayana
+		size = 11
 	}
 }
 #Hokuriku Region (1892000)
@@ -454,73 +1359,253 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3725
+		size = 2760
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 825
+		size = 611
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 475
+		size = 352
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2275
+		size = 1685
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 9350
+		size = 6927
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1875
+		size = 1389
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 144275
+		size = 106891
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1225
+		size = 907
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 425
+		size = 315
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3100
+		size = 2296
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 625
+		size = 463
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 56425
+		size = 41804
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 34
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 21
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 86
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 17
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1315
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 514
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 920
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 204
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 117
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 562
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2309
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 463
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 35630
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 303
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 105
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 766
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 154
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 13935
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 28
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 439
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 172
 	}
 }
 #Kanazawa (384000/96000 POPS)
@@ -528,61 +1613,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1300
+		size = 963
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 650
+		size = 481
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3300
+		size = 2445
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 675
+		size = 500
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 60075
+		size = 44509
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 20245
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 30
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 547
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 249
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 321
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 161
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 815
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 167
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 14836
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6748
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 183
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 83
 	}
 }
 #Fukui (160000/40000 POPS)
@@ -590,61 +1825,201 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 475
+		size = 352
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 250
+		size = 185
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1250
+		size = 926
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 250
+		size = 185
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 22775
+		size = 16873
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 275
+		size = 204
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 150
+		size = 111
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 150
+		size = 111
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 13675
+		size = 10132
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 208
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 125
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 117
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 62
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 309
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 62
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 5625
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 68
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 37
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 37
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 3377
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 69
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 41
 	}
 }
 #Toyama (352000/88000 POPS)
@@ -652,61 +2027,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1200
+		size = 889
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 600
+		size = 445
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3050
+		size = 2260
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 625
+		size = 463
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 55525
+		size = 41137
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 525
+		size = 389
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 275
+		size = 204
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1350
+		size = 1000
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 275
+		size = 204
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 24575
+		size = 18207
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 28
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 506
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 12
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 224
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 296
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 148
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 753
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 154
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 13713
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 130
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 68
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 334
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 68
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6069
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 169
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 75
 	}
 }
 #Kanto Region (4604000)
@@ -716,181 +2241,631 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 8500
+		size = 6298
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 2200
+		size = 1630
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 1275
+		size = 945
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 3175
+		size = 2352
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3000
-	}
-
-	soldiers = {
-		culture = japanese
-		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2075
+		size = 2223
+	}
+
+	soldiers = {
+		culture = japanese
+		religion = shinto
+		size = 1537
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 167575
+		size = 124153
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1450
+		size = 1074
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7000
+		size = 5186
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 700
+		size = 519
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 39100
+		size = 28969
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 77
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 20
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 19
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1528
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 356
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2099
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 543
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 315
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 784
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 513
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 41385
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 358
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1729
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 173
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 9656
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 26
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 509
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 21
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 119
 	}
 }
 #Chiba (788000/197000 POPS)
@@ -898,67 +2873,232 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3150
+		size = 2334
 	}
 	
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 1200
+		size = 889
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1600
+		size = 1186
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7950
+		size = 5890
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1600
+		size = 1186
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 124700
+		size = 92388
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 725
+		size = 537
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 375
+		size = 277
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1900
+		size = 1408
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 296
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 34600
+		size = 25634
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 73
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1137
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 17
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 316
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 778
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 296
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 395
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1963
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 395
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 30796
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 179
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 93
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 469
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 99
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8545
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 24
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 379
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 105
 	}
 }
 #Yokohama (568000/142000 POPS)
@@ -966,61 +3106,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2125
+		size = 1574
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1125
+		size = 833
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 9850
+		size = 7297
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1125
+		size = 833
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 98675
+		size = 73107
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 500
+		size = 370
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2650
+		size = 1963
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 26225
+		size = 19429
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 20
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 90
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 899
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 239
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 525
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2433
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 24369
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 124
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 655
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6477
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 300
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 80
 	}
 }
 #Urawa (1156000/289000 POPS)
@@ -1028,67 +3318,232 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 4650
+		size = 3445
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2650
+		size = 1963
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1700
+		size = 1259
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2350
+		size = 1741
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 213250
+		size = 157993
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1125
+		size = 833
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 575
+		size = 426
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2750
+		size = 2038
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 50000
+		size = 37044
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 42
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 22
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1944
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 25
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 456
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1149
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 655
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 420
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 580
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 52665
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 142
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 679
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 12348
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 648
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 152
 	}
 }
 #Mito (588000/147000 POPS)
@@ -1096,61 +3551,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2300
+		size = 1704
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1175
+		size = 871
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5850
+		size = 4334
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1175
+		size = 871
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 106400
+		size = 78830
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 575
+		size = 426
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 20245
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 21
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 53
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 970
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 249
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 568
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 290
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1445
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 290
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 26277
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 142
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6748
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 323
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 83
 	}
 }
 #Kinki Region (6760000)
@@ -1160,85 +3765,295 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 6000
+		size = 4445
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 3550
+		size = 2630
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 6000
+		size = 4445
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 16900
+		size = 12521
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 237675
+		size = 176089
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 500
+		size = 370
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4000
+		size = 2963
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 29300
+		size = 21708
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 55
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 32
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 55
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 154
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2167
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 37
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 267
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1482
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 877
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1482
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 4174
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 58697
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 124
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 988
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 7236
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 51
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 722
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 89
 	}
 }
 #Wakayama (1064000/266000 POPS)
@@ -1246,61 +4061,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3700
+		size = 2741
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1850
+		size = 1371
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 9300
+		size = 6890
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 875
+		size = 648
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 169275
+		size = 125413
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1550
+		size = 1148
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 825
+		size = 611
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4000
+		size = 2963
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 800
+		size = 592
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 72825
+		size = 53955
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 34
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 17
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 85
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1543
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 37
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 664
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 914
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 457
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2297
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 216
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 41805
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 383
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 204
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 988
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 198
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 17985
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 28
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 514
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 221
 	}
 }
 #Kyoto (1844000/461000 POPS)
@@ -1308,85 +4273,295 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 8200
+		size = 6075
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 2550
+		size = 1889
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 1700
+		size = 1259
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 3900
+		size = 2890
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7000
+		size = 5186
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 23650
+		size = 17522
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 310600
+		size = 230119
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1450
+		size = 1074
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 725
+		size = 537
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7000
+		size = 5186
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 62000
+		size = 45934
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 75
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 23
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 35
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 215
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2831
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 565
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2025
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 630
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 420
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 963
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1729
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 5841
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 76706
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 358
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 179
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1729
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 15312
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 25
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 21
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 72
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 944
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 21
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 189
 	}
 }
 #Nara (1192000/298000 POPS)
@@ -1394,67 +4569,232 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 4125
+		size = 3056
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2075
+		size = 1537
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 296
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 89300
+		size = 66161
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1750
+		size = 1297
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 667
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4500
+		size = 3334
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 667
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 81950
+		size = 60715
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 38
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 814
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 41
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 747
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1019
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 513
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 99
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 22054
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 432
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 222
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1111
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 222
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 20239
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 271
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 249
 	}
 }
 #Kobe (1120000/280000 POPS)
@@ -1462,61 +4802,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3900
+		size = 2890
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1950
+		size = 1444
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 9800
+		size = 7261
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 13700
+		size = 10150
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 165650
+		size = 122728
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1650
+		size = 1222
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 850
+		size = 630
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4200
+		size = 3112
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 850
+		size = 630
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 76450
+		size = 56641
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 35
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 18
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 89
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 125
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1510
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 15
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 38
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 697
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 963
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 482
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2420
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3384
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 40909
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 408
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 210
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1037
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 210
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 18880
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 41
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 503
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 13
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 232
 	}
 }
 #Kyushu Region (3600000)
@@ -1526,73 +5016,253 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3175
+		size = 1911
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 3675
+		size = 2212
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 1900
+		size = 1143
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2500
+		size = 1504
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7550
+		size = 4543
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1525
+		size = 917
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 137786
+		size = 82900
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 541
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 475
+		size = 285
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2250
+		size = 1354
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 450
+		size = 271
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 40925
+		size = 24623
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 536
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 544
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 282
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 406
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 1285
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 260
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 23441
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 68
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 36
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 169
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 34
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 3069
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 637
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 737
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 381
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 501
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1514
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 306
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 27633
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 181
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 95
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 451
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 90
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8208
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 179
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 182
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 94
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 428
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 86
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 7814
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 22
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 56
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 1023
 	}
 }
 
@@ -1601,25 +5271,85 @@
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 124
+		size = 25
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 500
+		size = 100
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 207
+		size = 41
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 3308
+		size = 662
+	}
+	clergymen = {
+		culture = korean
+		religion = shinto
+		size = 25
+	}
+	artisans = {
+		culture = korean
+		religion = shinto
+		size = 100
+	}
+	soldiers = {
+		culture = korean
+		religion = shinto
+		size = 41
+	}
+	farmers = {
+		culture = korean
+		religion = shinto
+		size = 662
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 37
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 150
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 62
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 992
+	}
+	clergymen = {
+		culture = korean
+		religion = mahayana
+		size = 37
+	}
+	artisans = {
+		culture = korean
+		religion = mahayana
+		size = 150
+	}
+	soldiers = {
+		culture = korean
+		religion = mahayana
+		size = 63
+	}
+	farmers = {
+		culture = korean
+		religion = mahayana
+		size = 992
 	}
 }
 
@@ -1628,61 +5358,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 3600
+		size = 1458
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1850
+		size = 749
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 9150
+		size = 3706
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 11850
+		size = 4799
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 156550
+		size = 63402
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1300
+		size = 527
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 305
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3500
+		size = 1417
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 700
+		size = 283
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 63750
+		size = 25819
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 2309
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 1219
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 5946
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6150
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 103310
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 118
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 67
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 314
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 5737
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 486
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 250
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1236
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1600
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 21134
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 175
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 101
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 473
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 95
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8606
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 769
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 407
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1982
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2050
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 34438
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 38
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 23
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 106
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 20
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 1913
 	}
 }
 #Kagoshima (660000/165000 POPS)
@@ -1690,79 +5570,274 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2500
+		size = 1504
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1275
+		size = 766
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 6350
+		size = 3820
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1804
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1804
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1804
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2275
+		size = 1369
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 115600
+		size = 69552
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 451
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 375
+		size = 225
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1900
+		size = 1143
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 375
+		size = 225
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 34600
+		size = 20817
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 426
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 218
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 1081
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 1081
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 225
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 225
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 170
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 19686
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 56
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 143
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2595
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 501
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 256
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1274
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 602
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 602
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 602
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 457
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 23184
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 151
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 381
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6939
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 142
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 72
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 361
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 360
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 57
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6562
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 19
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 47
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 865
 	}
 }
 #Miyazaki (380000/95000 POPS)
@@ -1770,61 +5845,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1250
+		size = 752
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 675
+		size = 406
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3250
+		size = 1955
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 4650
+		size = 2797
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 55175
+		size = 33196
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 331
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 195
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 902
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 181
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 16441
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 225
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 125
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 592
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 712
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 10189
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 41
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 25
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 113
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 23
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2049
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 251
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 135
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 652
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 933
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 11066
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 111
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 65
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 301
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 60
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 5480
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 75
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 41
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 198
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 237
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 3396
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 37
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 683
 	}
 }
 #Kumamoto (764000/191000 POPS)
@@ -1832,61 +6057,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2900
+		size = 1744
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1950
+		size = 1174
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7300
+		size = 4392
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 9475
+		size = 5701
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 125375
+		size = 75433
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 541
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 450
+		size = 271
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2250
+		size = 1354
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 450
+		size = 271
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 40950
+		size = 24638
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 496
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 322
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 1248
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 1438
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 21601
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 68
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 34
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 169
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 34
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 3071
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 582
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 391
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1464
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1900
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 25144
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 181
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 90
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 451
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 90
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8213
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 166
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 107
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 416
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 480
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 7201
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 22
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 56
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 1024
 	}
 }
 #Shikoku Region (1368000)
@@ -1896,67 +6271,222 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 825
+		size = 543
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1925
+		size = 1266
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2100
+		size = 1381
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 9000
+		size = 5922
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 81650
+		size = 53724
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 350
+		size = 231
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 175
+		size = 116
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 592
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 1974
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 175
+		size = 116
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 116400
+		size = 76589
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 138
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 250
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 353
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 1432
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 22704
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1061
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 181
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 423
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 461
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1974
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 17909
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 76
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 38
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 197
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 658
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 38
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 25529
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 24
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 220
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 314
 	}
 }
 #Matsuyama (432000/108000 POPS)
@@ -1964,61 +6494,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3800
+		size = 2815
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 4000
+		size = 2963
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 65900
+		size = 48824
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 625
+		size = 463
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1600
+		size = 1186
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 29225
+		size = 21652
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 35
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 37
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 601
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 266
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 939
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 988
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 16275
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 154
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 395
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 7218
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 12
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 200
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 89
 	}
 }
 #Tokushima (696000/174000 POPS)
@@ -2026,73 +6706,253 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2925
+		size = 2167
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 1125
+		size = 833
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1225
+		size = 907
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 6100
+		size = 4519
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 6225
+		size = 4612
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 105525
+		size = 78181
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1025
+		size = 760
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 525
+		size = 389
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2600
+		size = 1926
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 525
+		size = 389
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 47325
+		size = 35062
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 56
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 57
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 962
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 9
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 431
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 722
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 303
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1507
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1537
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 26061
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 253
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 130
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 642
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 130
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 11688
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 19
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 321
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 144
 	}
 }
 #Tohoku Region (3208000)
@@ -2102,79 +6962,274 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2325
+		size = 1723
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 1075
+		size = 796
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 825
+		size = 611
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1375
+		size = 1018
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5850
+		size = 4334
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1175
+		size = 871
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 105075
+		size = 77848
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 425
+		size = 315
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2000
+		size = 1482
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 296
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 36425
+		size = 26986
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 21
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 13
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 53
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 958
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 332
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 574
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 266
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 204
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 340
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1445
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 290
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 25950
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 105
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 494
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 99
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8996
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 319
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 111
 	}
 }
 #Fukushima (576000/147000 POPS)
@@ -2182,61 +7237,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2025
+		size = 1500
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1025
+		size = 760
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 5150
+		size = 3815
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2050
+		size = 1519
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 193750
+		size = 143546
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 850
+		size = 630
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 450
+		size = 334
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2200
+		size = 1630
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1450
+		size = 1074
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 40050
+		size = 29672
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 19
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 47
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 19
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1766
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 20
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 365
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 500
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 253
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1272
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 506
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 47849
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 210
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 111
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 543
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 358
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 9891
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 16
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 589
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 122
 	}
 }
 #Morioka (316000/79000 POPS)
@@ -2244,61 +7449,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2800
+		size = 2074
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 575
+		size = 426
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 50975
+		size = 37766
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 450
+		size = 334
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 225
+		size = 167
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1150
+		size = 852
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 225
+		size = 167
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 20950
+		size = 15521
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 26
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 465
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 191
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 692
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 142
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 12589
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 111
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 55
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 284
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 55
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 5174
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 155
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 64
 	}
 }
 #Akita (392000/98000 POPS)
@@ -2306,61 +7661,206 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1350
+		size = 1000
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 800
+		size = 592
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3450
+		size = 2556
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 700
+		size = 519
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 63800
+		size = 47269
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 200
+		size = 149
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1450
+		size = 1074
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 26400
+		size = 19559
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 32
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 581
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 241
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 334
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 198
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 852
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 173
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 15756
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 49
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 358
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6520
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 194
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 80
 	}
 }
 #Aomori (372000/93000 POPS)
@@ -2368,61 +7868,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1250
+		size = 926
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3150
+		size = 2334
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 650
+		size = 481
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 57400
+		size = 42526
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 20245
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 523
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 249
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 309
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 778
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 161
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 14176
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6748
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 175
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 83
 	}
 }
 #Yamagata (512000/128000 POPS)
@@ -2430,67 +8080,232 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1950
+		size = 1444
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4900
+		size = 3630
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1000
+		size = 741
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 89150
+		size = 66049
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 550
+		size = 407
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 325
+		size = 241
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1500
+		size = 1111
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 300
+		size = 222
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 27325
+		size = 20245
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 18
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 45
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 813
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 14
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 249
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 482
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1210
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 247
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 22017
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 136
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 80
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 371
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 74
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 6748
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 15
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 271
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 83
 	}
 }
 #Utsunomiya (412000/103000 POPS)
@@ -2498,61 +8313,211 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1275
+		size = 945
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 650
+		size = 481
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3250
+		size = 2408
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 650
+		size = 481
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 9175
+		size = 6798
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 375
+		size = 277
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1900
+		size = 1408
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 375
+		size = 277
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 34600
+		size = 25634
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 29
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 83
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 17
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 316
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 315
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 161
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 803
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 161
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 2266
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 93
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 469
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 93
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8545
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 28
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 105
 	}
 }
 #Tokai Region (3208000)
@@ -2562,97 +8527,337 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 5175
+		size = 3834
 	}
 
 	bureaucrats = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	officers = {
 		culture = japanese
 		religion = shinto
-		size = 750
+		size = 556
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2625
+		size = 1945
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7000
+		size = 5186
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2600
+		size = 1926
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 230125
+		size = 170496
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 2150
+		size = 1593
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 1125
+		size = 833
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 7000
+		size = 5186
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 98625
+		size = 73069
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 47
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	officers = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 24
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 2098
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 20
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 11
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 64
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 899
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1278
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 185
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 648
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1729
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 642
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 56832
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 531
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 278
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1729
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 24357
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 16
+	}
+	bureaucrats = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	officers = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 21
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 699
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 21
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 300
 	}
 }
 #Shizuoka (436000/109000 POPS)
@@ -2660,73 +8865,253 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1350
+		size = 1000
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 700
+		size = 519
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3450
+		size = 2556
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 3000
+		size = 2223
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1700
+		size = 1259
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 62800
+		size = 46528
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 775
+		size = 574
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 296
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 2000
+		size = 1482
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 400
+		size = 296
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 36425
+		size = 26986
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 12
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 32
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 27
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 572
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 18
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 332
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 334
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 173
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 852
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 741
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 420
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 15509
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 192
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 99
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 494
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 99
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 8996
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 10
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 9
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 191
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 2
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 6
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 111
 	}
 }
 #Nagano (1296000/324000 POPS)
@@ -2734,67 +9119,232 @@
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 4650
+		size = 3445
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 2375
+		size = 1759
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 10000
+		size = 7408
 	}
 	
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 1750
+		size = 1297
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 2350
+		size = 1741
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 213875
+		size = 158456
 	}
 
 	aristocrats = {
 		culture = japanese
 		religion = shinto
-		size = 1750
+		size = 1297
 	}
 
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 667
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 4450
+		size = 3297
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 900
+		size = 667
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 81000
+		size = 60011
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 42
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 22
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 92
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 22
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 1950
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 16
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 41
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 739
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 1149
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 587
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 2470
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 432
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 580
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 52819
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 432
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 222
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1099
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 222
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 20004
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 14
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 30
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 7
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 650
+	}
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 5
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 13
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 246
 	}
 }
 #Ryukyu Region (272000)
@@ -2913,24 +9463,84 @@
 	clergymen = {
 		culture = japanese
 		religion = shinto
-		size = 250
+		size = 185
 	}
 
 	artisans = {
 		culture = japanese
 		religion = shinto
-		size = 3500
+		size = 2593
 	}
 
 	soldiers = {
 		culture = japanese
 		religion = shinto
-		size = 1100
+		size = 815
 	}
 
 	farmers = {
 		culture = japanese
 		religion = shinto
-		size = 20150
+		size = 14929
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 32
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 10
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 184
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 62
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 864
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 272
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 4976
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 1
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 11
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 3
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 61
 	}
 }

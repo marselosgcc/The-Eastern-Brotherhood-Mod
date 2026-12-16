@@ -659,103 +659,103 @@
 	aristocrats = {
 		culture = silesian
 		religion = orthodox
-		size = 1750
+		size = 2100
 	}
 
 	clergymen = {
 		culture = silesian
 		religion = orthodox
-		size = 75 
+		size = 90 
 	}
 
 	artisans = {
 		culture = silesian
 		religion = orthodox
-		size = 500
+		size = 600
 	}
 
 	soldiers = {
 		culture = silesian
 		religion = orthodox
-		size = 100 
+		size = 120 
 	}
 
 	farmers = {
 		culture = silesian
 		religion = orthodox
-		size = 7575  
+		size = 9090  
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 175
+		size = 210
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 1100 
+		size = 1320 
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 17825 
+		size = 21390 
 	}
 
 	clergymen = {
 		culture = silesian
 		religion = catholic
-		size = 675
+		size = 810
 	}
 
 	artisans = {
 		culture = silesian
 		religion = catholic
-		size = 3650
+		size = 4380
 	}
 
 	soldiers = {
 		culture = silesian
 		religion = catholic
-		size = 2000 
+		size = 2400 
 	}
 
 	farmers = {
 		culture = silesian
 		religion = catholic
-		size = 67675
+		size = 81210
 	}
 
 	clergymen = {
 		culture = czech
 		religion = catholic
-		size = 50 
+		size = 60 
 	}
 
 	artisans = {
 		culture = czech
 		religion = catholic
-		size = 500
+		size = 600
 	}
 
 	soldiers = {
 		culture = czech
 		religion = catholic
-		size = 100 
+		size = 120 
 	}
 
 	farmers = {
 		culture = czech
 		religion = catholic
-		size = 9350
+		size = 11220
 	}
 }
 #under the rule of Austria in 1836  
@@ -764,121 +764,121 @@
 	aristocrats = {
 		culture = silesian
 		religion = catholic
-		size = 750  
+		size = 900  
 	}
 
 	officers = {
 		culture = silesian
 		religion = catholic
-		size = 35 
+		size = 42 
 	}
 
 	clergymen = {
 		culture = silesian
 		religion = catholic
-		size = 500 
+		size = 600 
 	}
 
 	artisans = {
 		culture = silesian
 		religion = catholic
-		size = 2500
+		size = 3000
 	}
 
 	soldiers = {
 		culture = silesian
 		religion = catholic
-		size = 500 
+		size = 600 
 	}
 
 	farmers = {
 		culture = silesian
 		religion = catholic
-		size = 35715 
+		size = 42858 
 	}
 	
 	serfs = {
 		culture = silesian
 		religion = catholic
-		size = 10000 
+		size = 12000 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 50  
+		size = 60  
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 250
-	}
-
-	soldiers = {
-		culture = polish
-		religion = catholic
-		size = 250  
-	}
-
-	farmers = {
-		culture = polish
-		religion = catholic
-		size = 1675   
-	}
-	
-	clergymen = {
-		culture = bulgarian
-		religion = catholic
-		size = 1500  
-	}
-
-	artisans = {
-		culture = bulgarian
-		religion = catholic
-		size = 1550 
-	}
-
-	soldiers = {
-		culture = bulgarian
-		religion = catholic
-		size = 4000
-	}
-
-	farmers = {
-		culture = bulgarian
-		religion = catholic
-		size = 25000
-	}
-	
-	clergymen = {
-		culture = bulgarian
-		religion = orthodox
 		size = 300
 	}
 
+	soldiers = {
+		culture = polish
+		religion = catholic
+		size = 300  
+	}
+
+	farmers = {
+		culture = polish
+		religion = catholic
+		size = 2010   
+	}
+	
+	clergymen = {
+		culture = bulgarian
+		religion = catholic
+		size = 1800  
+	}
+
+	artisans = {
+		culture = bulgarian
+		religion = catholic
+		size = 1860 
+	}
+
+	soldiers = {
+		culture = bulgarian
+		religion = catholic
+		size = 4800
+	}
+
+	farmers = {
+		culture = bulgarian
+		religion = catholic
+		size = 30000
+	}
+	
+	clergymen = {
+		culture = bulgarian
+		religion = orthodox
+		size = 360
+	}
+
 	artisans = {
 		culture = bulgarian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	soldiers = {
 		culture = bulgarian
 		religion = orthodox
-		size = 2000
+		size = 2400
 	}
 
 	farmers = {
 		culture = bulgarian
 		religion = orthodox
-		size = 1200
+		size = 1440
 	}
 	
 	farmers = {
 		culture = slovak
 		religion = orthodox
-		size = 30000
+		size = 36000
 	}
 }
 #West Prussia Region (688000) 
@@ -888,85 +888,85 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = orthodox
-		size = 1100
+		size = 1320
 	}
 
 	bureaucrats = {
 		culture = pomeranian
 		religion = orthodox
-		size = 3025
+		size = 3630
 	}
 
 	officers = {
 		culture = pomeranian
 		religion = catholic
-		size = 1100 
+		size = 1320 
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 2365  
+		size = 2838  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = catholic
-		size = 27500
+		size = 33000
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 13200  
+		size = 15840  
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = catholic
-		size = 44220
+		size = 53064
 	}
 	
 	farmers = {
 		culture = western_slavic
 		religion = catholic
-		size = 6050
+		size = 7260
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1100 
+		size = 1320 
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8690
+		size = 10428
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 5500
+		size = 6600
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 11000
+		size = 13200
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 165 
+		size = 198 
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 41250
+		size = 49500
 	}
 }
 #Tuchel (180000/45000 POPS) 
@@ -974,91 +974,91 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = catholic
-		size = 800
+		size = 960
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 250  
+		size = 300  
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 375
+		size = 450
 	}
 
 	serfs = {
 		culture = pomeranian
 		religion = catholic
-		size = 63825
+		size = 76590
 	}
 
 	serfs = {
 		culture = pomeranian
 		religion = orthodox
-		size = 10000
+		size = 12000
 	}
 
 		clergymen = {
 		culture = western_slavic
 		religion = catholic
-		size = 50  
+		size = 60  
 	}
 
 	farmers = {
 		culture = western_slavic
 		religion = catholic
-		size = 3200
+		size = 3840
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = orthodox
-		size = 15  
+		size = 18  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = orthodox
-		size = 50
+		size = 60
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 10   
+		size = 12   
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 925  
+		size = 1110  
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 100 
+		size = 120 
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 2200
+		size = 2640
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 75 
+		size = 90 
 	}
 
 	farmers = {
 		culture = pruski
 		religion = orthodox
-		size = 13425
+		size = 16110
 	}
 }
 #Deutsche Krone (128000/32000 POPS) 
@@ -1066,55 +1066,55 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = catholic
-		size = 625
+		size = 750
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 175  
+		size = 210  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = catholic
-		size = 1250
+		size = 1500
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	serfs = {
 		culture = pomeranian
 		religion = catholic
-		size = 25950
+		size = 31140
 	}
 
 	clergymen = {
 		culture = western_slavic
 		religion = orthodox
-		size = 50
+		size = 60
 	}
 
 	artisans = {
 		culture = western_slavic
 		religion = orthodox
-		size = 350
+		size = 420
 	}
 
 	soldiers = {
 		culture = western_slavic
 		religion = orthodox
-		size = 75  
+		size = 90  
 	}
 
 	farmers = {
 		culture = western_slavic
 		religion = orthodox
-		size = 2625
+		size = 3150
 	}
 }
 #Elbing (148000/37000 POPS) 
@@ -1122,55 +1122,55 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = catholic
-		size = 700
+		size = 840
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 125  
+		size = 150  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = catholic
-		size = 1400
+		size = 1680
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	farmers = {
 		culture = pruski
 		religion = orthodox
-		size = 24425 
+		size = 29310 
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 75 
+		size = 90 
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 450
+		size = 540
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 1000
+		size = 1200
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 7475
+		size = 8970
 	}
 }
 #Torun (156000/44000 POPS) 
@@ -1178,91 +1178,91 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = catholic
-		size = 850
+		size = 1020
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = catholic
-		size = 125  
+		size = 150  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = catholic
-		size = 800
+		size = 960
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = catholic
-		size = 175  
+		size = 210  
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = catholic
-		size = 13900 
+		size = 16680 
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 5  
+		size = 6  
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 145
+		size = 174
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = orthodox
-		size = 25  
+		size = 30  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 25   
+		size = 30   
 	}
 
 	serfs = {
 		culture = pomeranian
 		religion = orthodox
-		size = 1850  
+		size = 2220  
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 225 
+		size = 270 
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 1300
+		size = 1560
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 250 
+		size = 300 
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 24225 
+		size = 29070 
 	}
 }
 #East Prussia Region (396000) #see Russia.txt and Lithuania.txt for balance of region
@@ -1272,79 +1272,79 @@
 	aristocrats = {
 		culture = pruski
 		religion = orthodox
-		size = 2000 
+		size = 2400 
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = catholic
-		size = 550   
+		size = 660   
 	}
 
 	artisans = {
 		culture = pruski
 		religion = catholic
-		size = 12900
+		size = 15480
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = catholic
-		size = 2000
+		size = 2400
 	}
 
 	farmers = {
 		culture = pruski
 		religion = orthodox
-		size = 30550
+		size = 36660
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = catholic
-		size = 325 
+		size = 390 
 	}
 
 	artisans = {
 		culture = pruski
 		religion = catholic
-		size = 1800
+		size = 2160
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 42875  
+		size = 51450  
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = catholic
-		size = 75 
+		size = 90 
 	}
 
 	artisans = {
 		culture = pruski
 		religion = catholic
-		size = 250
+		size = 300
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = catholic
-		size = 50 
+		size = 60 
 	}
 
 	farmers = {
 		culture = pruski
 		religion = catholic
-		size = 4625 
+		size = 5550 
 	}
 }
 #Posen-Wielkopolska Region (1704000)  
@@ -1354,109 +1354,109 @@
 	aristocrats = {
 		culture = polish
 		religion = catholic
-		size = 2000 
+		size = 2400 
 	}
  
 	bureaucrats = {
 		culture = polish
 		religion = catholic
-		size = 700 
+		size = 840 
 	}
 
 	officers = {
 		culture = polish
 		religion = catholic
-		size = 350   
+		size = 420   
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 325  
+		size = 390  
 	}
 
 	serfs = {
 		culture = polish
 		religion = catholic
-		size = 2650
+		size = 3180
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 26825
+		size = 32190
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 2175   
+		size = 2610   
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 1750
+		size = 2100
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 175    
+		size = 210    
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 15190  
+		size = 18228  
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 25   
+		size = 30   
 	}
 
 	serfs = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1475
+		size = 1770
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 500 
+		size = 600 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 700 
+		size = 840 
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 4000
+		size = 4800
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 12000
+		size = 14400
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 74800
+		size = 89760
 	}
 }
 #Bromberg (212000/53000 POPS) 
@@ -1464,104 +1464,104 @@
 	aristocrats = {
 		culture = pomeranian
 		religion = orthodox
-		size = 800 
+		size = 960 
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = orthodox
-		size = 200   
+		size = 240   
 	}
 
 	serfs = {
 		culture = pomeranian
 		religion = orthodox
-		size = 1050
+		size = 1260
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 1150   
+		size = 1380   
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 20150
+		size = 24180
 	}
 
 	clergymen = {
 		culture = pomeranian
 		religion = orthodox
-		size = 50  
+		size = 60  
 	}
 
 	artisans = {
 		culture = pomeranian
 		religion = orthodox
-		size = 350
+		size = 420
 	}
 
 	soldiers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 75    
+		size = 90    
 	}
 
 	farmers = {
 		culture = pomeranian
 		religion = orthodox
-		size = 6525  
+		size = 7830  
 	}
 
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 20   
+		size = 24   
 	}
 
 	clerks = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1230
+		size = 1476
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 250 
+		size = 300 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 225 
+		size = 270 
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 1200
+		size = 1440
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 30000
+		size = 36000
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 200 
+		size = 240 
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 22375
+		size = 26850
 	}
 }
 #Gniezno (456000/116000 POPS) 
@@ -1569,98 +1569,98 @@
 	aristocrats = {
 		culture = polish
 		religion = catholic
-		size = 1750 
+		size = 2100 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 125   
+		size = 150   
 	}
 
 	serfs = {
 		culture = polish
 		religion = catholic
-		size = 750
+		size = 900
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 1000
+		size = 1200
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 12125
+		size = 14550
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 100 
+		size = 120 
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 500
+		size = 600
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100    
+		size = 120    
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 9300   
+		size = 11160   
 	}
 
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 25   
+		size = 30   
 	}
 
 	serfs = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1225
+		size = 1470
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 500 
+		size = 600 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 825
+		size = 990
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 4500
+		size = 5400
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 2000
+		size = 2400
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 89625
+		size = 107550
 	}
 }
 #under the rule of Russia in 1836 (496000) 
@@ -1669,115 +1669,115 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 1500 
+		size = 1800 
 	}
 
 	bureaucrats = {
 		culture = polish
 		religion = orthodox
-		size = 225  
+		size = 270  
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 425 
+		size = 510 
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 2000
+		size = 2400
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 47850
+		size = 57420
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 5000
+		size = 6000
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 100
-	}
-	
-	soldiers = {
-		culture = polish
-		religion = catholic
-		size = 100
-	}
-
-	serfs = {
-		culture = polish
-		religion = catholic
-		size = 500
-	}
-
-	farmers = {
-		culture = polish
-		religion = catholic
-		size = 9425 
-	}
-
-	clergymen = {
-		culture = volga_german
-		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
+		culture = polish
+		religion = catholic
+		size = 120
+	}
+
+	serfs = {
+		culture = polish
+		religion = catholic
+		size = 600
+	}
+
+	farmers = {
+		culture = polish
+		religion = catholic
+		size = 11310 
+	}
+
+	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
+	}
+	
+	soldiers = {
+		culture = volga_german
+		religion = catholic
+		size = 120
 	}
 
 	serfs = {
 		culture = volga_german
 		religion = catholic
-		size = 225
+		size = 270
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 3700
+		size = 4440
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	serfs = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2050  
+		size = 2460  
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3000 
+		size = 3600 
 	}
 }
 #Kalicz (252000/63000 POPS) 
@@ -1785,109 +1785,109 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 1450 
+		size = 1740 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 500 
+		size = 600 
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 2600
+		size = 3120
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 50000 
+		size = 60000 
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 5000 
+		size = 6000 
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	serfs = {
 		culture = polish
 		religion = catholic
-		size = 150
+		size = 180
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 2800
+		size = 3360
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	serfs = {
 		culture = volga_german
 		religion = catholic
-		size = 200
+		size = 240
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 3750  
+		size = 4500  
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	serfs = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1600
+		size = 1920
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2325  
+		size = 2790  
 	}
 
 }
@@ -1898,139 +1898,139 @@
 	aristocrats = {
 		culture = galicja
 		religion = orthodox
-		size = 2678
+		size = 3214
 	}
 
 	bureaucrats = {
 		culture = galicja
 		religion = orthodox
-		size = 382
+		size = 458
 	}
 
 	officers = {
 		culture = galicja
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	clergymen = {
 		culture = galicja
 		religion = orthodox
-		size = 1572
+		size = 1886
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 7905
+		size = 9486
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = orthodox
-		size = 1700
+		size = 2040
 	}
 
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 143692
+		size = 172430
 	}
 
 	clergymen = {
 		culture = ukrainian
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	artisans = {
 		culture = ukrainian
 		religion = orthodox
-		size = 340
+		size = 408
 	}
 
 	soldiers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	farmers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 6290
+		size = 7548
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 170
+		size = 204
 	}
 	
 	aristocrats = {
 		culture = ashkenazi
 		religion = jewish
-		size = 170
+		size = 204
 	}
 	
 	officers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 170
+		size = 204
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 6120
+		size = 7344
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 170
+		size = 204
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 7225
+		size = 8670
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 	
 	officers = {
 		culture = polish
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 	
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 170
+		size = 204
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 1564
+		size = 1877
 	}
 }
 #under the rule of Austria in 1836
@@ -2039,153 +2039,37 @@
 	aristocrats = {
 		culture = galicja
 		religion = catholic
-		size = 3450
+		size = 4140
 	}
 
 	bureaucrats = {
 		culture = galicja
 		religion = catholic
-		size = 275
+		size = 330
 	}
 
 	officers = {
 		culture = galicja
 		religion = catholic
-		size = 300
+		size = 360
 	}
 
 	clergymen = {
 		culture = galicja
 		religion = catholic
-		size = 1150
+		size = 1380
 	}
 
 	artisans = {
 		culture = galicja
 		religion = catholic
-		size = 5750
+		size = 6900
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = catholic
-		size = 1150
-	}
-
-	farmers = {
-		culture = galicja
-		religion = catholic
-		size = 50000
-	}
-	
-	serfs = {
-		culture = gypsy
-		religion = catholic
-		size = 2925
-	}
-	
-	serfs = {
-		culture = galicja
-		religion = catholic
-		size = 50000
-	}
-
-	clergymen = {
-		culture = ukrainian
-		religion = catholic
-		size = 175
-	}
-
-	artisans = {
-		culture = ukrainian
-		religion = catholic
-		size = 450
-	}
-
-	soldiers = {
-		culture = ukrainian
-		religion = catholic
-		size = 175
-	}
-
-	farmers = {
-		culture = ukrainian
-		religion = catholic
-		size = 18200
-	}
-
-	clergymen = {
-		culture = ashkenazi
-		religion = jewish
-		size = 125
-	}
-
-	artisans = {
-		culture = ashkenazi
-		religion = jewish
-		size = 4550
-	}
-
-	soldiers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 125
-	}
-
-	farmers = {
-		culture = ashkenazi
-		religion = jewish
-		size = 8200
-	}
-
-	clergymen = {
-		culture = polish
-		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = polish
-		religion = catholic
-		size = 100
-	}
-
-	soldiers = {
-		culture = polish
-		religion = catholic
-		size = 25
-	}
-
-	farmers = {
-		culture = polish
-		religion = catholic
-		size = 1825
-	}
-}
-#Tarnow (616000/154000 POPS)
-714 = {
-	aristocrats = {
-		culture = galicja
-		religion = catholic
-		size = 3500
-	}
-
-	clergymen = {
-		culture = galicja
-		religion = catholic
-		size = 1425
-	}
-
-	artisans = {
-		culture = galicja
-		religion = catholic
-		size = 7250
-	}
-
-	soldiers = {
-		culture = galicja
-		religion = catholic
-		size = 1450
+		size = 1380
 	}
 
 	farmers = {
@@ -2193,65 +2077,181 @@
 		religion = catholic
 		size = 60000
 	}
-
+	
 	serfs = {
 		culture = gypsy
 		religion = catholic
-		size = 1375
+		size = 3510
 	}
 	
 	serfs = {
 		culture = galicja
 		religion = catholic
-		size = 70000
+		size = 60000
+	}
+
+	clergymen = {
+		culture = ukrainian
+		religion = catholic
+		size = 210
+	}
+
+	artisans = {
+		culture = ukrainian
+		religion = catholic
+		size = 540
+	}
+
+	soldiers = {
+		culture = ukrainian
+		religion = catholic
+		size = 210
+	}
+
+	farmers = {
+		culture = ukrainian
+		religion = catholic
+		size = 21840
+	}
+
+	clergymen = {
+		culture = ashkenazi
+		religion = jewish
+		size = 150
+	}
+
+	artisans = {
+		culture = ashkenazi
+		religion = jewish
+		size = 5460
+	}
+
+	soldiers = {
+		culture = ashkenazi
+		religion = jewish
+		size = 150
+	}
+
+	farmers = {
+		culture = ashkenazi
+		religion = jewish
+		size = 9840
+	}
+
+	clergymen = {
+		culture = polish
+		religion = catholic
+		size = 60
+	}
+
+	artisans = {
+		culture = polish
+		religion = catholic
+		size = 120
+	}
+
+	soldiers = {
+		culture = polish
+		religion = catholic
+		size = 30
+	}
+
+	farmers = {
+		culture = polish
+		religion = catholic
+		size = 2190
+	}
+}
+#Tarnow (616000/154000 POPS)
+714 = {
+	aristocrats = {
+		culture = galicja
+		religion = catholic
+		size = 4200
+	}
+
+	clergymen = {
+		culture = galicja
+		religion = catholic
+		size = 1710
+	}
+
+	artisans = {
+		culture = galicja
+		religion = catholic
+		size = 8700
+	}
+
+	soldiers = {
+		culture = galicja
+		religion = catholic
+		size = 1740
+	}
+
+	farmers = {
+		culture = galicja
+		religion = catholic
+		size = 72000
+	}
+
+	serfs = {
+		culture = gypsy
+		religion = catholic
+		size = 1650
+	}
+	
+	serfs = {
+		culture = galicja
+		religion = catholic
+		size = 84000
 	}
 	
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 75
+		size = 90
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3600
+		size = 4320
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 75
+		size = 90
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4250
+		size = 5100
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 20
+		size = 24
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 50
+		size = 60
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 10
+		size = 12
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 920
+		size = 1104
 	}
 }
 #under the rule of Russia in 1836 (1368000)
@@ -2260,73 +2260,73 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 2525
+		size = 3030
 	}
 
 	bureaucrats = {
 		culture = polish
 		religion = orthodox
-		size = 825
+		size = 990
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 950
+		size = 1140
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 4900
+		size = 5880
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 48500
+		size = 58200
 	}
 
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 20100
+		size = 24120
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 20000
+		size = 24000
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4550
+		size = 5460
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8325
+		size = 9990
 	}
 }
 #Lublin (476000/119000 POPS)
@@ -2334,115 +2334,115 @@
 	aristocrats = {
 		culture = galicja
 		religion = orthodox
-		size = 2700
+		size = 3240
 	}
 	
 	officers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 825
+		size = 990
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 4200
+		size = 5040
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 36275
+		size = 43530
 	}
 	
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 40000
+		size = 48000
 	}
 	
 	aristocrats = {
 		culture = ukrainian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 	
 	officers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 	
 	clergymen = {
 		culture = galicja
 		religion = orthodox
-		size = 200
+		size = 240
 	}
 	
 	soldiers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 1100
+		size = 1320
 	}
 
 	farmers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 20700
+		size = 24840
 	}
 	
 	aristocrats = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	officers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4550
+		size = 5460
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8325
+		size = 9990
 	}
 }
 #Kielce (448000/112000 POPS)
@@ -2450,85 +2450,85 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 9550
+		size = 11460
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 10950
+		size = 13140
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 4125
+		size = 4950
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 14900
+		size = 17880
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 49600
+		size = 59520
 	}
 	
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 100000
+		size = 120000
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 125
+		size = 150
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 400
+		size = 480
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 585
+		size = 702
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4550
+		size = 5460
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8325
+		size = 9990
 	}
 }
 #Galicia Region (596000) #see Ukraine.txt for balance of region 
@@ -2538,115 +2538,115 @@
 	clergymen = {
 		culture = ukrainian
 		religion = orthodox
-		size = 175
+		size = 210
 	}
 
 	artisans = {
 		culture = ukrainian
 		religion = orthodox
-		size = 950
+		size = 1140
 	}
 
 	soldiers = {
 		culture = ukrainian
 		religion = orthodox
-		size = 175
+		size = 210
 	}
 
 	serfs = {
 		culture = ukrainian
 		religion = orthodox
-		size = 17700
+		size = 21240
 	}
 
 	aristocrats = {
 		culture = galicja
 		religion = orthodox
-		size = 3400
+		size = 4080
 	}
 
 	clergymen = {
 		culture = galicja
 		religion = orthodox
-		size = 1175
+		size = 1410
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 5750
+		size = 6900
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = orthodox
-		size = 1150
+		size = 1380
 	}
 
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 60000
+		size = 72000
 	}
 	
 	serfs = {
 		culture = gypsy
 		religion = orthodox
-		size = 3525
+		size = 4230
 	}
 	
 	serfs = {
 		culture = galicja
 		religion = orthodox
-		size = 50000
+		size = 60000
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4550
+		size = 5460
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8225
+		size = 9870
 	}
 
 	clergymen = {
 		culture = galicja
 		religion = orthodox
-		size = 50
+		size = 60
 	}
 
 	artisans = {
 		culture = galicja
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	soldiers = {
 		culture = galicja
 		religion = orthodox
-		size = 25
+		size = 30
 	}
 
 	farmers = {
 		culture = galicja
 		religion = orthodox
-		size = 1825
+		size = 2190
 	}
 }
 #Mazovia Region (2224000)
@@ -2656,176 +2656,176 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 4250
+		size = 5100
 	}
 
 	bureaucrats = {
 		culture = polish
 		religion = orthodox
-		size = 3500
+		size = 4200
 	}
 
 	officers = {
 		culture = polish
 		religion = orthodox
-		size = 2550
+		size = 3060
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 1500
+		size = 1800
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 10000
+		size = 12000
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 11100
+		size = 13320
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 71950
+		size = 86340
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 1500
+		size = 1800
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 154000
+		size = 184800
 	}
 	
 	officers = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 3000
+		size = 3600
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 1500
+		size = 1800
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 8000
+		size = 9600
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 2400
+		size = 2880
 	}
 	
 	aristocrats = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 200
+		size = 240
 	}
 	
 	officers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	craftsmen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 5000
+		size = 6000
 	}
 
 	craftsmen = {
 		culture = polish
 		religion = catholic
-		size = 24000
+		size = 28800
 	}
 	
 	craftsmen = {
 		culture = polish
 		religion = orthodox
-		size = 500
+		size = 600
 	}
 
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 10000
+		size = 12000
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 200
+		size = 240
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 10600
+		size = 12720
 	}
 	
 	aristocrats = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	officers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = catholic
-		size = 2500
+		size = 3000
 	}
 
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 3400
+		size = 4080
 	}
 }
 #Suwalki (196000/49000 POPS)
@@ -2833,85 +2833,85 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 1150
+		size = 1380
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 375
+		size = 450
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 1900
+		size = 2280
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 375
+		size = 450
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 50625
+		size = 60750
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 5000
+		size = 6000
 	}
 
 	clergymen = {
 		culture = lithuanian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = orthodox
-		size = 250
+		size = 300
 	}
 
 	soldiers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = lithuanian
 		religion = orthodox
-		size = 4625
+		size = 5550
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2000
+		size = 2400
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2900
+		size = 3480
 	}
 }
 #Plock (396000/99000 POPS)
@@ -2919,85 +2919,85 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 2050
+		size = 2460
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 3875
+		size = 4650
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 14400
+		size = 17280
 	}
 
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 3900
+		size = 4680
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 40675
+		size = 48810
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 80000
+		size = 96000
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 3500
+		size = 4200
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4425
+		size = 5310
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = catholic
-		size = 275
+		size = 330
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 2690
+		size = 3228
 	}
 }
 #Lomza (200000/50000 POPS)
@@ -3005,61 +3005,61 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 1150
+		size = 1380
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 425
+		size = 510
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 2150
+		size = 2580
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 50275
+		size = 60330
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 5000
+		size = 6000
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2250
+		size = 2700
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 5700
+		size = 6840
 	}
 }
 #Skierniewicz (436000/109000 POPS)
@@ -3067,85 +3067,85 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 2500
+		size = 3000
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 925
+		size = 1110
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 4750
+		size = 5700
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 46825
+		size = 56190
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 40000
+		size = 48000
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 5000
+		size = 6000
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 6900
+		size = 8280
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = volga_german
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = catholic
-		size = 250
+		size = 300
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = catholic
-		size = 1725
+		size = 2070
 	}
 }
 #Siedlice (472000/118000 POPS)
@@ -3153,67 +3153,67 @@
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 2700
+		size = 3240
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 6000
+		size = 7200
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 5100
+		size = 6120
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 5250
+		size = 6300
 	}
 	
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 12000
+		size = 14400
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 46050
+		size = 55260
 	}
 	
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 50000
+		size = 60000
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 125
+		size = 150
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 4675
+		size = 5610
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8200
+		size = 9840
 	}
 }
 #Podlachia Region (320000)  #see Belarus.txt for balance of region
@@ -3223,121 +3223,121 @@
 	clergymen = {
 		culture = byelorussian
 		religion = orthodox
-		size = 325
+		size = 390
 	}
 
 	artisans = {
 		culture = byelorussian
 		religion = orthodox
-		size = 250
+		size = 300
 	}
 	
 	soldiers = {
 		culture = byelorussian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = byelorussian
 		religion = orthodox
-		size = 19275
+		size = 23130
 	}
 
 	aristocrats = {
 		culture = polish
 		religion = orthodox
-		size = 1900
+		size = 2280
 	}
 
 	clergymen = {
 		culture = polish
 		religion = orthodox
-		size = 250
+		size = 300
 	}
 	
 	soldiers = {
 		culture = polish
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 1500
+		size = 1800
 	}
 
 	serfs = {
 		culture = polish
 		religion = orthodox
-		size = 25500
+		size = 30600
 	}
 
 	clergymen = {
 		culture = byelorussian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 	
 	soldiers = {
 		culture = byelorussian
 		religion = orthodox
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = byelorussian
 		religion = orthodox
-		size = 750
+		size = 900
 	}
 
 	farmers = {
 		culture = byelorussian
 		religion = orthodox
-		size = 12350
+		size = 14820
 	}
 
 	farmers = {
 		culture = polish
 		religion = orthodox
-		size = 4525
+		size = 5430
 	}
 
 	artisans = {
 		culture = polish
 		religion = orthodox
-		size = 250
+		size = 300
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1250
+		size = 1500
 	}
 	
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 120
 	}
 
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 8575
+		size = 10290
 	}
 
 	farmers = {
 		culture = tatar
 		religion = sunni
-		size = 3400
+		size = 4080
 	}
 
 }

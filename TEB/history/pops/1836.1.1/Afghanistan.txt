@@ -151,97 +151,237 @@
 	aristocrats = {
 		culture = pashtun
 		religion = sunni
-		size = 1600
+		size = 608
 	}
 
 	clergymen = {
 		culture = pashtun
 		religion = sunni
-		size = 813
+		size = 309
 	}
 
 	artisans = {
 		culture = pashtun
 		religion = sunni
-		size = 1650
+		size = 626
 	}
 
 	soldiers = {
 		culture = pashtun
 		religion = sunni
-		size = 825
+		size = 313
 	}
 
 	farmers = {
 		culture = pashtun
 		religion = sunni
-		size = 70112
+		size = 26621
 	}
 
 	aristocrats = {
 		culture = tajik
 		religion = sunni
-		size = 750
+		size = 285
 	}
 
 	clergymen = {
 		culture = tajik
 		religion = sunni
-		size = 388
+		size = 147
 	}
 
 	artisans = {
 		culture = tajik
 		religion = sunni
-		size = 1900
+		size = 721
 	}
 
 	soldiers = {
 		culture = tajik
 		religion = sunni
-		size = 375
+		size = 142
 	}
 
 	farmers = {
 		culture = tajik
 		religion = sunni
-		size = 34587
+		size = 13132
 	}
 
 	aristocrats = {
 		culture = hazara
 		religion = shiite
-		size = 150
+		size = 90
 	}
 
 	clergymen = {
 		culture = hazara
 		religion = shiite
-		size = 88
+		size = 53
 	}
 
 	artisans = {
 		culture = hazara
 		religion = shiite
-		size = 500
+		size = 300
 	}
 
 	soldiers = {
 		culture = hazara
 		religion = shiite
-		size = 100
+		size = 60
 	}
 
 	farmers = {
 		culture = hazara
 		religion = shiite
-		size = 6162
+		size = 3697
 	}
 
 	slaves = {
 		culture = pashtun
 		religion = sunni
-		size = 15000
+		size = 5695
+	}
+	aristocrats = {
+		culture = turkmen
+		religion = sunni
+		size = 405
+	}
+	clergymen = {
+		culture = turkmen
+		religion = sunni
+		size = 206
+	}
+	artisans = {
+		culture = turkmen
+		religion = sunni
+		size = 418
+	}
+	soldiers = {
+		culture = turkmen
+		religion = sunni
+		size = 209
+	}
+	farmers = {
+		culture = turkmen
+		religion = sunni
+		size = 17747
+	}
+	aristocrats = {
+		culture = turkmen
+		religion = sunni
+		size = 190
+	}
+	clergymen = {
+		culture = turkmen
+		religion = sunni
+		size = 98
+	}
+	artisans = {
+		culture = turkmen
+		religion = sunni
+		size = 481
+	}
+	soldiers = {
+		culture = turkmen
+		religion = sunni
+		size = 95
+	}
+	farmers = {
+		culture = turkmen
+		religion = sunni
+		size = 8755
+	}
+	aristocrats = {
+		culture = turkmen
+		religion = shiite
+		size = 405
+	}
+	clergymen = {
+		culture = turkmen
+		religion = shiite
+		size = 211
+	}
+	artisans = {
+		culture = turkmen
+		religion = shiite
+		size = 721
+	}
+	soldiers = {
+		culture = turkmen
+		religion = shiite
+		size = 216
+	}
+	farmers = {
+		culture = turkmen
+		religion = shiite
+		size = 17843
+	}
+	slaves = {
+		culture = turkmen
+		religion = sunni
+		size = 3797
+	}
+	aristocrats = {
+		culture = pashtun
+		religion = shiite
+		size = 352
+	}
+	clergymen = {
+		culture = pashtun
+		religion = shiite
+		size = 179
+	}
+	artisans = {
+		culture = pashtun
+		religion = shiite
+		size = 364
+	}
+	soldiers = {
+		culture = pashtun
+		religion = shiite
+		size = 182
+	}
+	farmers = {
+		culture = pashtun
+		religion = shiite
+		size = 15446
+	}
+	aristocrats = {
+		culture = tajik
+		religion = shiite
+		size = 165
+	}
+	clergymen = {
+		culture = tajik
+		religion = shiite
+		size = 86
+	}
+	artisans = {
+		culture = tajik
+		religion = shiite
+		size = 419
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 83
+	}
+	farmers = {
+		culture = tajik
+		religion = shiite
+		size = 7620
+	}
+	slaves = {
+		culture = pashtun
+		religion = shiite
+		size = 3305
+	}
+	slaves = {
+		culture = turkmen
+		religion = shiite
+		size = 2203
 	}
 }
 #Herat (324000/81000 POPS)
@@ -249,97 +389,177 @@
 	aristocrats = {
 		culture = pashtun
 		religion = sunni
-		size = 825
+		size = 495
 	}
 	
 	bureaucrats = {
 		culture = pashtun
 		religion = sunni
-		size = 375
+		size = 225
 	}
 
 	clergymen = {
 		culture = pashtun
 		religion = sunni
-		size = 375
+		size = 225
 	}
 
 	artisans = {
 		culture = pashtun
 		religion = sunni
-		size = 2050
+		size = 1230
 	}
 
 	soldiers = {
 		culture = pashtun
 		religion = sunni
-		size = 1000
+		size = 600
 	}
 
 	farmers = {
 		culture = pashtun
 		religion = sunni
-		size = 34650
+		size = 20790
 	}
 
 	aristocrats = {
 		culture = tajik
 		religion = sunni
-		size = 50
+		size = 30
 	}
 
 	clergymen = {
 		culture = tajik
 		religion = sunni
-		size = 238
+		size = 143
 	}
 
 	soldiers = {
 		culture = tajik
 		religion = sunni
-		size = 1000
+		size = 600
 	}
 
 	farmers = {
 		culture = tajik
 		religion = sunni
-		size = 14912
+		size = 8947
 	}
 	
 	aristocrats = {
 		culture = persian
 		religion = sunni
-		size = 700
+		size = 420
 	}
 
 	clergymen = {
 		culture = persian
 		religion = sunni
-		size = 200
+		size = 120
 	}
 
 	artisans = {
 		culture = persian
 		religion = sunni
-		size = 2000
+		size = 1200
 	}
 
 	soldiers = {
 		culture = persian
 		religion = sunni
-		size = 3000
+		size = 1800
 	}
 
 	farmers = {
 		culture = persian
 		religion = sunni
-		size = 15000
+		size = 9000
 	}
 
 	slaves = {
 		culture = uzbek
 		religion = sunni
-		size = 6500
+		size = 3900
+	}
+	aristocrats = {
+		culture = pashtun
+		religion = shiite
+		size = 330
+	}
+	bureaucrats = {
+		culture = pashtun
+		religion = shiite
+		size = 150
+	}
+	clergymen = {
+		culture = pashtun
+		religion = shiite
+		size = 150
+	}
+	artisans = {
+		culture = pashtun
+		religion = shiite
+		size = 820
+	}
+	soldiers = {
+		culture = pashtun
+		religion = shiite
+		size = 400
+	}
+	farmers = {
+		culture = pashtun
+		religion = shiite
+		size = 13860
+	}
+	aristocrats = {
+		culture = tajik
+		religion = shiite
+		size = 20
+	}
+	clergymen = {
+		culture = tajik
+		religion = shiite
+		size = 95
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 400
+	}
+	farmers = {
+		culture = tajik
+		religion = shiite
+		size = 5965
+	}
+	aristocrats = {
+		culture = persian
+		religion = shiite
+		size = 280
+	}
+	clergymen = {
+		culture = persian
+		religion = shiite
+		size = 80
+	}
+	artisans = {
+		culture = persian
+		religion = shiite
+		size = 800
+	}
+	soldiers = {
+		culture = persian
+		religion = shiite
+		size = 1200
+	}
+	farmers = {
+		culture = persian
+		religion = shiite
+		size = 6000
+	}
+	slaves = {
+		culture = uzbek
+		religion = shiite
+		size = 2600
 	}
 }
 #Bamyan (412000/103000 POPS)
@@ -347,127 +567,127 @@
 	aristocrats = {
 		culture = pashtun
 		religion = sunni
-		size = 325
+		size = 468
 	}
 
 	clergymen = {
 		culture = pashtun
 		religion = sunni
-		size = 175
+		size = 252
 	}
 
 	artisans = {
 		culture = pashtun
 		religion = sunni
-		size = 850
+		size = 1224
 	}
 
 	soldiers = {
 		culture = pashtun
 		religion = sunni
-		size = 1000
+		size = 1440
 	}
 
 	farmers = {
 		culture = pashtun
 		religion = sunni
-		size = 14650
+		size = 21096
 	}
 
 	aristocrats = {
 		culture = tajik
 		religion = sunni
-		size = 250
+		size = 360
 	}
 
 	clergymen = {
 		culture = tajik
 		religion = sunni
-		size = 138
+		size = 199
 	}
 
 	artisans = {
 		culture = tajik
 		religion = sunni
-		size = 700
+		size = 1008
 	}
 
 	soldiers = {
 		culture = tajik
 		religion = sunni
-		size = 1000
+		size = 1440
 	}
 
 	farmers = {
 		culture = tajik
 		religion = sunni
-		size = 11912
+		size = 17153
 	}
 
 	aristocrats = {
 		culture = hazara
 		religion = shiite
-		size = 1050
+		size = 1512
 	}
 
 	clergymen = {
 		culture = hazara
 		religion = shiite
-		size = 500
+		size = 720
 	}
 
 	artisans = {
 		culture = hazara
 		religion = shiite
-		size = 2700
+		size = 3888
 	}
 
 	soldiers = {
 		culture = hazara
 		religion = shiite
-		size = 525
+		size = 756
 	}
 
 	farmers = {
 		culture = hazara
 		religion = shiite
-		size = 49225
+		size = 70884
 	}
 
 	aristocrats = {
 		culture = hazara
 		religion = sunni
-		size = 350
+		size = 504
 	}
 
 	clergymen = {
 		culture = hazara
 		religion = sunni
-		size = 188
+		size = 271
 	}
 
 	artisans = {
 		culture = hazara
 		religion = sunni
-		size = 850
+		size = 1224
 	}
 
 	soldiers = {
 		culture = hazara
 		religion = sunni
-		size = 1000
+		size = 1440
 	}
 
 	farmers = {
 		culture = hazara
 		religion = sunni
-		size = 12612
+		size = 18161
 	}
 
 	slaves = {
 		culture = uzbek
 		religion = sunni
-		size = 8500
+		size = 12240
 	}
 }
 #Farrah (464000/116000 POPS)
@@ -725,85 +945,155 @@
 	aristocrats = {
 		culture = uzbek
 		religion = sunni
-		size = 125
+		size = 44
 	}
 
 	clergymen = {
 		culture = uzbek
 		religion = sunni
-		size = 100
+		size = 35
 	}
 	
 	bureaucrats = {
 		culture = uzbek
 		religion = sunni
-		size = 300
+		size = 105
 	}
 
 	artisans = {
 		culture = uzbek
 		religion = sunni
-		size = 350
+		size = 123
 	}
 	
 	officers = {
 		culture = uzbek
 		religion = sunni
-		size = 100
+		size = 35
 	}
 
 	soldiers = {
 		culture = uzbek
 		religion = sunni
-		size = 1000
+		size = 350
 	}
 
 	farmers = {
 		culture = uzbek
 		religion = sunni
-		size = 5512
+		size = 1929
 	}
 
 	aristocrats = {
 		culture = tajik
 		religion = sunni
-		size = 1650
+		size = 578
 	}
 
 	clergymen = {
 		culture = tajik
 		religion = sunni
-		size = 775
+		size = 271
 	}
 
 	artisans = {
 		culture = tajik
 		religion = sunni
-		size = 3750
+		size = 1312
 	}
 	
 	officers = {
 		culture = tajik
 		religion = sunni
-		size = 100
+		size = 35
 	}
 
 	soldiers = {
 		culture = tajik
 		religion = sunni
-		size = 4000
+		size = 1400
 	}
 
 	farmers = {
 		culture = tajik
 		religion = sunni
-		size = 62825
+		size = 21988
 	}
 
 	slaves = {
 		culture = tajik
 		religion = sunni
-		size = 6000
+		size = 2100
 	}
 
+	aristocrats = {
+		culture = uzbek
+		religion = shiite
+		size = 81
+	}
+	clergymen = {
+		culture = uzbek
+		religion = shiite
+		size = 65
+	}
+	bureaucrats = {
+		culture = uzbek
+		religion = shiite
+		size = 195
+	}
+	artisans = {
+		culture = uzbek
+		religion = shiite
+		size = 227
+	}
+	officers = {
+		culture = uzbek
+		religion = shiite
+		size = 65
+	}
+	soldiers = {
+		culture = uzbek
+		religion = shiite
+		size = 650
+	}
+	farmers = {
+		culture = uzbek
+		religion = shiite
+		size = 3583
+	}
+	aristocrats = {
+		culture = tajik
+		religion = shiite
+		size = 1072
+	}
+	clergymen = {
+		culture = tajik
+		religion = shiite
+		size = 504
+	}
+	artisans = {
+		culture = tajik
+		religion = shiite
+		size = 2438
+	}
+	officers = {
+		culture = tajik
+		religion = shiite
+		size = 65
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 2600
+	}
+	farmers = {
+		culture = tajik
+		religion = shiite
+		size = 40837
+	}
+	slaves = {
+		culture = tajik
+		religion = shiite
+		size = 3900
+	}
 }

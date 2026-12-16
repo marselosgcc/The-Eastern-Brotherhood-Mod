@@ -5,109 +5,109 @@
 	aristocrats = {
 		culture = fon
 		religion = fetishist
-		size = 1950
+		size = 2925
 	}
 
 	clergymen = {
 		culture = fon
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	artisans = {
 		culture = fon
 		religion = fetishist
-		size = 4100
+		size = 6150
 	}
 
 	soldiers = {
 		culture = fon
-		religion = fetishist
-		size = 1000
-	}
-
-	farmers = {
-		culture = fon
-		religion = fetishist
-		size = 59950
-	}
-
-	slaves = {
-		culture = fon
-		religion = fetishist
-		size = 4000
-	}
-
-	aristocrats = {
-		culture = east_kwa
-		religion = fetishist
-		size = 550
-	}
-
-	clergymen = {
-		culture = east_kwa
-		religion = fetishist
-		size = 300
-	}
-
-	artisans = {
-		culture = east_kwa
 		religion = fetishist
 		size = 1500
 	}
 
+	farmers = {
+		culture = fon
+		religion = fetishist
+		size = 89925
+	}
+
+	slaves = {
+		culture = fon
+		religion = fetishist
+		size = 6000
+	}
+
+	aristocrats = {
+		culture = east_kwa
+		religion = fetishist
+		size = 825
+	}
+
+	clergymen = {
+		culture = east_kwa
+		religion = fetishist
+		size = 450
+	}
+
+	artisans = {
+		culture = east_kwa
+		religion = fetishist
+		size = 2250
+	}
+
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 300
+		size = 450
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 27350
+		size = 41025
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 26000
+		size = 39000
 	}
 
 	aristocrats = {
 		culture = yoruba
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = yoruba
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = yoruba
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = yoruba
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = yoruba
 		religion = fetishist
-		size = 3600
+		size = 5400
 	}
 
 	slaves = {
 		culture = yoruba
 		religion = fetishist
-		size = 4000
+		size = 6000
 	}
 }
 #Abomey (480000/120000 POPS)

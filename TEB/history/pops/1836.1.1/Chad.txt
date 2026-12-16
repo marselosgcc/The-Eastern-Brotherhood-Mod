@@ -6,121 +6,221 @@
 	aristocrats = {
 		culture = sara
 		religion = sunni
-		size = 200
+		size = 390
 	}
 
 	bureaucrats = {
 		culture = sara
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	officers = {
 		culture = sara
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	clergymen = {
 		culture = sara
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	artisans = {
 		culture = sara
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	soldiers = {
 		culture = sara
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	farmers = {
 		culture = sara
 		religion = sunni
-		size = 10000
+		size = 19443
 	}
 	
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 200
+		size = 390
 	}
 
 	bureaucrats = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	officers = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 13458
+		size = 26166
 	}
 
 	aristocrats = {
 		culture = baguirmi
 		religion = sunni
-		size = 200
+		size = 390
 	}
 
 	clergymen = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	artisans = {
 		culture = baguirmi
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	soldiers = {
 		culture = baguirmi
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	farmers = {
 		culture = baguirmi
 		religion = sunni
-		size = 9000
+		size = 17499
 	}
 	
 	slaves = {
 		culture = baguirmi
 		religion = fetishist
-		size = 700
+		size = 1362
+	}
+	aristocrats = {
+		culture = fur
+		religion = sunni
+		size = 60
+	}
+	bureaucrats = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	officers = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	clergymen = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	artisans = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	soldiers = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	farmers = {
+		culture = fur
+		religion = sunni
+		size = 3057
+	}
+	aristocrats = {
+		culture = fur
+		religion = sunni
+		size = 60
+	}
+	bureaucrats = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	officers = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	clergymen = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	artisans = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	soldiers = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	farmers = {
+		culture = fur
+		religion = sunni
+		size = 4116
+	}
+	aristocrats = {
+		culture = fur
+		religion = sunni
+		size = 60
+	}
+	clergymen = {
+		culture = fur
+		religion = sunni
+		size = 32
+	}
+	artisans = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	soldiers = {
+		culture = fur
+		religion = sunni
+		size = 153
+	}
+	farmers = {
+		culture = fur
+		religion = sunni
+		size = 2751
+	}
+	slaves = {
+		culture = fur
+		religion = fetishist
+		size = 213
 	}
 }
 #Moundou (48000/12000 POPS)
@@ -332,159 +432,164 @@
 	aristocrats = {
 		culture = fur
 		religion = sunni
-		size = 100
+		size = 441
 	}
 
 	bureaucrats = {
 		culture = fur
 		religion = sunni
-		size = 50
+		size = 171
 	}
 
 	officers = {
 		culture = fur
 		religion = sunni
-		size = 50
+		size = 129
 	}
 
 	clergymen = {
 		culture = fur
 		religion = sunni
-		size = 50
+		size = 202
 	}
 
 	artisans = {
 		culture = fur
 		religion = sunni
-		size = 100
+		size = 562
 	}
 
 	soldiers = {
 		culture = fur
 		religion = sunni
-		size = 100
+		size = 868
 	}
 
 	farmers = {
 		culture = fur
 		religion = sunni
-		size = 550
+		size = 9717
 	}
 	
 	aristocrats = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	officers = {
 		culture = baguirmi
 		religion = sunni
-		size = 50
+		size = 96
 	}
 
 	clergymen = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	artisans = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	soldiers = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 194
 	}
 
 	farmers = {
 		culture = baguirmi
 		religion = sunni
-		size = 550
+		size = 1068
 	}
 
 	aristocrats = {
 		culture = teda
 		religion = sunni
-		size = 300
+		size = 582
 	}
 	
 	bureaucrats = {
 		culture = teda
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	clergymen = {
 		culture = teda
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	artisans = {
 		culture = teda
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	soldiers = {
 		culture = teda
 		religion = sunni
-		size = 1000
+		size = 1944
 	}
 
 	farmers = {
 		culture = teda
 		religion = sunni
-		size = 20183
+		size = 39240
 	}
 	
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 300
+		size = 582
 	}
 	
 	bureaucrats = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 1000
+		size = 1944
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 7000
+		size = 13611
 	}
 
 	slaves = {
 		culture = baguirmi
 		religion = fetishist
-		size = 300
+		size = 582
 	}
 
+	slaves = {
+		culture = fur
+		religion = fetishist
+		size = 93
+	}
 }
 #Am Timan (168000/42000 POPS)
 1822 = {
@@ -492,43 +597,78 @@
 	slaves = {
 		culture = ubangian
 		religion = fetishist
-		size = 1900
+		size = 3694
 	}
 
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 150
+		size = 292
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 	
 	bureaucrats = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 350
+		size = 681
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 7300
+		size = 14193
+	}
+	slaves = {
+		culture = fur
+		religion = fetishist
+		size = 580
+	}
+	aristocrats = {
+		culture = fur
+		religion = sunni
+		size = 45
+	}
+	clergymen = {
+		culture = fur
+		religion = sunni
+		size = 30
+	}
+	bureaucrats = {
+		culture = fur
+		religion = sunni
+		size = 30
+	}
+	artisans = {
+		culture = fur
+		religion = sunni
+		size = 105
+	}
+	soldiers = {
+		culture = fur
+		religion = sunni
+		size = 30
+	}
+	farmers = {
+		culture = fur
+		religion = sunni
+		size = 2232
 	}
 }
 #Mongo (184000/46000 POPS)
@@ -536,104 +676,114 @@
 	aristocrats = {
 		culture = fur
 		religion = sunni
-		size = 200
+		size = 572
 	}
 
 	clergymen = {
 		culture = fur
 		religion = sunni
-		size = 350
+		size = 846
 	}
 
 	artisans = {
 		culture = fur
 		religion = sunni
-		size = 500
+		size = 1677
 	}
 
 	soldiers = {
 		culture = fur
 		religion = sunni
-		size = 1000
+		size = 2709
 	}
 
 	farmers = {
 		culture = fur
 		religion = sunni
-		size = 5000
+		size = 15690
 	}
 
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 300
+		size = 582
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 972
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 7269
+		size = 14133
 	}
 	
 	
 	aristocrats = {
 		culture = baguirmi
 		religion = sunni
-		size = 300
+		size = 582
 	}
 
 	clergymen = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 195
 	}
 
 	bureaucrats = {
 		culture = baguirmi
 		religion = sunni
-		size = 100
+		size = 195
 	}
 	
 	artisans = {
 		culture = baguirmi
 		religion = sunni
-		size = 1500
+		size = 2916
 	}
 
 	soldiers = {
 		culture = baguirmi
 		religion = sunni
-		size = 1000
+		size = 1944
 	}
 
 	farmers = {
 		culture = baguirmi
 		religion = sunni
-		size = 7246
+		size = 14088
 	}
 
 	slaves = {
 		culture = ubangian
 		religion = fetishist
-		size = 2000
+		size = 3888
+	}
+	bureaucrats = {
+		culture = fur
+		religion = sunni
+		size = 30
+	}
+	slaves = {
+		culture = fur
+		religion = fetishist
+		size = 612
 	}
 }
 #Kanem Region (288000)

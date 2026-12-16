@@ -1,4 +1,6 @@
 owner = EGY
+add_core = PER
+add_core = IRA
 controller = EGY
 add_core = IRQ
 add_core = ARU

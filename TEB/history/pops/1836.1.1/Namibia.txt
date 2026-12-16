@@ -5,73 +5,73 @@
 	aristocrats = {
 		culture = herero
 		religion = fetishist
-		size = 100
+		size = 300
 	}
 
 	clergymen = {
 		culture = herero
 		religion = fetishist
-		size = 50
+		size = 150
 	}
 
 	artisans = {
 		culture = herero
 		religion = fetishist
-		size = 300
+		size = 900
 	}
 
 	soldiers = {
 		culture = herero
 		religion = fetishist
-		size = 75
+		size = 225
 	}
 
 	farmers = {
 		culture = herero
 		religion = fetishist
-		size = 5175
+		size = 15525
 	}
 	
 	farmers = {
 		culture = herero
 		religion = protestant
-		size = 300
+		size = 900
 	}
 
 	aristocrats = {
 		culture = khoisan
 		religion = fetishist
-		size = 225
+		size = 675
 	}
 
 	clergymen = {
 		culture = khoisan
 		religion = fetishist
-		size = 125
+		size = 375
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = fetishist
-		size = 600
+		size = 1800
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = fetishist
-		size = 125
+		size = 375
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = fetishist
-		size = 10725
+		size = 32175
 	}
 	
 	farmers = {
 		culture = khoisan
 		religion = protestant
-		size = 200
+		size = 600
 	}
 }
 #Swakopmund (52000/13000 POPS)
@@ -79,61 +79,61 @@
 	aristocrats = {
 		culture = herero
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = herero
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = herero
 		religion = fetishist
-		size = 450
+		size = 675
 	}
 
 	soldiers = {
 		culture = herero
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = herero
 		religion = fetishist
-		size = 8200
+		size = 12300
 	}
 
 	aristocrats = {
 		culture = kavango
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = kavango
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = kavango
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = kavango
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = kavango
 		religion = fetishist
-		size = 3650
+		size = 5475
 	}
 }
 #Tsumeb (24000/6000 POPS)
@@ -333,31 +333,31 @@
 	aristocrats = {
 		culture = khoisan
 		religion = fetishist
-		size = 125
+		size = 282
 	}
 
 	clergymen = {
 		culture = khoisan
 		religion = fetishist
-		size = 75
+		size = 168
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = fetishist
-		size = 350
+		size = 788
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = fetishist
-		size = 75
+		size = 168
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = fetishist
-		size = 16375
+		size = 36843
 	}
 }
 #Nugouses (12000/3000 POPS)
@@ -427,61 +427,61 @@
 	aristocrats = {
 		culture = khoisan
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	clergymen = {
 		culture = khoisan
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = fetishist
-		size = 200
+		size = 450
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = fetishist
-		size = 3650
+		size = 8212
 	}
 
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 15
+		size = 33
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 10
+		size = 22
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 900
+		size = 2025
 	}
 
 }

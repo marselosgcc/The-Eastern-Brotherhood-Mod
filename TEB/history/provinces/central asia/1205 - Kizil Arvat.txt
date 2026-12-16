@@ -1,6 +1,7 @@
-owner = BLC
-controller = BLC
-add_core = BLC
+owner = KHI
+add_core = IRA
+add_core = KHI
+controller = KHI
 
 trade_goods = fish
 life_rating = 35

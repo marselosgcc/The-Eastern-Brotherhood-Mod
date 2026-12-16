@@ -6,103 +6,103 @@
 	clergymen = {
 		culture = portuguese
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = portuguese
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = portuguese
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	farmers = {
 		culture = portuguese
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	aristocrats = {
 		culture = western_nigritic
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	officers = {
 		culture = western_nigritic
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = western_nigritic
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = western_nigritic
 		religion = catholic
-		size = 375
+		size = 562
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = catholic
-		size = 5300
+		size = 7950
 	}
 
 	slaves = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 2000
+		size = 3000
 	}
 	
 		aristocrats = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 300
+		size = 450
 	}
 	
 	officers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 1000
+		size = 1500
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 3000
+		size = 4500
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 12048
+		size = 18072
 	}
 }
 #under the rule of Gabu in 1836

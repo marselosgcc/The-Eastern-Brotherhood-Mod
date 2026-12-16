@@ -5,43 +5,43 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1675
+		size = 2512
 	}
 
 	officers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 825
+		size = 1238
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 3300
+		size = 4950
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 825
+		size = 1238
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 61225
+		size = 91838
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 14000
+		size = 21000
 	}
 }
 #Buea (224000/56000 POPS)
@@ -49,37 +49,37 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1075
+		size = 1612
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 550
+		size = 825
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 2250
+		size = 3375
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 550
+		size = 825
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 39575
+		size = 59362
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 12000
+		size = 18000
 	}
 }
 #Kribi (176000/44000 POPS)
@@ -87,73 +87,73 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 250
+		size = 375
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1050
+		size = 1575
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 20925
+		size = 31388
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 3000
+		size = 4500
 	}
 
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 325
+		size = 488
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 175
+		size = 262
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 725
+		size = 1088
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 11600
+		size = 17400
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 5000
+		size = 7500
 	}
 }
 #Sanaga-Kadei Region (940000)
@@ -163,73 +163,73 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 525
+		size = 788
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 1125
+		size = 1688
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 16800
+		size = 25200
 	}
 
 	slaves = {
 		culture = fang
 		religion = fetishist
-		size = 9000
+		size = 13500
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1150
+		size = 1725
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 575
+		size = 862
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 2325
+		size = 3488
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 600
+		size = 900
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 39350
+		size = 59025
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 14000
+		size = 21000
 	}
 }
 #Bafoussam (276000/69000 POPS)

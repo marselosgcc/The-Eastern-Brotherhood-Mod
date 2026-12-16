@@ -5,61 +5,61 @@
 	aristocrats = {
 		culture = uzbek
 		religion = shiite
-		size = 775
+		size = 581
 	}
 
 	clergymen = {
 		culture = uzbek
 		religion = shiite
-		size = 400
+		size = 300
 	}
 
 	artisans = {
 		culture = uzbek
 		religion = shiite
-		size = 2000
+		size = 1500
 	}
 
 	soldiers = {
 		culture = uzbek
 		religion = shiite
-		size = 400
+		size = 300
 	}
 
 	farmers = {
 		culture = uzbek
 		religion = shiite
-		size = 36425
+		size = 27319
 	}
 
 	aristocrats = {
 		culture = tajik
 		religion = shiite
-		size = 175
+		size = 369
 	}
 
 	clergymen = {
 		culture = tajik
 		religion = shiite
-		size = 75
+		size = 175
 	}
 
 	artisans = {
 		culture = tajik
 		religion = shiite
-		size = 500
+		size = 1000
 	}
 
 	soldiers = {
 		culture = tajik
 		religion = shiite
-		size = 100
+		size = 200
 	}
 
 	farmers = {
 		culture = tajik
 		religion = shiite
-		size = 9150
+		size = 18256
 	}
 }
 #Badakhshan Region (212000) 

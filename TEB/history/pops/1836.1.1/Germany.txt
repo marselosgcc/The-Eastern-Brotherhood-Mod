@@ -2294,73 +2294,73 @@
 	aristocrats = {
 		culture = north_german
 		religion = protestant
-		size = 200
+		size = 675
 	}
 
 	bureaucrats = {
 		culture = north_german
 		religion = protestant
-		size = 135
+		size = 454
 	}
 
 	officers = {
 		culture = north_german
 		religion = protestant
-		size = 27
+		size = 90
 	}
 
 	clergymen = {
 		culture = north_german
 		religion = protestant
-		size = 138 
+		size = 465 
 	}
 
 	artisans = {
 		culture = north_german
 		religion = protestant
-		size = 8175
+		size = 27590
 	}
 
 	soldiers = {
 		culture = north_german
 		religion = protestant
-		size = 475
+		size = 1602
 	}
 
 	farmers = {
 		culture = north_german
 		religion = protestant
-		size = 1550
+		size = 5232
 	}
 
 	clergymen = {
 		culture = north_german
 		religion = catholic
-		size = 100
+		size = 338
 	}
 
 	artisans = {
 		culture = north_german
 		religion = catholic
-		size = 900
+		size = 3038
 	}
 
 	farmers = {
 		culture = north_german
 		religion = catholic
-		size = 500
+		size = 1688
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 338
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 1200
+		size = 4050
 	}
 }
 #under the rule of Nassau 1836  
@@ -4797,31 +4797,56 @@
 	aristocrats = {
 		culture = south_german
 		religion = catholic
-		size = 350 
+		size = 315 
 	}
 
 	clergymen = {
 		culture = south_german
 		religion = catholic
-		size = 350
+		size = 315
 	}
 
 	artisans = {
 		culture = south_german
 		religion = catholic
-		size = 1750
+		size = 1575
 	}
 
 	soldiers = {
 		culture = south_german
 		religion = catholic
-		size = 350 
+		size = 315 
 	}
 
 	farmers = {
 		culture = south_german
 		religion = catholic
-		size = 31200
+		size = 28080
+	}
+	aristocrats = {
+		culture = south_german
+		religion = protestant
+		size = 35 
+	}
+	clergymen = {
+		culture = south_german
+		religion = protestant
+		size = 35
+	}
+	artisans = {
+		culture = south_german
+		religion = protestant
+		size = 175
+	}
+	soldiers = {
+		culture = south_german
+		religion = protestant
+		size = 35 
+	}
+	farmers = {
+		culture = south_german
+		religion = protestant
+		size = 3120
 	}
 }
 #Wurzburg (300000/75000 POPS)
@@ -4829,31 +4854,56 @@
 	aristocrats = {
 		culture = south_german
 		religion = catholic
-		size = 750 
+		size = 1012 
 	}
 
 	clergymen = {
 		culture = south_german
 		religion = catholic
-		size = 750 
+		size = 1013 
 	}
 
 	artisans = {
 		culture = south_german
 		religion = catholic
-		size = 7000
+		size = 9450
 	}
 
 	soldiers = {
 		culture = south_german
 		religion = catholic
-		size = 1000
+		size = 1350
 	}
 
 	farmers = {
 		culture = south_german
 		religion = catholic
-		size = 65500
+		size = 88425
+	}
+	aristocrats = {
+		culture = south_german
+		religion = protestant
+		size = 113 
+	}
+	clergymen = {
+		culture = south_german
+		religion = protestant
+		size = 112 
+	}
+	artisans = {
+		culture = south_german
+		religion = protestant
+		size = 1050
+	}
+	soldiers = {
+		culture = south_german
+		religion = protestant
+		size = 150
+	}
+	farmers = {
+		culture = south_german
+		religion = protestant
+		size = 9825
 	}
 }
 #Bayreuth (536000/134000 POPS)
@@ -5235,133 +5285,133 @@
 	aristocrats = {
 		culture = pruski
 		religion = orthodox
-		size = 2250 
+		size = 2700 
 	}
 
 	bureaucrats = {
 		culture = pruski
 		religion = orthodox
-		size = 1300
+		size = 1560
 	}
 
 	officers = {
 		culture = pruski
 		religion = catholic
-		size = 2500
+		size = 3000
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = catholic
-		size = 3825  
+		size = 4590  
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 10000
+		size = 12000
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 55000
+		size = 66000
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = catholic
-		size = 3000
+		size = 3600
 	}
 
 	farmers = {
 		culture = pruski
 		religion = catholic
-		size = 68875
+		size = 82650
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = orthodox
-		size = 175   
+		size = 210   
 	}
 
 	artisans = {
 		culture = pruski
 		religion = orthodox
-		size = 1100
+		size = 1320
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = orthodox
-		size = 1000
+		size = 1200
 	}
 
 	farmers = {
 		culture = pruski
 		religion = orthodox
-		size = 18025
+		size = 21630
 	}
 
 	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 5  
+		size = 6  
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 495
+		size = 594
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 75  
+		size = 90  
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 250
+		size = 300
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 50 
+		size = 60 
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 4625 
+		size = 5550 
 	}
 
 	clergymen = {
 		culture = lithuanian
 		religion = catholic
-		size = 50
+		size = 60
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = catholic
-		size = 250
+		size = 300
 	}
 
 	soldiers = {
 		culture = lithuanian
 		religion = catholic
-		size = 50 
+		size = 60 
 	}
 
 	farmers = {
 		culture = lithuanian
 		religion = catholic
-		size = 5650
+		size = 6780
 	}
 }
 #Gumbinnen (228000/57000 POPS) #now part of Russia 
@@ -5369,85 +5419,85 @@
 	aristocrats = {
 		culture = pruski
 		religion = orthodox
-		size = 1100 
+		size = 1320 
 	}
 
 	clergymen = {
 		culture = pruski
 		religion = catholic
-		size = 475   
+		size = 570   
 	}
 
 	artisans = {
 		culture = pruski
 		religion = catholic
-		size = 2600
+		size = 3120
 	}
 
 	soldiers = {
 		culture = pruski
 		religion = catholic
-		size = 550  
+		size = 660  
 	}
 
 	farmers = {
 		culture = pruski
 		religion = orthodox
-		size = 17155
+		size = 20586
 	}
 
 	serfs = {
 		culture = pruski
 		religion = orthodox
-		size = 30120
+		size = 36144
 	}
 
 	clergymen = {
 		culture = polish
 		religion = catholic
-		size = 25 
+		size = 30 
 	}
 
 	artisans = {
 		culture = polish
 		religion = catholic
-		size = 100
+		size = 120
 	}
 
 	soldiers = {
 		culture = polish
 		religion = catholic
-		size = 25 
+		size = 30 
 	}
 
 	farmers = {
 		culture = polish
 		religion = catholic
-		size = 1850 
+		size = 2220 
 	}
 
 	clergymen = {
 		culture = lithuanian
 		religion = catholic
-		size = 25 
+		size = 30 
 	}
 
 	artisans = {
 		culture = lithuanian
 		religion = catholic
-		size = 150
+		size = 180
 	}
 
 	soldiers = {
 		culture = lithuanian
 		religion = catholic
-		size = 25 
+		size = 30 
 	}
 
 	farmers = {
 		culture = lithuanian
 		religion = catholic
-		size = 3800 
+		size = 4560 
 	}
 }
 

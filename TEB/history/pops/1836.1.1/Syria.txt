@@ -903,145 +903,145 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 850
+		size = 1275
 	}
 
 	bureaucrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 275
+		size = 412
 	}
 
 	officers = {
 		culture = mashriqi
 		religion = sunni
-		size = 1225
+		size = 1838
 	}
 	
 	officers = {
 		culture = sephardic
 		religion = jewish
-		size = 1400
+		size = 2100
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 1575
+		size = 2362
 	}
 	
 	clergymen = {
 		culture = circassian_arab
 		religion = sunni
-		size = 4000
+		size = 6000
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 10000
+		size = 15000
 	}
 	
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 3000
+		size = 4500
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 6825
+		size = 10238
 	}
 	
 	farmers = {
 		culture = circassian_arab
 		religion = sunni
-		size = 10000
+		size = 15000
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 23200
+		size = 34800
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 500
+		size = 750
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 31450
+		size = 47175
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 175
+		size = 262
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 5500
+		size = 8250
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 14325
+		size = 21488
 	}
 
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 500
+		size = 750
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 1950
+		size = 2925
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = catholic
-		size = 9200
+		size = 13800
 	}
 	
 	aristocrats = {
 		culture = mashriqi
 		religion = druze
-		size = 150
+		size = 225
 	}
 	
 	artisans = {
 		culture = mashriqi
 		religion = druze
-		size = 1000
+		size = 1500
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 12000
+		size = 18000
 	}
 	
 	soldiers = {
 		culture = mashriqi
 		religion = druze
-		size = 3000
+		size = 4500
 	}
 }
 #Homs (80000/20000 POPS)
@@ -1141,117 +1141,117 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 275
+		size = 330
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 138
+		size = 166
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 734
+		size = 881
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 253
+		size = 304
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 13291
+		size = 15949
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 77
-	}
-
-	artisans = {
-		culture = mashriqi
-		religion = shiite
-		size = 456
-	}
-
-	farmers = {
-		culture = mashriqi
-		religion = shiite
-		size = 8571
-	}
-
-	clergymen = {
-		culture = mashriqi
-		religion = orthodox
-		size = 23
-	}
-
-	artisans = {
-		culture = mashriqi
-		religion = orthodox
 		size = 92
 	}
 
+	artisans = {
+		culture = mashriqi
+		religion = shiite
+		size = 547
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 10285
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = orthodox
+		size = 28
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = orthodox
+		size = 110
+	}
+
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 1721
+		size = 2065
 	}
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 9
+		size = 11
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 9
+		size = 11
 	}
 	aristocrats = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 15
+		size = 18
 	}
 	clergymen = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 7
+		size = 8
 	}
 	artisans = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 39
+		size = 47
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 13
+		size = 16
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 700
+		size = 840
 	}
 	clergymen = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 4
+		size = 5
 	}
 	artisans = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 24
+		size = 29
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 451
+		size = 541
 	}
 	clergymen = {
 		culture = mashriqi
@@ -1261,12 +1261,12 @@
 	artisans = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 5
+		size = 6
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 91
+		size = 109
 	}
 	aristocrats = {
 		culture = mashriqi
@@ -1834,107 +1834,107 @@
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 13774
+		size = 16529
 	}
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 4591
+		size = 5509
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 1378
+		size = 1654
 	}
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 919
+		size = 1103
 	}
 	bureaucrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 459
+		size = 551
 	}
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 13774
+		size = 16529
 	}
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 476
+		size = 571
 	}
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 159
+		size = 191
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 47
+		size = 56
 	}
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 31
+		size = 37
 	}
 	bureaucrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 16
+		size = 19
 	}
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 476
+		size = 571
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 725
+		size = 870
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 242
+		size = 290
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 72
+		size = 86
 	}
 	clergymen = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 48
+		size = 58
 	}
 	bureaucrats = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 24
+		size = 29
 	}
 	artisans = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 725
+		size = 870
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 25
+		size = 30
 	}
 	farmers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 8
+		size = 10
 	}
 	soldiers = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 3
+		size = 4
 	}
 	clergymen = {
 		culture = mashriqi
@@ -1949,7 +1949,7 @@
 	artisans = {
 		culture = mashriqi
 		religion = manichaeism
-		size = 25
+		size = 30
 	}
 }
 3287 = {

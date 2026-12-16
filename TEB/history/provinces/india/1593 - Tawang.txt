@@ -1,4 +1,5 @@
 owner = TIB
+add_core = HND
 controller = TIB
 add_core = TIB
 trade_goods = cattle

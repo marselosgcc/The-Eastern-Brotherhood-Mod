@@ -1,4 +1,5 @@
 owner = POR
+add_core = HND
 controller = POR
 add_core = HYD
 trade_goods = fish

@@ -305,31 +305,31 @@
 	aristocrats = {
 		culture = somali
 		religion = sunni
-		size = 150
+		size = 338
 	}
 
 	clergymen = {
 		culture = somali
 		religion = sunni
-		size = 75
+		size = 168
 	}
 
 	artisans = {
 		culture = somali
 		religion = sunni
-		size = 400
+		size = 900
 	}
 
 	soldiers = {
 		culture = somali
 		religion = sunni
-		size = 75
+		size = 168
 	}
 
 	farmers = {
 		culture = somali
 		religion = sunni
-		size = 7300
+		size = 16425
 	}
 }
 #Jibuti (28000/7000 POPS) #now part of Djibouti  
@@ -337,61 +337,61 @@
 	aristocrats = {
 		culture = somali
 		religion = sunni
-		size = 50
+		size = 168
 	}
 
 	clergymen = {
 		culture = somali
 		religion = sunni
-		size = 75
+		size = 252
 	}
 
 	artisans = {
 		culture = somali
 		religion = sunni
-		size = 150
+		size = 507
 	}
 
 	soldiers = {
 		culture = somali
 		religion = sunni
-		size = 25
+		size = 86
 	}
 
 	farmers = {
 		culture = somali
 		religion = sunni
-		size = 2700
+		size = 9112
 	}
 
 	aristocrats = {
 		culture = afar
 		religion = sunni
-		size = 50
+		size = 168
 	}
 
 	clergymen = {
 		culture = afar
 		religion = sunni
-		size = 75
+		size = 252
 	}
 
 	artisans = {
 		culture = afar
 		religion = sunni
-		size = 200
+		size = 675
 	}
 
 	soldiers = {
 		culture = afar
 		religion = sunni
-		size = 50
+		size = 168
 	}
 
 	farmers = {
 		culture = afar
 		religion = sunni
-		size = 3625
+		size = 12236
 	}
 
 }

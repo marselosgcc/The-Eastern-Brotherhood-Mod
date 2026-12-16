@@ -5,97 +5,97 @@
 	aristocrats = {
 		culture = yoruba
 		religion = fetishist
-		size = 1550
+		size = 2325
 	}
 
 	clergymen = {
 		culture = yoruba
 		religion = fetishist
-		size = 800
+		size = 1200
 	}
 
 	artisans = {
 		culture = yoruba
 		religion = fetishist
-		size = 3200
+		size = 4800
 	}
 
 	soldiers = {
 		culture = yoruba
 		religion = fetishist
-		size = 1050
+		size = 1575
 	}
 
 	farmers = {
 		culture = yoruba
 		religion = fetishist
-		size = 37400
+		size = 56100
 	}
 
 	slaves = {
 		culture = yoruba
 		religion = fetishist
-		size = 36000
+		size = 54000
 	}
 
 	aristocrats = {
 		culture = fon
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = fon
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = fon
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = fon
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = fon
 		religion = fetishist
-		size = 3600
+		size = 5400
 	}
 
 	farmers = {
 		culture = afro_italic
 		religion = catholic
-		size = 15000
+		size = 22500
 	}
 	
 	clergymen = {
 		culture = afro_italic
 		religion = catholic
-		size = 1000
+		size = 1500
 	}
 	
 	soldiers = {
-		culture = afro_italic
-		religion = catholic
-		size = 4000
-	}
-	
-	artisans = {
 		culture = afro_italic
 		religion = catholic
 		size = 6000
 	}
 	
+	artisans = {
+		culture = afro_italic
+		religion = catholic
+		size = 9000
+	}
+	
 	aristocrats = {
 		culture = afro_italic
 		religion = catholic
-		size = 100
+		size = 150
 	}
 }
 #Abeokuta (784000/196000 POPS)
@@ -347,31 +347,37 @@
 	aristocrats = {
 		culture = edo
 		religion = fetishist
-		size = 4250
+		size = 6375
 	}
 
 	bureaucrats = {
 		culture = edo
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	officers = {
 		culture = edo
 		religion = fetishist
-		size = 700
+		size = 1050
 	}
 
 	clergymen = {
 		culture = edo
 		religion = fetishist
-		size = 2150
+		size = 3225
 	}
 
 	artisans = {
 		culture = edo
 		religion = fetishist
-		size = 8600
+		size = 12900
+	}
+
+	soldiers = {
+		culture = edo
+		religion = fetishist
+		size = 4500
 	}
 
 	soldiers = {
@@ -380,58 +386,52 @@
 		size = 3000
 	}
 
-	soldiers = {
-		culture = edo
-		religion = fetishist
-		size = 2000
-	}
-
 	farmers = {
 		culture = edo
 		religion = fetishist
-		size = 173100
+		size = 259650
 	}
 
 	slaves = {
 		culture = ibo
 		religion = fetishist
-		size = 20000
+		size = 30000
 	}
 
 	aristocrats = {
 		culture = yoruba
 		religion = fetishist
-		size = 1400
+		size = 2100
 	}
 
 	clergymen = {
 		culture = yoruba
 		religion = fetishist
-		size = 700
+		size = 1050
 	}
 
 	artisans = {
 		culture = yoruba
 		religion = fetishist
-		size = 2900
+		size = 4350
 	}
 
 	soldiers = {
 		culture = yoruba
 		religion = fetishist
-		size = 750
+		size = 1125
 	}
 
 	farmers = {
 		culture = yoruba
 		religion = fetishist
-		size = 44250
+		size = 66375
 	}
 
 	slaves = {
 		culture = yoruba
 		religion = fetishist
-		size = 22000
+		size = 33000
 	}
 }
 #Lokoja (332000/83000 POPS)
@@ -549,61 +549,61 @@
 	aristocrats = {
 		culture = itsekari
 		religion = fetishist
-		size = 6150
+		size = 9225
 	}
 	
 	bureaucrats = {
 		culture = itsekari
 		religion = fetishist
-		size = 600
+		size = 900
 	}
 
 	clergymen = {
 		culture = itsekari
 		religion = fetishist
-		size = 3100
+		size = 4650
 	}
 
 	artisans = {
 		culture = itsekari
 		religion = fetishist
-		size = 10000
+		size = 15000
 	}
 	
 	artisans = {
 		culture = itsekari
 		religion = fetishist
-		size = 2350
+		size = 3525
 	}
 
 	soldiers = {
 		culture = afro_italic
 		religion = catholic
-		size = 6000
+		size = 9000
 	}
 
 	soldiers = {
 		culture = itsekari
 		religion = fetishist
-		size = 1000
+		size = 1500
 	}
 
 	farmers = {
 		culture = itsekari
 		religion = fetishist
-		size = 205300
+		size = 307950
 	}
 
 	slaves = {
 		culture = ibo
 		religion = fetishist
-		size = 78000
+		size = 117000
 	}
 
 	farmers = {
 		culture = afro_italic
 		religion = catholic
-		size = 20000
+		size = 30000
 	}
 }
 #ruled by Benin in 1836
@@ -718,43 +718,43 @@
 	aristocrats = {
 		culture = itsekari
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	clergymen = {
 		culture = itsekari
 		religion = fetishist
-		size = 550
+		size = 825
 	}
 
 	artisans = {
 		culture = itsekari
 		religion = fetishist
-		size = 2250
+		size = 3375
 	}
 
 	soldiers = {
 		culture = itsekari
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = itsekari
 		religion = fetishist
-		size = 50000
+		size = 75000
 	}
 
 	slaves = {
 		culture = ibibio
 		religion = fetishist
-		size = 14000
+		size = 21000
 	}
 
 	farmers = {
 		culture = afro_italic
 		religion = catholic
-		size = 28320
+		size = 42480
 	}
 }
 #Awka (1264000/316000 POPS)
@@ -812,49 +812,49 @@
 	aristocrats = {
 		culture = ibibio
 		religion = fetishist
-		size = 4150
+		size = 6225
 	}
 	
 	bureaucrats = {
 		culture = ibibio
 		religion = fetishist
-		size = 450
+		size = 675
 	}
 
 	clergymen = {
 		culture = ibibio
 		religion = fetishist
-		size = 2100
+		size = 3150
 	}
 
 	artisans = {
 		culture = ibibio
 		religion = fetishist
-		size = 8400
+		size = 12600
 	}
 
 	soldiers = {
 		culture = ibibio
 		religion = fetishist
-		size = 2100
+		size = 3150
 	}
 
 	farmers = {
 		culture = ibibio
 		religion = fetishist
-		size = 149250
+		size = 223875
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 44000
+		size = 66000
 	}
 
 	slaves = {
 		culture = afro_italic
 		religion = catholic
-		size = 40000
+		size = 60000
 	}
 }
 #Aruchukwu (832000/208000 POPS)
@@ -946,37 +946,247 @@
 	aristocrats = {
 		culture = tiv
 		religion = fetishist
-		size = 875
+		size = 520
 	}
 
 	clergymen = {
 		culture = tiv
 		religion = fetishist
-		size = 450
+		size = 267
 	}
 
 	artisans = {
 		culture = tiv
 		religion = fetishist
-		size = 1775
+		size = 1056
 	}
 
 	soldiers = {
 		culture = tiv
 		religion = fetishist
-		size = 450
+		size = 267
 	}
 
 	farmers = {
 		culture = tiv
 		religion = fetishist
-		size = 56250
+		size = 33462
 	}
 
 	slaves = {
 		culture = tiv
 		religion = fetishist
-		size = 8000
+		size = 4759
+	}
+	aristocrats = {
+		culture = tiv
+		religion = catholic
+		size = 223
+	}
+	clergymen = {
+		culture = tiv
+		religion = catholic
+		size = 114
+	}
+	artisans = {
+		culture = tiv
+		religion = catholic
+		size = 453
+	}
+	soldiers = {
+		culture = tiv
+		religion = catholic
+		size = 114
+	}
+	farmers = {
+		culture = tiv
+		religion = catholic
+		size = 14341
+	}
+	slaves = {
+		culture = tiv
+		religion = catholic
+		size = 2039
+	}
+	aristocrats = {
+		culture = tiv
+		religion = sunni
+		size = 31
+	}
+	clergymen = {
+		culture = tiv
+		religion = sunni
+		size = 16
+	}
+	artisans = {
+		culture = tiv
+		religion = sunni
+		size = 62
+	}
+	soldiers = {
+		culture = tiv
+		religion = sunni
+		size = 16
+	}
+	farmers = {
+		culture = tiv
+		religion = sunni
+		size = 1976
+	}
+	slaves = {
+		culture = tiv
+		religion = sunni
+		size = 281
+	}
+	aristocrats = {
+		culture = tiv
+		religion = sunni
+		size = 13
+	}
+	clergymen = {
+		culture = tiv
+		religion = sunni
+		size = 7
+	}
+	artisans = {
+		culture = tiv
+		religion = sunni
+		size = 27
+	}
+	soldiers = {
+		culture = tiv
+		religion = sunni
+		size = 7
+	}
+	farmers = {
+		culture = tiv
+		religion = sunni
+		size = 847
+	}
+	slaves = {
+		culture = tiv
+		religion = sunni
+		size = 121
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = fetishist
+		size = 58
+	}
+	clergymen = {
+		culture = fulbe
+		religion = fetishist
+		size = 30
+	}
+	artisans = {
+		culture = fulbe
+		religion = fetishist
+		size = 117
+	}
+	soldiers = {
+		culture = fulbe
+		religion = fetishist
+		size = 30
+	}
+	farmers = {
+		culture = fulbe
+		religion = fetishist
+		size = 3718
+	}
+	slaves = {
+		culture = fulbe
+		religion = fetishist
+		size = 529
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 25
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 13
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 50
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 13
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 1593
+	}
+	slaves = {
+		culture = fulbe
+		religion = catholic
+		size = 227
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 3
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 7
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 219
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 31
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 3
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 94
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 13
 	}
 }
 #Borgu Region (56000) #see Benin.txt for balance of region  
@@ -986,67 +1196,252 @@
 	aristocrats = {
 		culture = east_kwa
 		religion = fetishist
-		size = 25
+		size = 51
 	}
 
 	clergymen = {
-		culture = east_kwa
-		religion = fetishist
-		size = 50
-	}
-
-	artisans = {
 		culture = east_kwa
 		religion = fetishist
 		size = 100
 	}
 
+	artisans = {
+		culture = east_kwa
+		religion = fetishist
+		size = 202
+	}
+
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 25
+		size = 51
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 1800
+		size = 3614
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 2000
+		size = 4016
 	}
 
 	aristocrats = {
 		culture = east_kwa
 		religion = sunni
-		size = 225
+		size = 494
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = sunni
-		size = 125
+		size = 282
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = sunni
-		size = 500
+		size = 1106
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = sunni
-		size = 125
+		size = 276
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = sunni
-		size = 9025
+		size = 19953
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 22
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 42
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 86
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 22
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 1549
+	}
+	slaves = {
+		culture = east_kwa
+		religion = catholic
+		size = 1721
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 194
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 108
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 430
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 108
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 7766
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 237
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 102
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = fetishist
+		size = 6
+	}
+	clergymen = {
+		culture = fulbe
+		religion = fetishist
+		size = 11
+	}
+	artisans = {
+		culture = fulbe
+		religion = fetishist
+		size = 22
+	}
+	soldiers = {
+		culture = fulbe
+		religion = fetishist
+		size = 6
+	}
+	farmers = {
+		culture = fulbe
+		religion = fetishist
+		size = 401
+	}
+	slaves = {
+		culture = fulbe
+		religion = fetishist
+		size = 446
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 55
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 31
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 123
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 31
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 2217
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 9
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 172
+	}
+	slaves = {
+		culture = fulbe
+		religion = catholic
+		size = 191
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 21
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 12
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 48
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 12
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 863
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 26
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 11
 	}
 }
 #Nupe-Jos Region (600000)
@@ -1214,37 +1609,237 @@
 	aristocrats = {
 		culture = east_kwa
 		religion = fetishist
-		size = 325
+		size = 291
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = fetishist
-		size = 175
+		size = 156
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = fetishist
-		size = 700
+		size = 625
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 175
+		size = 156
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 10625
+		size = 9482
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 5000
+		size = 4461
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 124
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 67
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 267
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 67
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 4064
+	}
+	slaves = {
+		culture = east_kwa
+		religion = catholic
+		size = 1913
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = sunni
+		size = 17
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = sunni
+		size = 9
+	}
+	artisans = {
+		culture = east_kwa
+		religion = sunni
+		size = 37
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = sunni
+		size = 9
+	}
+	farmers = {
+		culture = east_kwa
+		religion = sunni
+		size = 560
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 264
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = sunni
+		size = 7
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = sunni
+		size = 4
+	}
+	artisans = {
+		culture = east_kwa
+		religion = sunni
+		size = 16
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = sunni
+		size = 4
+	}
+	farmers = {
+		culture = east_kwa
+		religion = sunni
+		size = 239
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 113
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = fetishist
+		size = 32
+	}
+	clergymen = {
+		culture = fulbe
+		religion = fetishist
+		size = 17
+	}
+	artisans = {
+		culture = fulbe
+		religion = fetishist
+		size = 69
+	}
+	soldiers = {
+		culture = fulbe
+		religion = fetishist
+		size = 17
+	}
+	farmers = {
+		culture = fulbe
+		religion = fetishist
+		size = 1053
+	}
+	slaves = {
+		culture = fulbe
+		religion = fetishist
+		size = 496
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 14
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 30
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 451
+	}
+	slaves = {
+		culture = fulbe
+		religion = catholic
+		size = 212
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 4
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 62
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 29
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 27
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 12
 	}
 }
 #Abuja (64000/16000 POPS) #african_Minor includes Gwari and Chamba
@@ -1252,37 +1847,237 @@
 	aristocrats = {
 		culture = east_kwa
 		religion = fetishist
-		size = 300
+		size = 267
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = fetishist
-		size = 150
+		size = 133
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = fetishist
-		size = 650
+		size = 580
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 175
+		size = 156
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 10725
+		size = 9571
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 4000
+		size = 3569
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 114
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 58
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 249
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 67
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 4101
+	}
+	slaves = {
+		culture = east_kwa
+		religion = catholic
+		size = 1530
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = sunni
+		size = 16
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = sunni
+		size = 8
+	}
+	artisans = {
+		culture = east_kwa
+		religion = sunni
+		size = 34
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = sunni
+		size = 9
+	}
+	farmers = {
+		culture = east_kwa
+		religion = sunni
+		size = 565
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 211
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = sunni
+		size = 7
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = sunni
+		size = 4
+	}
+	artisans = {
+		culture = east_kwa
+		religion = sunni
+		size = 14
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = sunni
+		size = 4
+	}
+	farmers = {
+		culture = east_kwa
+		religion = sunni
+		size = 242
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 90
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = fetishist
+		size = 30
+	}
+	clergymen = {
+		culture = fulbe
+		religion = fetishist
+		size = 15
+	}
+	artisans = {
+		culture = fulbe
+		religion = fetishist
+		size = 64
+	}
+	soldiers = {
+		culture = fulbe
+		religion = fetishist
+		size = 17
+	}
+	farmers = {
+		culture = fulbe
+		religion = fetishist
+		size = 1063
+	}
+	slaves = {
+		culture = fulbe
+		religion = fetishist
+		size = 397
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 13
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 28
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 456
+	}
+	slaves = {
+		culture = fulbe
+		religion = catholic
+		size = 170
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 4
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 63
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 23
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 2
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 27
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 10
 	}
 }
 #Bauchi (152000/38000 POPS) #african_Minor includes Chamba
@@ -1424,67 +2219,252 @@
 	aristocrats = {
 		culture = east_kwa
 		religion = sunni
-		size = 125
+		size = 86
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = sunni
-		size = 75
+		size = 52
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = sunni
-		size = 300
+		size = 209
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = sunni
-		size = 75
+		size = 52
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = sunni
-		size = 4425
+		size = 3129
 	}
 
 	aristocrats = {
 		culture = east_kwa
 		religion = fetishist
-		size = 100
+		size = 59
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = fetishist
-		size = 75
+		size = 45
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = fetishist
-		size = 300
+		size = 178
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 75
+		size = 45
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 5475
+		size = 3256
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 2000
+		size = 1190
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 31
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 77
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 19
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 1129
+	}
+	aristocrats = {
+		culture = east_kwa
+		religion = catholic
+		size = 25
+	}
+	clergymen = {
+		culture = east_kwa
+		religion = catholic
+		size = 19
+	}
+	artisans = {
+		culture = east_kwa
+		religion = catholic
+		size = 77
+	}
+	soldiers = {
+		culture = east_kwa
+		religion = catholic
+		size = 19
+	}
+	farmers = {
+		culture = east_kwa
+		religion = catholic
+		size = 1396
+	}
+	slaves = {
+		culture = east_kwa
+		religion = catholic
+		size = 510
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 70
+	}
+	slaves = {
+		culture = east_kwa
+		religion = sunni
+		size = 30
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = sunni
+		size = 10
+	}
+	clergymen = {
+		culture = fulbe
+		religion = sunni
+		size = 6
+	}
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 23
+	}
+	soldiers = {
+		culture = fulbe
+		religion = sunni
+		size = 6
+	}
+	farmers = {
+		culture = fulbe
+		religion = sunni
+		size = 348
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = fetishist
+		size = 7
+	}
+	clergymen = {
+		culture = fulbe
+		religion = fetishist
+		size = 5
+	}
+	artisans = {
+		culture = fulbe
+		religion = fetishist
+		size = 20
+	}
+	soldiers = {
+		culture = fulbe
+		religion = fetishist
+		size = 5
+	}
+	farmers = {
+		culture = fulbe
+		religion = fetishist
+		size = 362
+	}
+	slaves = {
+		culture = fulbe
+		religion = fetishist
+		size = 132
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 125
+	}
+	aristocrats = {
+		culture = fulbe
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = fulbe
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = fulbe
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = fulbe
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = fulbe
+		religion = catholic
+		size = 155
+	}
+	slaves = {
+		culture = fulbe
+		religion = catholic
+		size = 57
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 8
+	}
+	slaves = {
+		culture = fulbe
+		religion = sunni
+		size = 3
 	}
 }
 #Gombe (48000/12000 POPS)

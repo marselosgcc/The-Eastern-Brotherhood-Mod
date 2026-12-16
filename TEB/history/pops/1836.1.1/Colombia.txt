@@ -433,103 +433,103 @@
 	aristocrats = {
 		culture = north_andean
 		religion = catholic
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = north_andean
-		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = north_andean
-		religion = catholic
-		size = 250
-	}
-
-	soldiers = {
-		culture = north_andean
-		religion = catholic
-		size = 50
-	}
-
-	farmers = {
-		culture = north_andean
-		religion = catholic
-		size = 4400
-	}
-
-	clergymen = {
-		culture = afro_caribeno
 		religion = catholic
 		size = 75
 	}
 
 	artisans = {
+		culture = north_andean
+		religion = catholic
+		size = 375
+	}
+
+	soldiers = {
+		culture = north_andean
+		religion = catholic
+		size = 75
+	}
+
+	farmers = {
+		culture = north_andean
+		religion = catholic
+		size = 6600
+	}
+
+	clergymen = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 350
+		size = 112
+	}
+
+	artisans = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 525
 	}
 
 	soldiers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 1075
+		size = 1612
 	}
 
 	farmers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 5500
+		size = 8250
 	}
 
 	slaves = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 5000
+		size = 7500
 	}
 
 	soldiers = {
 		culture = panamaisch
 		religion = catholic
-		size = 5
+		size = 8
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = reformed
-		size = 5000
+		size = 7500
 	}
 
 	clergymen = {
 		culture = panamaisch
 		religion = reformed
-		size = 200
+		size = 300
 	}
 
 	artisans = {
 		culture = panamaisch
 		religion = reformed
-		size = 350
+		size = 525
 	}
 
 	soldiers = {
 		culture = panamaisch
 		religion = reformed
-		size = 750
+		size = 1125
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = catholic
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = protestant
-		size = 5000
+		size = 7500
 	}
 }
 #Cartagena de Indias (144000/36000 POPS)

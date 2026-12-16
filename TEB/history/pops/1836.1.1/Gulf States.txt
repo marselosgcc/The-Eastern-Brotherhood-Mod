@@ -5,73 +5,73 @@
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 900
 	}
 	
 	bureaucrats = {
 		culture = bedouin
 		religion = sunni
-		size = 1000
+		size = 1800
 	}
 	
 	aristocrats = {
 		culture = assyrian
 		religion = syriac
-		size = 500
+		size = 900
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 2000
+		size = 3600
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 1150
+		size = 2070
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 250
+		size = 450
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = syriac
-		size = 1000
+		size = 1800
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 6000
+		size = 10800
 	}
 
 	farmers = {
 		culture = assyrian
 		religion = syriac
-		size = 11000
+		size = 19800
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = shiite
-		size = 1000
+		size = 1800
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 3000
+		size = 5400
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 500
+		size = 900
 	}
 }
 #Bahrain Region (28000) #see Saudi Arabia.txt for balance of region  
@@ -81,85 +81,85 @@
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 125
+		size = 162
 	}
 
 	bureaucrats = {
 		culture = bedouin
 		religion = sunni
-		size = 25
+		size = 32
 	}
 
 	officers = {
 		culture = bedouin
 		religion = sunni
-		size = 10
+		size = 13
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 65
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 130
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 1050
+		size = 1365
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 500
+		size = 650
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = shiite
-		size = 50
+		size = 65
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = shiite
-		size = 150
+		size = 195
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = shiite
-		size = 3600
+		size = 4680
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = jewish
-		size = 50
+		size = 65
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = animist
-		size = 400
+		size = 520
 	}
 	
 	farmers = {
 		culture = persian
 		religion = sunni
-		size = 500
+		size = 650
 	}
 	
 	farmers = {
 		culture = bedouin
 		religion = orthodox
-		size = 250
+		size = 325
 	}
 }
 #Doha (8000/2000 POPS) #now part of Qatar 

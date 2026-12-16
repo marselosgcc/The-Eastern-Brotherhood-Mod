@@ -5,97 +5,97 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 25
+		size = 38
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 775
+		size = 1162
 	}
 
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 125
+		size = 188
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 25
+		size = 38
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 2875
+		size = 4312
 	}
 	
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 500
+		size = 750
 	}
 	
 	clergymen = {
 		culture = mashriqi
 		religion = druze
-		size = 100
+		size = 150
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 390
+		size = 585
 	}
 }
 #Jerash (16000/4000 POPS) #now part of Jordan

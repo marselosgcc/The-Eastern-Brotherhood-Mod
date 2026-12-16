@@ -146,55 +146,55 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 10
+		size = 75
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 15
+		size = 112
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 15
+		size = 112
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 10
+		size = 75
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 120
+		size = 912
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 100
+		size = 760
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = catholic
-		size = 270
+		size = 2052
 	}
 	
 	farmers = {
 		culture = afro_caribbean
 		religion = animist
-		size = 190
+		size = 1444
 	}
 	
 	farmers = {
 		culture = native_american_minor #native_american_minor
 		religion = animist
-		size = 2200
+		size = 16707
 	}
 
 }

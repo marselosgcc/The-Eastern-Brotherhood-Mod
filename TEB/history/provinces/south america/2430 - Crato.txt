@@ -1,4 +1,5 @@
 owner = BRZ
+add_core = BAH
 controller = BRZ
 add_core = BRZ
 trade_goods = cotton

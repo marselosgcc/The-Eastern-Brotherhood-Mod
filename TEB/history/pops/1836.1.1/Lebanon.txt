@@ -5,115 +5,115 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 125
+		size = 188
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 400
+		size = 600
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 175
+		size = 262
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 7425
+		size = 11138
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 300
+		size = 450
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 3700
+		size = 5550
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 1000
+		size = 1500
 	}
 	
 	clergymen = {
 		culture = mashriqi
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	artisans = {
 		culture = mashriqi
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	farmers = {
 		culture = mashriqi
 		religion = catholic
-		size = 12000
+		size = 18000
 	}
 	
 	aristocrats = {
 		culture = mashriqi
 		religion = druze
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = mashriqi
 		religion = druze
-		size = 400
+		size = 600
 	}
 	
 	artisans = {
 		culture = mashriqi
 		religion = druze
-		size = 2000
+		size = 3000
 	}
 	
 	soldiers = {
 		culture = mashriqi
 		religion = druze
-		size = 4000
+		size = 6000
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 58725
+		size = 88088
 	}
 }
 #Bayrut Region (260000)  #see Israel-Palestine.txt for balance of region
@@ -123,157 +123,157 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 50
+		size = 72
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 1000
+		size = 1440
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 1250
+		size = 1800
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 20075
+		size = 28908
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 1000
+		size = 1440
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 1250
+		size = 1800
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 12625
+		size = 18180
 	}
 
 	aristocrats = {
 		culture = mashriqi
 		religion = catholic
-		size = 150
+		size = 216
 	}
 	
 	bureaucrats = {
 		culture = mashriqi
 		religion = catholic
-		size = 1000
+		size = 1440
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = catholic
-		size = 2000
+		size = 2880
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = catholic
-		size = 1950
+		size = 2808
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = catholic
-		size = 39100
+		size = 56304
 	}
 	
 	soldiers = {
 		culture = mashriqi
 		religion = catholic
-		size = 325
+		size = 468
 	}
 	
 	officers = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 144
 	}
 	
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 144
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 180
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 4075
+		size = 5868
 	}
 	
 	aristocrats = {
 		culture = mashriqi
 		religion = druze
-		size = 50
+		size = 72
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = druze
-		size = 100
+		size = 144
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = druze
-		size = 500
+		size = 720
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 3625
+		size = 5220
 	}
 
 	clergymen = {
 		culture = armenian
 		religion = orthodox
-		size = 25
+		size = 36
 	}
 
 	artisans = {
 		culture = armenian
 		religion = orthodox
-		size = 1000
+		size = 1440
 	}
 
 	farmers = {
 		culture = armenian
 		religion = orthodox
-		size = 1325
+		size = 1908
 	}
 
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 1000
+		size = 1440
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 4900
+		size = 7056
 	}
 }
 #Askaleh (48000/12000 POPS) 

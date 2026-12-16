@@ -928,102 +928,102 @@
 	clergymen = {
 		culture = czech
 		religion = catholic
-		size = 125 
+		size = 150 
 	}
 
 	artisans = {
 		culture = czech
 		religion = catholic
-		size = 700
+		size = 840
 	}
 
 	soldiers = {
 		culture = czech
 		religion = catholic
-		size = 1250
+		size = 1500
 	}
 
 	farmers = {
 		culture = czech
 		religion = catholic
-		size = 13050 
+		size = 15660 
 	}
 
 	clergymen = {
 		culture = south_german
 		religion = catholic
-		size = 20  
+		size = 24  
 	}
 
 	artisans = {
 		culture = south_german
 		religion = catholic
-		size = 1000 
+		size = 1200 
 	}
 
 	soldiers = {
 		culture = south_german
 		religion = catholic
-		size = 250
+		size = 300
 	}
 
 	farmers = {
 		culture = south_german
 		religion = catholic
-		size = 955  
+		size = 1146  
 	}
 
 	aristocrats = {
 		culture = silesian
 		religion = catholic
-		size = 350  
+		size = 420  
 	}
 
 	clergymen = {
 		culture = silesian
 		religion = catholic
-		size = 150 
+		size = 180 
 	}
 
 	artisans = {
 		culture = silesian
 		religion = catholic
-		size = 700
+		size = 840
 	}
 
 	soldiers = {
 		culture = silesian
 		religion = catholic
-		size = 150
+		size = 180
 	}
 
 	serfs = {
 		culture = silesian
 		religion = catholic
-		size = 12650 
+		size = 15180 
 	}
 	
 	clergymen = {
 		culture = bulgarian
 		religion = catholic
-		size = 420  
+		size = 504  
 	}
 
 	artisans = {
 		culture = bulgarian
 		religion = catholic
-		size = 2400 
+		size = 2880 
 	}
 
 	soldiers = {
 		culture = bulgarian
 		religion = catholic
-		size = 3500
+		size = 4200
 	}
 
 	farmers = {
 		culture = bulgarian
 		religion = catholic
-		size = 7500 
+		size = 9000 
 	}
 }

@@ -5,115 +5,115 @@
 	aristocrats = {
 		culture = bedouin
 		religion = ibadi
-		size = 250
+		size = 488
 	}
 
 	bureaucrats = {
 		culture = bedouin
 		religion = ibadi
-		size = 925
+		size = 1803
 	}
 
 	officers = {
 		culture = bedouin
 		religion = ibadi
-		size = 450
+		size = 878
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = ibadi
-		size = 450
+		size = 878
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = ibadi
-		size = 4400
+		size = 8580
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = ibadi
-		size = 3000
+		size = 5850
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = ibadi
-		size = 1000
+		size = 1950
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = ibadi
-		size = 19625
+		size = 38268
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 550
+		size = 1072
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 2000
+		size = 3900
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 3000
+		size = 5850
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 7950
+		size = 15502
 	}
 
 	artisans = {
 		culture = baluchi
 		religion = sunni
-		size = 50
+		size = 98
 	}
 
 	soldiers = {
 		culture = baluchi
 		religion = sunni
-		size = 25
+		size = 48
 	}
 
 	farmers = {
 		culture = baluchi
 		religion = sunni
-		size = 925
+		size = 1803
 	}
 
 	clergymen = {
 		culture = persian
 		religion = shiite
-		size = 25
+		size = 48
 	}
 
 	artisans = {
 		culture = persian
 		religion = shiite
-		size = 50
+		size = 98
 	}
 
 	farmers = {
 		culture = persian
 		religion = shiite
-		size = 3925
+		size = 7653
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = animist
-		size = 5000
+		size = 9750
 	}
 }
 #Suhar (16000/4000 POPS)   
@@ -456,49 +456,149 @@
 	aristocrats = {
 		culture = bedouin
 		religion = ibadi
-		size = 5
+		size = 25
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = ibadi
-		size = 25
+		size = 121
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = ibadi
-		size = 25
+		size = 121
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = ibadi
-		size = 100
+		size = 486
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = ibadi
-		size = 300
+		size = 1467
 	}
 	
 	farmers = {
 		culture = baluchi
 		religion = sunni
-		size = 600
+		size = 3645
 	}
 	
 	slaves = {
 		culture = forest_bantu
 		religion = animist
-		size = 100
+		size = 486
 	}
 	
 	farmers = {
 		culture = baluchi
 		religion = shiite
-		size = 450
+		size = 2731
 	}
 
+	aristocrats = {
+		culture = baluchi
+		religion = ibadi
+		size = 9
+	}
+	clergymen = {
+		culture = baluchi
+		religion = ibadi
+		size = 32
+	}
+	artisans = {
+		culture = baluchi
+		religion = ibadi
+		size = 32
+	}
+	soldiers = {
+		culture = baluchi
+		religion = ibadi
+		size = 122
+	}
+	farmers = {
+		culture = baluchi
+		religion = ibadi
+		size = 355
+	}
+	slaves = {
+		culture = baluchi
+		religion = animist
+		size = 122
+	}
+	aristocrats = {
+		culture = persian
+		religion = ibadi
+		size = 3
+	}
+	clergymen = {
+		culture = persian
+		religion = ibadi
+		size = 14
+	}
+	artisans = {
+		culture = persian
+		religion = ibadi
+		size = 14
+	}
+	soldiers = {
+		culture = persian
+		religion = ibadi
+		size = 54
+	}
+	farmers = {
+		culture = persian
+		religion = ibadi
+		size = 163
+	}
+	farmers = {
+		culture = persian
+		religion = sunni
+		size = 405
+	}
+	slaves = {
+		culture = persian
+		religion = animist
+		size = 54
+	}
+	farmers = {
+		culture = persian
+		religion = shiite
+		size = 304
+	}
+	aristocrats = {
+		culture = persian
+		religion = ibadi
+		size = 1
+	}
+	clergymen = {
+		culture = persian
+		religion = ibadi
+		size = 3
+	}
+	artisans = {
+		culture = persian
+		religion = ibadi
+		size = 3
+	}
+	soldiers = {
+		culture = persian
+		religion = ibadi
+		size = 13
+	}
+	farmers = {
+		culture = persian
+		religion = ibadi
+		size = 40
+	}
+	slaves = {
+		culture = persian
+		religion = animist
+		size = 13
+	}
 }

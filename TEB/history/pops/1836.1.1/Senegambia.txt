@@ -6,67 +6,67 @@
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 17800
+		size = 26700
 	}
 	
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 		
 	officers = {
 		culture = french
 		religion = catholic
-		size = 150
+		size = 225
 	}
 	
 	farmers = {
 		culture = french
 		religion = catholic
-		size = 550
+		size = 825
 	}
 	
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 250
+		size = 375
 	}
 	
 }
@@ -143,37 +143,37 @@
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 400
+		size = 600
 	}
 
 	clergymen = {
 		culture = wolof
 		religion = sunni
-		size = 200
+		size = 300
 	}
 
 	artisans = {
 		culture = wolof
 		religion = sunni
-		size = 900
+		size = 1350
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 250
+		size = 375
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 16250
+		size = 24375
 	}
 
 	slaves = {
 		culture = wolof
 		religion = sunni
-		size = 4000
+		size = 6000
 	}
 }
 #Kaolack (160000/40000 POPS) #kingdom of the Sereer
@@ -181,67 +181,67 @@
 	aristocrats = {
 		culture = fulbe
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	clergymen = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = fulbe
 		religion = sunni
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = fulbe
 		religion = sunni
-		size = 1000
+		size = 1500
 	}
 
 	slaves = {
 		culture = wolof
 		religion = sunni
-		size = 8000
+		size = 12000
 	}
 
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = wolof
 		religion = sunni
-		size = 650
+		size = 975
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 35400
+		size = 53100
 	}
 }
 #Mboul (144000/36000 POPS)
@@ -249,49 +249,49 @@
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 650
+		size = 975
 	}
 
 	bureaucrats = {
 		culture = wolof
 		religion = sunni
-		size = 50
+		size = 75
 	}
 
 	officers = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = wolof
 		religion = sunni
-		size = 350
+		size = 525
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 150
+		size = 225
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 1400
+		size = 2100
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 41300
+		size = 61950
 	}
 
 	slaves = {
 		culture = wolof
 		religion = sunni
-		size = 7000
+		size = 10500
 	}
 }
 #uncolonized/French have trade post in 1836
@@ -300,97 +300,97 @@
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = wolof
 		religion = sunni
-		size = 150
+		size = 225
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 13700
+		size = 20550
 	}
 
 	slaves = {
 		culture = wolof
 		religion = sunni
-		size = 1100
+		size = 1650
 	}
 
 	aristocrats = {
 		culture = fulbe
 		religion = sunni
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
-		culture = fulbe
-		religion = sunni
-		size = 100
-	}
-
-	artisans = {
 		culture = fulbe
 		religion = sunni
 		size = 150
 	}
 
+	artisans = {
+		culture = fulbe
+		religion = sunni
+		size = 225
+	}
+
 	soldiers = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = fulbe
 		religion = sunni
-		size = 700
+		size = 1050
 	}
 	
 	officers = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	farmers = {
 		culture = french
 		religion = catholic
-		size = 750
+		size = 1125
 	}
 	
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 250
+		size = 375
 	}
 }
 #uncolonized/British have trade post in 1836
@@ -399,169 +399,169 @@
 	aristocrats = {
 		culture = mande
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	officers = {
 		culture = mande
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = mande
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mande
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = mande
 		religion = sunni
-		size = 200
+		size = 300
 	}
 
 	farmers = {
 		culture = mande
 		religion = sunni
-		size = 12446
+		size = 18669
 	}
 	
 	aristocrats = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	officers = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = fulbe
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = fulbe
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = fulbe
 		religion = sunni
-		size = 200
+		size = 300
 	}
 
 	farmers = {
 		culture = fulbe
 		religion = sunni
-		size = 5021
+		size = 7532
 	}
 	
 	aristocrats = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	officers = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = wolof
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = wolof
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = wolof
 		religion = sunni
-		size = 200
+		size = 300
 	}
 
 	farmers = {
 		culture = wolof
 		religion = sunni
-		size = 2834
+		size = 4251
 	}
 
 	aristocrats = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 	
 	officers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 850
+		size = 1275
 	}
 	
 	aristocrats = {
 		culture = western_nigritic
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = western_nigritic
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = sunni
-		size = 200
+		size = 300
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = sunni 	
-		size = 1549
+		size = 2324
 	}
 }
 #Futa Region (328000)
@@ -753,67 +753,67 @@
 	aristocrats = {
 		culture = western_nigritic
 		religion = sunni
-		size = 1150
+		size = 1725
 	}
 
 	clergymen = {
 		culture = western_nigritic
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	artisans = {
 		culture = western_nigritic
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = sunni
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = sunni
-		size = 31625
+		size = 47438
 	}
 	
 	aristocrats = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 	
 	artisans = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 300
+		size = 450
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 30000
+		size = 45000
 	}
 
 	slaves = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 3475
+		size = 5212
 	}
 }
 #Velingara (104000/26000 POPS

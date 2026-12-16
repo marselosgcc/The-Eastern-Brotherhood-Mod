@@ -163,37 +163,67 @@
 	aristocrats = {
 		culture = korean
 		religion = mahayana
-		size = 3500
+		size = 1680
 	}
 
 	clergymen = {
 		culture = korean
 		religion = mahayana
-		size = 1800
+		size = 864
 	}
 
 	artisans = {
 		culture = korean
 		religion = mahayana
-		size = 9000
+		size = 4320
 	}
 
 	soldiers = {
 		culture = korean
 		religion = mahayana
-		size = 6100
+		size = 2928
 	}
 
 	farmers = {
 		culture = korean
 		religion = mahayana
-		size = 152600
+		size = 73248
 	}
 
 	slaves = {
 		culture = korean
 		religion = mahayana
-		size = 17000
+		size = 8160
+	}
+	aristocrats = {
+		culture = manchu
+		religion = mahayana
+		size = 1820
+	}
+	clergymen = {
+		culture = manchu
+		religion = mahayana
+		size = 936
+	}
+	artisans = {
+		culture = manchu
+		religion = mahayana
+		size = 4680
+	}
+	soldiers = {
+		culture = manchu
+		religion = mahayana
+		size = 3172
+	}
+	farmers = {
+		culture = manchu
+		religion = mahayana
+		size = 79352
+	}
+	slaves = {
+		culture = manchu
+		religion = mahayana
+		size = 8840
 	}
 }
 #Kimchaek (260000/65000 POPS)
@@ -201,37 +231,67 @@
 	aristocrats = {
 		culture = korean
 		religion = mahayana
-		size = 1150
+		size = 920
 	}
 
 	clergymen = {
 		culture = korean
 		religion = mahayana
-		size = 1625
+		size = 1300
 	}
 
 	artisans = {
 		culture = korean
 		religion = mahayana
-		size = 9000
+		size = 7200
 	}
 
 	soldiers = {
 		culture = korean
 		religion = mahayana
-		size = 6000
+		size = 4800
 	}
 
 	farmers = {
 		culture = korean
 		religion = mahayana
-		size = 154625
+		size = 123700
 	}
 
 	slaves = {
 		culture = korean
 		religion = mahayana
-		size = 12000
+		size = 9600
+	}
+	aristocrats = {
+		culture = manchu
+		religion = mahayana
+		size = 230
+	}
+	clergymen = {
+		culture = manchu
+		religion = mahayana
+		size = 325
+	}
+	artisans = {
+		culture = manchu
+		religion = mahayana
+		size = 1800
+	}
+	soldiers = {
+		culture = manchu
+		religion = mahayana
+		size = 1200
+	}
+	farmers = {
+		culture = manchu
+		religion = mahayana
+		size = 30925
+	}
+	slaves = {
+		culture = manchu
+		religion = mahayana
+		size = 2400
 	}
 }
 #Kyonggi Region (2620000)
@@ -914,37 +974,247 @@
 	aristocrats = {
 		culture = korean
 		religion = mahayana
-		size = 1350
+		size = 293
 	}
 
 	clergymen = {
 		culture = korean
 		religion = mahayana
-		size = 725
+		size = 158
 	}
 
 	artisans = {
 		culture = korean
 		religion = mahayana
-		size = 7000
+		size = 1521
 	}
 
 	soldiers = {
 		culture = korean
 		religion = mahayana
-		size = 2000
+		size = 435
 	}
 
 	farmers = {
 		culture = korean
 		religion = mahayana
-		size = 53725
+		size = 11676
 	}
 
 	slaves = {
 		culture = korean
 		religion = mahayana
-		size = 9800
+		size = 2130
 	}
 
+	aristocrats = {
+		culture = japanese
+		religion = mahayana
+		size = 240
+	}
+	clergymen = {
+		culture = japanese
+		religion = mahayana
+		size = 128
+	}
+	artisans = {
+		culture = japanese
+		religion = mahayana
+		size = 1245
+	}
+	soldiers = {
+		culture = japanese
+		religion = mahayana
+		size = 356
+	}
+	farmers = {
+		culture = japanese
+		religion = mahayana
+		size = 9552
+	}
+	slaves = {
+		culture = japanese
+		religion = mahayana
+		size = 1743
+	}
+	aristocrats = {
+		culture = korean
+		religion = shinto
+		size = 440
+	}
+	clergymen = {
+		culture = korean
+		religion = shinto
+		size = 236
+	}
+	artisans = {
+		culture = korean
+		religion = shinto
+		size = 2282
+	}
+	soldiers = {
+		culture = korean
+		religion = shinto
+		size = 652
+	}
+	farmers = {
+		culture = korean
+		religion = shinto
+		size = 17514
+	}
+	slaves = {
+		culture = korean
+		religion = shinto
+		size = 3195
+	}
+	aristocrats = {
+		culture = japanese
+		religion = shinto
+		size = 361
+	}
+	clergymen = {
+		culture = japanese
+		religion = shinto
+		size = 194
+	}
+	artisans = {
+		culture = japanese
+		religion = shinto
+		size = 1867
+	}
+	soldiers = {
+		culture = japanese
+		religion = shinto
+		size = 533
+	}
+	farmers = {
+		culture = japanese
+		religion = shinto
+		size = 14330
+	}
+	slaves = {
+		culture = japanese
+		religion = shinto
+		size = 2614
+	}
+	aristocrats = {
+		culture = korean
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = korean
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = korean
+		religion = catholic
+		size = 19
+	}
+	soldiers = {
+		culture = korean
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = korean
+		religion = catholic
+		size = 144
+	}
+	slaves = {
+		culture = korean
+		religion = catholic
+		size = 26
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 15
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 118
+	}
+	slaves = {
+		culture = japanese
+		religion = catholic
+		size = 21
+	}
+	aristocrats = {
+		culture = korean
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = korean
+		religion = catholic
+		size = 3
+	}
+	artisans = {
+		culture = korean
+		religion = catholic
+		size = 28
+	}
+	soldiers = {
+		culture = korean
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = korean
+		religion = catholic
+		size = 215
+	}
+	slaves = {
+		culture = korean
+		religion = catholic
+		size = 39
+	}
+	aristocrats = {
+		culture = japanese
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = japanese
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = japanese
+		religion = catholic
+		size = 23
+	}
+	soldiers = {
+		culture = japanese
+		religion = catholic
+		size = 7
+	}
+	farmers = {
+		culture = japanese
+		religion = catholic
+		size = 176
+	}
+	slaves = {
+		culture = japanese
+		religion = catholic
+		size = 32
+	}
 }

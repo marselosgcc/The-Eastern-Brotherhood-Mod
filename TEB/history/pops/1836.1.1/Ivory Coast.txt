@@ -5,37 +5,37 @@
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 1075
+		size = 1612
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 19875
+		size = 29812
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 5000
+		size = 7500
 	}
 }
 #Sassandra (282000/47000 POPS)
@@ -43,73 +43,73 @@
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 8025
+		size = 12038
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 3000
+		size = 4500
 	}
 
 	aristocrats = {
 		culture = kru
 		religion = fetishist
-		size = 725
+		size = 1088
 	}
 
 	clergymen = {
 		culture = kru
 		religion = fetishist
-		size = 375
+		size = 562
 	}
 
 	artisans = {
 		culture = kru
 		religion = fetishist
-		size = 1500
+		size = 2250
 	}
 
 	soldiers = {
 		culture = kru
 		religion = fetishist
-		size = 375
+		size = 562
 	}
 
 	farmers = {
 		culture = kru
 		religion = fetishist
-		size = 22025
+		size = 33038
 	}
 
 	slaves = {
 		culture = kru
 		religion = fetishist
-		size = 10000
+		size = 15000
 	}
 }
 #Grand Bassam (88000/22000 POPS)
@@ -117,37 +117,37 @@
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 425
+		size = 638
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 16025
+		size = 24038
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 4000
+		size = 6000
 	}
 }
 #Bouake (60000/15000 POPS)

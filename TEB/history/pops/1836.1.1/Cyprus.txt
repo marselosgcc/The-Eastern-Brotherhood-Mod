@@ -5,85 +5,85 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 275
+		size = 396
 	}
 
 	bureaucrats = {
 		culture = turkish
 		religion = sunni
-		size = 50
+		size = 72
 	}
 
 	officers = {
 		culture = turkish
 		religion = sunni
-		size = 110
+		size = 158
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 110
+		size = 158
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 500
+		size = 720
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 1750
+		size = 2520
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 2875
+		size = 4140
 	}
 	
 	aristocrats = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 173
 	}
 	
 	officers = {
 		culture = greek
 		religion = orthodox
-		size = 120
+		size = 173
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 1500
+		size = 2160
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 1000
+		size = 1440
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 750
+		size = 1080
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 19000
+		size = 27360
 	}
 
 	slaves = {
 		culture = greek
 		religion = orthodox
-		size = 1000
+		size = 1440
 	}
 }
 #Limassol (44000/11000 POPS)
@@ -91,55 +91,55 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 200
+		size = 288
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 110
+		size = 158
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 300
+		size = 432
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 100
+		size = 144
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 2050
+		size = 2952
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 1500
+		size = 2160
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 520
+		size = 749
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 400
+		size = 576
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 11250
+		size = 16200
 	}
 }
 #Famagusta (44000/11000 POPS)
@@ -147,55 +147,55 @@
 	aristocrats = {
 		culture = turkish
 		religion = sunni
-		size = 200
+		size = 288
 	}
 
 	clergymen = {
 		culture = turkish
 		religion = sunni
-		size = 1100
+		size = 1584
 	}
 
 	artisans = {
 		culture = turkish
 		religion = sunni
-		size = 1500
+		size = 2160
 	}
 
 	soldiers = {
 		culture = turkish
 		religion = sunni
-		size = 7000
+		size = 10080
 	}
 
 	farmers = {
 		culture = turkish
 		religion = sunni
-		size = 11000
+		size = 15840
 	}
 	
 	soldiers = {
 		culture = greek
 		religion = orthodox
-		size = 150
+		size = 216
 	}
 
 	clergymen = {
 		culture = greek
 		religion = orthodox
-		size = 110
+		size = 158
 	}
 
 	artisans = {
 		culture = greek
 		religion = orthodox
-		size = 400
+		size = 576
 	}
 
 	farmers = {
 		culture = greek
 		religion = orthodox
-		size = 7425
+		size = 10692
 	}
 
 }

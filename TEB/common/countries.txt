@@ -33,6 +33,7 @@ DIY		="countries/Dustakid.txt"
 RMM		="countries/Malatya.txt"
 CPP		="countries/Cappadocia.txt"
 UCP		="countries/Turcokurdish.txt"
+IRA		="countries/Iran.txt"
 ###France Mod###
 NZF		="countries/French New Zealand.txt"
 FAS		="countries/French Australia.txt"

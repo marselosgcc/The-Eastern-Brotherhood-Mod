@@ -1,4 +1,6 @@
 owner = AFG
+add_core = IRA
+add_core = PER
 controller = AFG
 add_core = AFG
 

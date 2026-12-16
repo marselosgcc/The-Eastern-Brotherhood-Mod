@@ -1,6 +1,6 @@
-owner = AFG
-controller = AFG
+owner = BUK
+add_core = BUK
+controller = BUK
 
-add_core = AFG
 trade_goods = cattle
 life_rating = 35

@@ -481,31 +481,86 @@
 	aristocrats = {
 		culture = asian_minor
 		religion = sunni
-		size = 50
+		size = 48
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = sunni
-		size = 50
+		size = 48
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = sunni
-		size = 500
+		size = 479
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = sunni
-		size = 75
+		size = 72
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = sunni
-		size = 5325
+		size = 5102
 	}
 
+	aristocrats = {
+		culture = asian_minor
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = asian_minor
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = asian_minor
+		religion = protestant
+		size = 12
+	}
+	soldiers = {
+		culture = asian_minor
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = asian_minor
+		religion = protestant
+		size = 127
+	}
+	aristocrats = {
+		culture = anglo_indian
+		religion = sunni
+		size = 1
+	}
+	clergymen = {
+		culture = anglo_indian
+		religion = sunni
+		size = 1
+	}
+	artisans = {
+		culture = anglo_indian
+		religion = sunni
+		size = 9
+	}
+	soldiers = {
+		culture = anglo_indian
+		religion = sunni
+		size = 1
+	}
+	farmers = {
+		culture = anglo_indian
+		religion = sunni
+		size = 94
+	}
+	farmers = {
+		culture = anglo_indian
+		religion = protestant
+		size = 2
+	}
 }

@@ -123,103 +123,103 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 1200
+		size = 1800
 	}
 
 	bureaucrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 2050
+		size = 3075
 	}
 
 	officers = {
 		culture = mashriqi
 		religion = sunni
-		size = 1750
+		size = 2625
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 2300
+		size = 3450
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 8300
+		size = 12450
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 2075
+		size = 3112
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 15100
+		size = 22650
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
+		size = 1125
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = orthodox
+		size = 2738
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = orthodox
+		size = 19650
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = catholic
 		size = 750
 	}
 
-	artisans = {
-		culture = mashriqi
-		religion = orthodox
-		size = 1825
-	}
-
-	farmers = {
-		culture = mashriqi
-		religion = orthodox
-		size = 13100
-	}
-
-	artisans = {
-		culture = mashriqi
-		religion = catholic
-		size = 500
-	}
-
 	farmers = {
 		culture = mashriqi
 		religion = catholic
-		size = 5000
+		size = 7500
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 20000
+		size = 30000
 	}
 
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 500
+		size = 750
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 4875
+		size = 7312
 	}
 
 	farmers = {
 		culture = sephardic
 		religion = jewish
-		size = 1175
+		size = 1762
 	}
 }
 #Nablus (44000/11000 POPS)
@@ -227,67 +227,122 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 265
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 212
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 1025
+		size = 2178
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 265
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 7625
+		size = 16203
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 25
+		size = 53
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 125
+		size = 265
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 850
+		size = 1806
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = druze
-		size = 25
+		size = 53
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = druze
-		size = 100
+		size = 212
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = druze
-		size = 875
+		size = 1860
+	}
+	aristocrats = {
+		culture = mashriqi
+		religion = catholic
+		size = 47
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 38
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 384
+	}
+	soldiers = {
+		culture = mashriqi
+		religion = catholic
+		size = 47
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 2859
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 47
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 319
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 38
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 328
 	}
 }
 #Jaffa (48000/12000 POPS)
@@ -295,67 +350,122 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 265
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 212
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 1100
+		size = 2338
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 265
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 7550
+		size = 16044
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 25
+		size = 53
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = orthodox
-		size = 100
+		size = 212
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = orthodox
-		size = 875
+		size = 1860
 	}
 
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 25
+		size = 53
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 300
+		size = 638
 	}
 
 	farmers = {
 		culture = sephardic
 		religion = jewish
-		size = 1675
+		size = 3560
+	}
+	aristocrats = {
+		culture = mashriqi
+		religion = catholic
+		size = 47
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 38
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 412
+	}
+	soldiers = {
+		culture = mashriqi
+		religion = catholic
+		size = 47
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 2831
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 38
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 328
+	}
+	clergymen = {
+		culture = sephardic
+		religion = catholic
+		size = 9
+	}
+	artisans = {
+		culture = sephardic
+		religion = catholic
+		size = 112
+	}
+	farmers = {
+		culture = sephardic
+		religion = catholic
+		size = 628
 	}
 }
 #Gaza (44000/11000 POPS)
@@ -363,37 +473,61 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 312
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 250
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 1250
+		size = 3125
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 125
+		size = 312
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 7400
+		size = 18500
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = orthodox
-		size = 25
+		size = 62
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = orthodox
+		size = 625
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = orthodox
+		size = 4312
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = shiite
+		size = 2500
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 35000
 	}
 
 	artisans = {
@@ -404,32 +538,8 @@
 
 	farmers = {
 		culture = mashriqi
-		religion = orthodox
-		size = 1725
-	}
-
-	artisans = {
-		culture = mashriqi
-		religion = shiite
-		size = 1000
-	}
-
-	farmers = {
-		culture = mashriqi
-		religion = shiite
-		size = 14000
-	}
-
-	artisans = {
-		culture = mashriqi
-		religion = orthodox
-		size = 100
-	}
-
-	farmers = {
-		culture = mashriqi
 		religion = catholic
-		size = 2000
+		size = 5000
 	}
 }
 #Beersheba (36000/9000 POPS)

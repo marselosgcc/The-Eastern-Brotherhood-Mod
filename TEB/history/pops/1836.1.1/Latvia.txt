@@ -5,127 +5,127 @@
 	clergymen = {
 		culture = latvian
 		religion = protestant
-		size = 325
+		size = 488
 	}
 
 	artisans = {
 		culture = latvian
 		religion = protestant
-		size = 1500
+		size = 2250
 	}
 
 	soldiers = {
 		culture = latvian
 		religion = protestant
-		size = 2400
+		size = 3600
 	}
 
 	farmers = {
 		culture = latvian
 		religion = protestant
-		size = 36775
+		size = 55162
 	}
 
 	aristocrats = {
 		culture = volga_german
 		religion = protestant
-		size = 650
+		size = 975
 	}
 
 	bureaucrats = {
 		culture = volga_german
 		religion = protestant
-		size = 200
+		size = 300
 	}
 
 	officers = {
 		culture = volga_german
 		religion = protestant
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = volga_german
 		religion = protestant
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = volga_german
 		religion = protestant
-		size = 1000
+		size = 1500
 	}
 
 	artisans = {
 		culture = volga_german
 		religion = protestant
-		size = 6725
+		size = 10088
 	}
 
 	soldiers = {
 		culture = volga_german
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	aristocrats = {
 		culture = russian
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	bureaucrats = {
 		culture = russian
 		religion = orthodox
-		size = 100
+		size = 150
 	}
 
 	officers = {
-		culture = russian
-		religion = orthodox
-		size = 100
-	}
-
-	clergymen = {
-		culture = russian
-		religion = orthodox
-		size = 100
-	}
-
-	artisans = {
-		culture = russian
-		religion = orthodox
-		size = 1500
-	}
-
-	soldiers = {
 		culture = russian
 		religion = orthodox
 		size = 150
 	}
 
 	clergymen = {
+		culture = russian
+		religion = orthodox
+		size = 150
+	}
+
+	artisans = {
+		culture = russian
+		religion = orthodox
+		size = 2250
+	}
+
+	soldiers = {
+		culture = russian
+		religion = orthodox
+		size = 225
+	}
+
+	clergymen = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = ashkenazi
 		religion = jewish
-		size = 2075
+		size = 3112
 	}
 
 	soldiers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 100
+		size = 150
 	}
 	
 	farmers = {
 		culture = ashkenazi
 		religion = jewish
-		size = 800
+		size = 1200
 	}
 }
 #Valmeira (516000/129000 POPS)  

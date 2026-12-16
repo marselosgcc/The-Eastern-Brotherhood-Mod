@@ -545,79 +545,79 @@
 	clergymen = {
 		culture = croat
 		religion = catholic
-		size = 50
+		size = 112
 	}
 
 	artisans = {
 		culture = croat
 		religion = catholic
-		size = 1200
+		size = 2700
 	}
 
 	soldiers = {
 		culture = croat
 		religion = catholic
-		size = 50
+		size = 112
 	}
 
 	farmers = {
 		culture = croat
 		religion = catholic
-		size = 4700
+		size = 10575
 	}
 
 	aristocrats = {
 		culture = north_italian
 		religion = catholic
-		size = 150
+		size = 338
 	}
 
 	clergymen = {
 		culture = north_italian
 		religion = catholic
-		size = 50
+		size = 112
 	}
 
 	artisans = {
 		culture = north_italian
 		religion = catholic
-		size = 1300
+		size = 2925
 	}
 
 	soldiers = {
 		culture = north_italian
 		religion = catholic
-		size = 75
+		size = 168
 	}
 
 	farmers = {
 		culture = north_italian
 		religion = catholic
-		size = 4425
+		size = 9957
 	}
 
 	clergymen = {
 		culture = hungarian
 		religion = catholic
-		size = 25
+		size = 57
 	}
 
 	artisans = {
 		culture = hungarian
 		religion = catholic
-		size = 250
+		size = 562
 	}
 
 	soldiers = {
 		culture = hungarian
 		religion = catholic
-		size = 25
+		size = 57
 	}
 
 	farmers = {
 		culture = hungarian
 		religion = catholic
-		size = 700
+		size = 1575
 	}
 }
 #Baranya Region (180000) #see Hungary.txt for balance of Region

@@ -5,67 +5,67 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 500
+		size = 750
 	}
 
 	bureaucrats = {
 		culture = central_american
 		religion = catholic
-		size = 500
+		size = 750
 	}
 
 	officers = {
 		culture = central_american
 		religion = catholic
-		size = 110
-	}
-
-	clergymen = {
-		culture = central_american
-		religion = catholic
 		size = 165
 	}
 
+	clergymen = {
+		culture = central_american
+		religion = catholic
+		size = 248
+	}
+
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 925
+		size = 1388
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 785
+		size = 1178
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 16200
+		size = 24300
 	}
 
 	clergymen = {
 		culture = mayan
 		religion = catholic
-		size = 60
+		size = 90
 	}
 
 	artisans = {
 		culture = mayan
 		religion = catholic
-		size = 600
+		size = 900
 	}
 
 	soldiers = {
 		culture = mayan
 		religion = catholic
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = mayan
 		religion = catholic
-		size = 15525
+		size = 23288
 	}
 }
 #Quetzaltenango (112000/28000 POPS)

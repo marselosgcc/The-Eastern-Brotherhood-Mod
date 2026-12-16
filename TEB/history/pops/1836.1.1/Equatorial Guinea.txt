@@ -6,79 +6,79 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 	
 	officers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 20
+		size = 30
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 20
+		size = 30
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 120
+		size = 180
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 530
+		size = 795
 	}
 	
 	aristocrats = {
 		culture = ibo
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 	
 	officers = {
 		culture = ibo
 		religion = fetishist
-		size = 20
+		size = 30
 	}
 
 	clergymen = {
 		culture = ibo
 		religion = fetishist
-		size = 20
+		size = 30
 	}
 
 	artisans = {
 		culture = ibo
 		religion = fetishist
-		size = 120
+		size = 180
 	}
 
 	soldiers = {
 		culture = ibo
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = ibo
 		religion = fetishist
-		size = 700
+		size = 1050
 	}
 
 	slaves = {
 		culture = kru
 		religion = fetishist
-		size = 630
+		size = 945
 	}
 }
 #uncolonized in 1836
@@ -87,66 +87,66 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 350
+		size = 525
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 300
+		size = 450
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 1500
+		size = 2250
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 350
+		size = 525
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 31500
+		size = 47250
 	}
 	
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 1000
+		size = 1500
 	}
 	
 	slaves = {
 		culture = ibo
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 }

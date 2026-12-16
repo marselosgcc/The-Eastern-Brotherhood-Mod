@@ -81,43 +81,43 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 1500
+		size = 2250
 	}
 	
 	bureaucrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 750
+		size = 1125
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 3250
+		size = 4875
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 1000
+		size = 1500
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 53500
+		size = 80250
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 20000
+		size = 30000
 	}
 }
 #uncolonized in 1836 

@@ -5,151 +5,151 @@
 	aristocrats = {
 		culture = albanian
 		religion = catholic
-		size = 2450
+		size = 3675
 	}
 
 	clergymen = {
 		culture = albanian
 		religion = catholic
-		size = 325
+		size = 488
 	}
 
 	artisans = {
 		culture = greek
-		religion = catholic
-		size = 2000
-	}
-
-	soldiers = {
-		culture = albanian
 		religion = catholic
 		size = 3000
 	}
 
+	soldiers = {
+		culture = albanian
+		religion = catholic
+		size = 4500
+	}
+
 	farmers = {
 		culture = greek
 		religion = catholic
-		size = 12225
+		size = 18338
 	}
 
 	aristocrats = {
 		culture = hungarian
 		religion = orthodox
-		size = 125
+		size = 188
 	}
 	
 	officers = {
 		culture = hungarian
 		religion = orthodox
-		size = 110
+		size = 165
 	}
 	
 	soldiers = {
 		culture = hungarian
 		religion = orthodox
-		size = 200
-	}
-	
-	clergymen = {
-		culture = hungarian
-		religion = orthodox
-		size = 125
-	}
-
-	artisans = {
-		culture = hungarian
-		religion = orthodox
-		size = 22100
-	}
-
-	farmers = {
-		culture = hungarian
-		religion = orthodox
-		size = 56350
-	}
-	
-	aristocrats = {
-		culture = hungarian
-		religion = jewish
-		size = 1200
-	}
-	
-	officers = {
-		culture = hungarian
-		religion = jewish
-		size = 920
-	}
-	
-	soldiers = {
-		culture = hungarian
-		religion = jewish
-		size = 2000
-	}
-	
-	clergymen = {
-		culture = hungarian
-		religion = jewish
-		size = 2500
-	}
-
-	artisans = {
-		culture = hungarian
-		religion = jewish
-		size = 15000
-	}
-
-	farmers = {
-		culture = hungarian
-		religion = jewish
-		size = 25000
-	}
-	
-	aristocrats = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	officers = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-	
-	soldiers = {
-		culture = greek
-		religion = orthodox
-		size = 200
-	}
-
-	clergymen = {
-		culture = greek
-		religion = orthodox
-		size = 110
-	}
-
-	artisans = {
-		culture = greek
-		religion = orthodox
-		size = 1200
-	}
-
-	farmers = {
-		culture = greek
-		religion = orthodox
-		size = 11200
-	}
-
-	artisans = {
-		culture = sephardic
-		religion = jewish
-		size = 700
-	}
-
-	farmers = {
-		culture = sephardic
-		religion = jewish
 		size = 300
+	}
+	
+	clergymen = {
+		culture = hungarian
+		religion = orthodox
+		size = 188
+	}
+
+	artisans = {
+		culture = hungarian
+		religion = orthodox
+		size = 33150
+	}
+
+	farmers = {
+		culture = hungarian
+		religion = orthodox
+		size = 84525
+	}
+	
+	aristocrats = {
+		culture = hungarian
+		religion = jewish
+		size = 1800
+	}
+	
+	officers = {
+		culture = hungarian
+		religion = jewish
+		size = 1380
+	}
+	
+	soldiers = {
+		culture = hungarian
+		religion = jewish
+		size = 3000
+	}
+	
+	clergymen = {
+		culture = hungarian
+		religion = jewish
+		size = 3750
+	}
+
+	artisans = {
+		culture = hungarian
+		religion = jewish
+		size = 22500
+	}
+
+	farmers = {
+		culture = hungarian
+		religion = jewish
+		size = 37500
+	}
+	
+	aristocrats = {
+		culture = greek
+		religion = orthodox
+		size = 165
+	}
+	
+	officers = {
+		culture = greek
+		religion = orthodox
+		size = 165
+	}
+	
+	soldiers = {
+		culture = greek
+		religion = orthodox
+		size = 300
+	}
+
+	clergymen = {
+		culture = greek
+		religion = orthodox
+		size = 165
+	}
+
+	artisans = {
+		culture = greek
+		religion = orthodox
+		size = 1800
+	}
+
+	farmers = {
+		culture = greek
+		religion = orthodox
+		size = 16800
+	}
+
+	artisans = {
+		culture = sephardic
+		religion = jewish
+		size = 1050
+	}
+
+	farmers = {
+		culture = sephardic
+		religion = jewish
+		size = 450
 	}
 }
 #Monastir Region (268000) #see Greece.txt for balance of region 

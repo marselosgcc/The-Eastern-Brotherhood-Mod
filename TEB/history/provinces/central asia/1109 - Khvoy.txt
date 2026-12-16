@@ -1,4 +1,5 @@
 owner = PER
+add_core = IRA
 add_core = KDS
 controller = PER
 add_core = PER

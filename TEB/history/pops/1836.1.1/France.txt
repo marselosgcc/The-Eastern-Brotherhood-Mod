@@ -1411,79 +1411,79 @@
 	aristocrats = {
 		culture = breton
 		religion = catholic
-		size = 1350
+		size = 2025
 	}
 	
 	aristocrats = {
 		culture = french
 		religion = catholic
-		size = 3000
+		size = 4500
 	}
 
 	officers = {
 		culture = french
 		religion = catholic
-		size = 750
+		size = 1125
 	}
 
 	bureaucrats = {
 		culture = french
 		religion = catholic
-		size = 1550
+		size = 2325
 	}
 	
 	clergymen = {
 		culture = french
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = french
 		religion = catholic
-		size = 500
+		size = 750
 	}
 	
 	soldiers = {
 		culture = french
 		religion = catholic
-		size = 400
+		size = 600
 	}
 	
 	farmers = {
 		culture = french
 		religion = catholic
-		size = 5000
+		size = 7500
 	}
 
 	clergymen = {
 		culture = breton
 		religion = catholic
-		size = 1050
+		size = 1575
 	}
 
 	artisans = {
 		culture = breton
 		religion = catholic
-		size = 9500
+		size = 14250
 	}
 
 	artisans = {
 		culture = breton
 		religion = catholic
-		size = 6000
+		size = 9000
 	}
 
 	soldiers = {
 		culture = breton
 		religion = catholic
-		size = 1000
+		size = 1500
 	}
 
 	farmers = {
 		culture = breton
 		religion = catholic
-		size = 110800
+		size = 166200
 	}
 }
 #St Brieuc (604000/151000 POPS)

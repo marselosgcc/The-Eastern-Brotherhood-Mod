@@ -5,55 +5,190 @@
 	aristocrats = {
 		culture = dutch
 		religion = protestant
-		size = 75
+		size = 42
 	}
 
 	bureaucrats = {
 		culture = dutch
 		religion = protestant
-		size = 60
+		size = 34
 	}
 
 	artisans = {
 		culture = dutch
 		religion = protestant
-		size = 100
+		size = 56
 	}
 
 	soldiers = {
 		culture = dutch
 		religion = protestant
-		size = 75
+		size = 42
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 25
+		size = 14
 	}
 
 	artisans = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 1750
+		size = 980
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 1200
+		size = 672
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 25
+		size = 14
 	}
 
 	slaves = {
 		culture = afro_caribbean
 		religion = animist
-		size = 9000
+		size = 5040
+	}
+	aristocrats = {
+		culture = afro_antillean
+		religion = protestant
+		size = 64
+	}
+	bureaucrats = {
+		culture = afro_antillean
+		religion = protestant
+		size = 50
+	}
+	artisans = {
+		culture = afro_antillean
+		religion = protestant
+		size = 1308
+	}
+	soldiers = {
+		culture = afro_antillean
+		religion = protestant
+		size = 82
+	}
+	clergymen = {
+		culture = afro_antillean
+		religion = protestant
+		size = 22
+	}
+	artisans = {
+		culture = afro_antillean
+		religion = protestant
+		size = 244
+	}
+	farmers = {
+		culture = afro_antillean
+		religion = protestant
+		size = 1008
+	}
+	soldiers = {
+		culture = afro_antillean
+		religion = protestant
+		size = 2
+	}
+	slaves = {
+		culture = afro_antillean
+		religion = animist
+		size = 7560
+	}
+	aristocrats = {
+		culture = dutch
+		religion = catholic
+		size = 18
+	}
+	bureaucrats = {
+		culture = dutch
+		religion = catholic
+		size = 14
+	}
+	artisans = {
+		culture = dutch
+		religion = catholic
+		size = 24
+	}
+	soldiers = {
+		culture = dutch
+		religion = catholic
+		size = 18
+	}
+	clergymen = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 420
+	}
+	farmers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 288
+	}
+	soldiers = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 6
+	}
+	slaves = {
+		culture = afro_caribbean
+		religion = catholic
+		size = 2160
+	}
+	aristocrats = {
+		culture = afro_antillean
+		religion = catholic
+		size = 26
+	}
+	bureaucrats = {
+		culture = afro_antillean
+		religion = catholic
+		size = 22
+	}
+	artisans = {
+		culture = afro_antillean
+		religion = catholic
+		size = 562
+	}
+	soldiers = {
+		culture = afro_antillean
+		religion = catholic
+		size = 34
+	}
+	clergymen = {
+		culture = afro_antillean
+		religion = catholic
+		size = 8
+	}
+	artisans = {
+		culture = afro_antillean
+		religion = catholic
+		size = 106
+	}
+	farmers = {
+		culture = afro_antillean
+		religion = catholic
+		size = 432
+	}
+	soldiers = {
+		culture = afro_antillean
+		religion = catholic
+		size = 2
+	}
+	slaves = {
+		culture = afro_antillean
+		religion = catholic
+		size = 3240
 	}
 }
 #Aperina (8000/2000 POPS)

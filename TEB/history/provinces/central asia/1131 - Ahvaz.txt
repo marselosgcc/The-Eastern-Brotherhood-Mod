@@ -1,4 +1,5 @@
 owner = PER
+add_core = IRA
 controller = PER
 add_core = PER
 add_core = ARU

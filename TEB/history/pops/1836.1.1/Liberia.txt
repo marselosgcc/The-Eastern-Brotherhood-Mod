@@ -5,75 +5,105 @@
 	aristocrats = {
 		culture = afro_american
 		religion = protestant
-		size = 500
+		size = 750
 	}
 	
 	officers = {
 		culture = afro_american
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = afro_american
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = afro_american
 		religion = protestant
-		size = 1010
+		size = 1515
 	}
 
 	artisans = {
 		culture = afro_american
 		religion = protestant
-		size = 300
+		size = 450
 	}
 
 	soldiers = {
 		culture = afro_american
 		religion = protestant
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = kru
 		religion = protestant
-		size = 2775
+		size = 4162
 	}
 
 	aristocrats = {
 		culture = kru
 		religion = fetishist
-		size = 875
+		size = 1312
 	}
 
 	clergymen = {
 		culture = kru
 		religion = fetishist
-		size = 450
+		size = 675
 	}
 
 	artisans = {
 		culture = kru
 		religion = fetishist
-		size = 2350
+		size = 3525
 	}
 
 	soldiers = {
 		culture = kru
 		religion = fetishist
-		size = 450
+		size = 675
 	}
 
 	farmers = {
 		culture = kru
 		religion = fetishist
-		size = 45875
+		size = 68812
 	}
 
+	aristocrats = {
+		culture = mande
+		religion = fetishist
+		size = 225
+	}
+
+	clergymen = {
+		culture = mande
+		religion = fetishist
+		size = 150
+	}
+
+	artisans = {
+		culture = mande
+		religion = fetishist
+		size = 675
+	}
+
+	soldiers = {
+		culture = mande
+		religion = fetishist
+		size = 150
+	}
+
+	farmers = {
+		culture = mande
+		religion = fetishist
+		size = 7838
+	}
+	#was african minor
 	aristocrats = {
 		culture = mande
 		religion = fetishist
@@ -83,55 +113,25 @@
 	clergymen = {
 		culture = mande
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mande
 		religion = fetishist
-		size = 450
+		size = 300
 	}
 
 	soldiers = {
 		culture = mande
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = mande
 		religion = fetishist
-		size = 5225
-	}
-	#was african minor
-	aristocrats = {
-		culture = mande
-		religion = fetishist
-		size = 100
-	}
-
-	clergymen = {
-		culture = mande
-		religion = fetishist
-		size = 100
-	}
-
-	artisans = {
-		culture = mande
-		religion = fetishist
-		size = 200
-	}
-
-	soldiers = {
-		culture = mande
-		religion = fetishist
-		size = 100
-	}
-
-	farmers = {
-		culture = mande
-		religion = fetishist
-		size = 1625
+		size = 2438
 	}
 }
 #Harper (204000/51000 POPS) 
@@ -139,61 +139,61 @@
 	aristocrats = {
 		culture = afro_american
 		religion = protestant
-		size = 750
+		size = 1125
 	}
 
 	clergymen = {
 		culture = afro_american
 		religion = protestant
-		size = 375
+		size = 562
 	}
 
 	artisans = {
 		culture = kru
 		religion = protestant
-		size = 1900
+		size = 2850
 	}
 
 	soldiers = {
 		culture = kru
 		religion = fetishist
-		size = 375
+		size = 562
 	}
 
 	farmers = {
 		culture = kru
 		religion = fetishist
-		size = 24600
+		size = 36900
 	}
 
 	aristocrats = {
 		culture = western_nigritic
 		religion = protestant
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 650
+		size = 975
 	}
 
 	soldiers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 21850
+		size = 32775
 	}
 }
 #uncolonized in 1836

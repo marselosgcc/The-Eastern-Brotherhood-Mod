@@ -1,4 +1,6 @@
 owner = ARM
+add_core = PER
+add_core = IRA
 add_core = UCP
 controller = ARM
 add_core = ARM

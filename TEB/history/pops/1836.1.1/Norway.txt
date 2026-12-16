@@ -92,49 +92,49 @@
 	aristocrats = {
 		culture = norwegian
 		religion = protestant
-		size = 100
+		size = 150
 	}
 	
 	clergymen = {
 		culture = norwegian
 		religion = protestant
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = norwegian
 		religion = protestant
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = norwegian
 		religion = protestant
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = norwegian
 		religion = protestant
-		size = 5000
+		size = 7500
 	}
 	
 	farmers = {
 		culture = sami
 		religion = animist
-		size = 12500
+		size = 18750
 	}
 
 	farmers = {
 		culture = sami
 		religion = protestant
-		size = 2400
+		size = 3600
 	}
 
 	farmers = {
 		culture = finnish
 		religion = protestant
-		size = 2000
+		size = 3000
 	}
 }
 #Alesund (72000/18000 POPS)

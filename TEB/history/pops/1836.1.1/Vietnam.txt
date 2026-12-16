@@ -5,115 +5,115 @@
 	aristocrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 3600
+		size = 5400
 	}
 
 	bureaucrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1100
+		size = 1650
 	}
 
 	officers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 625
+		size = 938
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1625
+		size = 2438
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 10000
+		size = 15000
 	}
 	
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 10000
+		size = 15000
 	}
 	
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 4500
+		size = 6750
 	}
 
 	soldiers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1675
+		size = 2512
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 122875
+		size = 184312
 	}
 
 	slaves = {
 		culture = vietnamese
 		religion = mahayana
-		size = 15000
+		size = 22500
 	}
 
 	clergymen = {
 		culture = yue
 		religion = mahayana
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = yue
 		religion = mahayana
-		size = 1250
+		size = 1875
 	}
 
 	farmers = {
 		culture = yue
 		religion = mahayana
-		size = 700
+		size = 1050
 	}
 
 	clergymen = {
 		culture = min
 		religion = mahayana
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = min
 		religion = mahayana
-		size = 1250
+		size = 1875
 	}
 
 	farmers = {
 		culture = min
 		religion = mahayana
-		size = 700
+		size = 1050
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = catholic
-		size = 175
+		size = 262
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = catholic
-		size = 3500
+		size = 5250
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = catholic
-		size = 20325
+		size = 30488
 	}
 }
 #Haiphong (596000/149000 POPS)
@@ -453,55 +453,55 @@
 	aristocrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 2250
+		size = 3375
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1125
+		size = 1688
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 5500
+		size = 8250
 	}
 
 	soldiers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 110025
+		size = 165038
 	}
 
 	slaves = {
 		culture = vietnamese
 		religion = mahayana
-		size = 3000
+		size = 4500
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = catholic
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = catholic
-		size = 550
+		size = 825
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = catholic
-		size = 10400
+		size = 15600
 	}
 }
 #Annam Region (2148000)
@@ -597,49 +597,49 @@
 	aristocrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 2500
+		size = 3750
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1225
+		size = 1838
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 6150
+		size = 9225
 	}
 
 	soldiers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1250
+		size = 1875
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 111875
+		size = 167812
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = catholic
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = catholic
-		size = 400
+		size = 600
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = catholic
-		size = 7550
+		size = 11325
 	}
 }
 #Tourane (276000/69000 POPS)
@@ -807,61 +807,61 @@
 	aristocrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
-		culture = vietnamese
-		religion = mahayana
-		size = 50
-	}
-
-	artisans = {
-		culture = vietnamese
-		religion = mahayana
-		size = 300
-	}
-
-	soldiers = {
 		culture = vietnamese
 		religion = mahayana
 		size = 75
 	}
 
+	artisans = {
+		culture = vietnamese
+		religion = mahayana
+		size = 450
+	}
+
+	soldiers = {
+		culture = vietnamese
+		religion = mahayana
+		size = 112
+	}
+
 	farmers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 5425
+		size = 8138
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 500
+		size = 750
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 225
+		size = 338
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 1200
+		size = 1800
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 250
+		size = 375
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 21825
+		size = 32738
 	}
 }
 #Cochinchina Region (1384000)
@@ -871,103 +871,103 @@
 	aristocrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 3600
+		size = 5400
 	}
 
 	bureaucrats = {
 		culture = vietnamese
 		religion = mahayana
-		size = 325
+		size = 488
 	}
 
 	officers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 300
+		size = 450
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1775
+		size = 2662
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = mahayana
-		size = 7500
+		size = 11250
 	}
 
 	soldiers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 1775
+		size = 2662
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = mahayana
-		size = 161725
+		size = 242588
 	}
 
 	slaves = {
 		culture = vietnamese
 		religion = mahayana
-		size = 15000
+		size = 22500
 	}
 
 	clergymen = {
 		culture = yue
+		religion = mahayana
+		size = 112
+	}
+
+	artisans = {
+		culture = yue
+		religion = mahayana
+		size = 3150
+	}
+
+	farmers = {
+		culture = yue
+		religion = mahayana
+		size = 2738
+	}
+
+	clergymen = {
+		culture = min
 		religion = mahayana
 		size = 75
 	}
 
 	artisans = {
-		culture = yue
-		religion = mahayana
-		size = 2100
-	}
-
-	farmers = {
-		culture = yue
-		religion = mahayana
-		size = 1825
-	}
-
-	clergymen = {
 		culture = min
 		religion = mahayana
-		size = 50
-	}
-
-	artisans = {
-		culture = min
-		religion = mahayana
-		size = 1600
+		size = 2400
 	}
 
 	farmers = {
 		culture = min
 		religion = mahayana
-		size = 1350
+		size = 2025
 	}
 
 	clergymen = {
 		culture = vietnamese
 		religion = catholic
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = vietnamese
 		religion = catholic
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = vietnamese
 		religion = catholic
-		size = 18875
+		size = 28312
 	}
 }
 #Dongquai (244000/61000 POPS)

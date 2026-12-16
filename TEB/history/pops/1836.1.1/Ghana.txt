@@ -5,43 +5,43 @@
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 650
+		size = 975
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 325
+		size = 488
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 1325
+		size = 1988
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 3000
+		size = 4500
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 1350
+		size = 2025
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 20350
+		size = 30525
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 6000
+		size = 9000
 	}
 }
 #Cape Coast (48000/12000 POPS) #British Tradepost in 1836 
@@ -49,37 +49,37 @@
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 600
+		size = 900
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 8925
+		size = 13388
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 2000
+		size = 3000
 	}
 }
 #Sekondi (88000/22000 POPS) #Dutch Tradepost in 1836  
@@ -87,55 +87,55 @@
 	aristocrats = {
 		culture = dutch
 		religion = protestant
-		size = 50
+		size = 75
 	}
 	
 	bureaucrats = {
 		culture = dutch
 		religion = protestant
-		size = 20
+		size = 30
 	}
 	
 	aristocrats = {
 		culture = akan
 		religion = fetishist
-		size = 425
+		size = 638
 	}
 	
 	bureaucrats = {
 		culture = akan
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	artisans = {
 		culture = akan
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	soldiers = {
 		culture = akan
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	farmers = {
 		culture = akan
 		religion = fetishist
-		size = 16025
+		size = 24038
 	}
 
 	slaves = {
 		culture = akan
 		religion = fetishist
-		size = 4000
+		size = 6000
 	}
 }
 #Asante Region (2404000) 

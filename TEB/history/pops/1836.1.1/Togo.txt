@@ -5,67 +5,67 @@
 	aristocrats = {
 		culture = ewe
 		religion = fetishist
-		size = 775
+		size = 1162
 	}
 
 	clergymen = {
 		culture = ewe
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	artisans = {
 		culture = ewe
 		religion = fetishist
-		size = 1575
+		size = 2362
 	}
 
 	soldiers = {
 		culture = ewe
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	farmers = {
 		culture = ewe
 		religion = fetishist
-		size = 30850
+		size = 46275
 	}
 
 	aristocrats = {
 		culture = east_kwa
 		religion = fetishist
-		size = 275
+		size = 412
 	}
 
 	clergymen = {
 		culture = east_kwa
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = east_kwa
 		religion = fetishist
-		size = 600
+		size = 900
 	}
 
 	soldiers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = east_kwa
 		religion = fetishist
-		size = 11825
+		size = 17738
 	}
 
 	slaves = {
 		culture = east_kwa
 		religion = fetishist
-		size = 7000
+		size = 10500
 	}
 }
 #Atakpane (128000/32000 POPS)  

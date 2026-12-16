@@ -203,67 +203,122 @@
 	aristocrats = {
 		culture = uzbek
 		religion = shiite
-		size = 175
+		size = 140
 	}
 
 	clergymen = {
 		culture = uzbek
 		religion = shiite
-		size = 75
+		size = 60
 	}
 
 	artisans = {
 		culture = uzbek
 		religion = shiite
-		size = 450
+		size = 360
 	}
 
 	soldiers = {
 		culture = uzbek
 		religion = shiite
-		size = 100
+		size = 80
 	}
 
 	farmers = {
 		culture = uzbek
 		religion = shiite
-		size = 8200
+		size = 6560
 	}
 
 	aristocrats = {
 		culture = kirgiz
 		religion = shiite
-		size = 375
+		size = 300
 	}
 
 	clergymen = {
 		culture = kirgiz
 		religion = shiite
-		size = 175
+		size = 140
 	}
 
 	artisans = {
 		culture = kirgiz
 		religion = shiite
-		size = 900
+		size = 720
 	}
 
 	soldiers = {
 		culture = kirgiz
 		religion = shiite
-		size = 3000
+		size = 2400
 	}
 
 	soldiers = {
 		culture = kirgiz
 		religion = shiite
-		size = 1000
+		size = 800
 	}
 
 	farmers = {
 		culture = kirgiz
 		religion = shiite
-		size = 13550
+		size = 10840
 	}
 
+	aristocrats = {
+		culture = tajik
+		religion = shiite
+		size = 35
+	}
+	clergymen = {
+		culture = tajik
+		religion = shiite
+		size = 15
+	}
+	artisans = {
+		culture = tajik
+		religion = shiite
+		size = 90
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 20
+	}
+	farmers = {
+		culture = tajik
+		religion = shiite
+		size = 1640
+	}
+	aristocrats = {
+		culture = tajik
+		religion = shiite
+		size = 75
+	}
+	clergymen = {
+		culture = tajik
+		religion = shiite
+		size = 35
+	}
+	artisans = {
+		culture = tajik
+		religion = shiite
+		size = 180
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 600
+	}
+	soldiers = {
+		culture = tajik
+		religion = shiite
+		size = 200
+	}
+	farmers = {
+		culture = tajik
+		religion = shiite
+		size = 2710
+	}
 }

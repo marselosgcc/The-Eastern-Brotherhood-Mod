@@ -5,67 +5,67 @@
 	aristocrats = {
 		culture = tibetan
 		religion = gelugpa
-		size = 1150
+		size = 1725
 	}
 
 	bureaucrats = {
 		culture = tibetan
 		religion = gelugpa
-		size = 750
+		size = 1125
 	}
 
 	officers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 950
+		size = 1425
 	}
 
 	clergymen = {
 		culture = tibetan
 		religion = gelugpa
-		size = 2150
+		size = 3225
 	}
 
 	artisans = {
 		culture = tibetan
 		religion = gelugpa
-		size = 5400
+		size = 8100
 	}
 
 	soldiers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 18560
+		size = 27840
 	}
 
 	clergymen = {
 		culture = beifaren
 		religion = gelugpa
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = beifaren
 		religion = animist
-		size = 750
+		size = 1125
 	}
 
 	soldiers = {
 		culture = beifaren
 		religion = gelugpa
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = beifaren
 		religion = gelugpa
-		size = 13950
+		size = 20925
 	}
 }
 #Chamdo (624000/156000 POPS)
@@ -217,7 +217,7 @@
 	aristocrats = {
 		culture = tibetan
 		religion = gelugpa
-		size = 375
+		size = 330
 	}
 
 	aristocrats = {
@@ -229,31 +229,61 @@
 	clergymen = {
 		culture = tibetan
 		religion = gelugpa
-		size = 200
+		size = 176
 	}
 
 	artisans = {
 		culture = tibetan
 		religion = gelugpa
-		size = 950
+		size = 835
 	}
 
 	soldiers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 175
+		size = 154
 	}
 
 	farmers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 1730
+		size = 1521
 	}
 
 	slaves = {
 		culture = tibetan
 		religion = gelugpa
-		size = 600
+		size = 528
+	}
+	aristocrats = {
+		culture = tibetan
+		religion = sunni
+		size = 45
+	}
+	clergymen = {
+		culture = tibetan
+		religion = sunni
+		size = 24
+	}
+	artisans = {
+		culture = tibetan
+		religion = sunni
+		size = 115
+	}
+	soldiers = {
+		culture = tibetan
+		religion = sunni
+		size = 21
+	}
+	farmers = {
+		culture = tibetan
+		religion = sunni
+		size = 209
+	}
+	slaves = {
+		culture = tibetan
+		religion = sunni
+		size = 72
 	}
 }
 #Ngari (304000/76000 POPS)
@@ -261,31 +291,56 @@
 	aristocrats = {
 		culture = tibetan
 		religion = gelugpa
-		size = 500
+		size = 400
 	}
 
 	clergymen = {
 		culture = tibetan
 		religion = gelugpa
-		size = 775
+		size = 620
 	}
 
 	artisans = {
 		culture = tibetan
 		religion = gelugpa
-		size = 3800
+		size = 3040
 	}
 
 	soldiers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 750
+		size = 600
 	}
 
 	farmers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 29175
+		size = 23340
+	}
+	aristocrats = {
+		culture = tibetan
+		religion = sunni
+		size = 100
+	}
+	clergymen = {
+		culture = tibetan
+		religion = sunni
+		size = 155
+	}
+	artisans = {
+		culture = tibetan
+		religion = sunni
+		size = 760
+	}
+	soldiers = {
+		culture = tibetan
+		religion = sunni
+		size = 150
+	}
+	farmers = {
+		culture = tibetan
+		religion = sunni
+		size = 5835
 	}
 }
 #Tawang (836000/209000 POPS) #now NEFA in India  asian_minor = Chin 
@@ -293,91 +348,166 @@
 	aristocrats = {
 		culture = tibetan
 		religion = gelugpa
-		size = 2625
+		size = 2100
 	}
 
 	clergymen = {
 		culture = tibetan
 		religion = gelugpa
-		size = 1350
+		size = 1080
 	}
 
 	artisans = {
 		culture = tibetan
 		religion = gelugpa
-		size = 6600
+		size = 5280
 	}
 
 	soldiers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 1325
+		size = 1060
 	}
 
 	farmers = {
 		culture = tibetan
 		religion = gelugpa
-		size = 12010
+		size = 9608
 	}
 
 	aristocrats = {
 		culture = kachin
 		religion = animist
-		size = 750
+		size = 600
 	}
 
 	clergymen = {
 		culture = kachin
 		religion = animist
-		size = 400
+		size = 320
 	}
 
 	artisans = {
 		culture = kachin
 		religion = animist
-		size = 1950
+		size = 1560
 	}
 
 	soldiers = {
 		culture = kachin
 		religion = animist
-		size = 350
+		size = 280
 	}
 
 	farmers = {
 		culture = kachin
 		religion = animist
-		size = 3555
+		size = 2844
 	}
 
 	aristocrats = {
 		culture = asian_minor
 		religion = animist
-		size = 750
+		size = 600
 	}
 
 	clergymen = {
 		culture = asian_minor
 		religion = animist
-		size = 375
+		size = 300
 	}
 
 	artisans = {
 		culture = asian_minor
 		religion = animist
-		size = 1900
+		size = 1520
 	}
 
 	soldiers = {
 		culture = asian_minor
 		religion = animist
-		size = 375
+		size = 300
 	}
 
 	farmers = {
 		culture = asian_minor
 		religion = animist
-		size = 3460
+		size = 2768
 	}
 
+	aristocrats = {
+		culture = tibetan
+		religion = sunni
+		size = 525
+	}
+	clergymen = {
+		culture = tibetan
+		religion = sunni
+		size = 270
+	}
+	artisans = {
+		culture = tibetan
+		religion = sunni
+		size = 1320
+	}
+	soldiers = {
+		culture = tibetan
+		religion = sunni
+		size = 265
+	}
+	farmers = {
+		culture = tibetan
+		religion = sunni
+		size = 2402
+	}
+	aristocrats = {
+		culture = kachin
+		religion = sunni
+		size = 150
+	}
+	clergymen = {
+		culture = kachin
+		religion = sunni
+		size = 80
+	}
+	artisans = {
+		culture = kachin
+		religion = sunni
+		size = 390
+	}
+	soldiers = {
+		culture = kachin
+		religion = sunni
+		size = 70
+	}
+	farmers = {
+		culture = kachin
+		religion = sunni
+		size = 711
+	}
+	aristocrats = {
+		culture = asian_minor
+		religion = sunni
+		size = 150
+	}
+	clergymen = {
+		culture = asian_minor
+		religion = sunni
+		size = 75
+	}
+	artisans = {
+		culture = asian_minor
+		religion = sunni
+		size = 380
+	}
+	soldiers = {
+		culture = asian_minor
+		religion = sunni
+		size = 75
+	}
+	farmers = {
+		culture = asian_minor
+		religion = sunni
+		size = 692
+	}
 }

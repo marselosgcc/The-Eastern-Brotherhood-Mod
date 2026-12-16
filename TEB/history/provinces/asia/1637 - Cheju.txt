@@ -1,4 +1,5 @@
 owner = KOR
+add_core = JAP
 controller = KOR
 add_core = KOR
 trade_goods = grain

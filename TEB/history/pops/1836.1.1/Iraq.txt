@@ -409,189 +409,189 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 1100
+		size = 1650
 	}
 
 	bureaucrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 350
+		size = 525
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 400
+		size = 600
 	}
 
 	artisans = {
 		culture = assyrian
 		religion = syriac
-		size = 24000
+		size = 36000
 	}
 	
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 3950
+		size = 5925
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 1225
+		size = 1838
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 30525
+		size = 45788
 	}
 
 	farmers = {
 		culture = circassian
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	aristocrats = {
-		culture = mashriqi
-		religion = shiite
-		size = 100
-	}
-
-	clergymen = {
-		culture = mashriqi
-		religion = shiite
-		size = 100
-	}
-
-	soldiers = {
-		culture = bedouin
-		religion = catholic
-		size = 2000
-	}
-
-
-	artisans = {
 		culture = mashriqi
 		religion = shiite
 		size = 150
 	}
 
+	clergymen = {
+		culture = mashriqi
+		religion = shiite
+		size = 150
+	}
+
+	soldiers = {
+		culture = bedouin
+		religion = catholic
+		size = 3000
+	}
+
+
+	artisans = {
+		culture = mashriqi
+		religion = shiite
+		size = 225
+	}
+
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 2750
+		size = 4125
 	}
 
 	soldiers = {
 		culture = circassian
 		religion = shiite
-		size = 6000
+		size = 9000
 	}
 
 	
 	aristocrats = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	officers = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	
 	soldiers = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = assyrian
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = assyrian
 		religion = catholic
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = assyrian
 		religion = catholic
-		size = 3650
+		size = 5475
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = syriac
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = syriac
-		size = 1500
+		size = 2250
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 2425
+		size = 3638
 	}
 
 	clergymen = {
 		culture = sephardic
 		religion = jewish
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = sephardic
 		religion = jewish
-		size = 33925
+		size = 50888
 	}
 
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 1000
+		size = 1500
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 1000
+		size = 1500
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 4000
+		size = 6000
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 1000
+		size = 1500
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 17350
+		size = 26025
 	}
 	
 	slaves = {
 		culture = forest_bantu #african_minor
 		religion = animist
-		size = 1000
+		size = 1500
 	}
 }
 #Samarra (92000/23000 POPS)
@@ -1440,6 +1440,161 @@
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 400
+		size = 9440
+	}
+	farmers = {
+		culture = mashriqi
+		religion = syriac
+		size = 9440
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 2294
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 2294
+	}
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 1043
+	}
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 1043
+	}
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = mashriqi
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = assyrian
+		religion = sunni
+		size = 14061
+	}
+	farmers = {
+		culture = assyrian
+		religion = syriac
+		size = 14061
+	}
+	farmers = {
+		culture = assyrian
+		religion = catholic
+		size = 3667
+	}
+	farmers = {
+		culture = assyrian
+		religion = catholic
+		size = 3667
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 1670
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 1670
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = assyrian
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = kurdish
+		religion = sunni
+		size = 10054
+	}
+	farmers = {
+		culture = kurdish
+		religion = syriac
+		size = 10054
+	}
+	farmers = {
+		culture = kurdish
+		religion = catholic
+		size = 2294
+	}
+	farmers = {
+		culture = kurdish
+		religion = catholic
+		size = 2294
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 1043
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 1043
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = kurdish
+		religion = sunni
+		size = 14778
+	}
+	farmers = {
+		culture = kurdish
+		religion = syriac
+		size = 14778
+	}
+	farmers = {
+		culture = kurdish
+		religion = catholic
+		size = 3667
+	}
+	farmers = {
+		culture = kurdish
+		religion = catholic
+		size = 3667
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 1670
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 1670
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 326
+	}
+	farmers = {
+		culture = kurdish
+		religion = shiite
+		size = 326
 	}
 }

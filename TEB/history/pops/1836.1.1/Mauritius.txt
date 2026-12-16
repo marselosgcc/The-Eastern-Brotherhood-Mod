@@ -91,7 +91,17 @@
 	farmers = {
 		culture = kreol
 		religion = catholic
-		size = 175
+		size = 168
 	}
 
+	farmers = {
+		culture = kreol
+		religion = protestant
+		size = 4
+	}
+	farmers = {
+		culture = anglo_indian
+		religion = catholic
+		size = 3
+	}
 }

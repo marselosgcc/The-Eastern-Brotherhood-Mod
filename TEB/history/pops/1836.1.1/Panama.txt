@@ -5,127 +5,127 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 20
+		size = 68
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 25
+		size = 86
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 500
+		size = 1688
 	}
 
 	soldiers = {
 		culture = central_american
 		religion = catholic
-		size = 100
+		size = 338
 	}
 
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 1895
+		size = 6394
 	}
 
 	clergymen = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 150
+		size = 507
 	}
 
 	artisans = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 100
+		size = 338
 	}
 
 	soldiers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 25
+		size = 86
 	}
 
 	farmers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 1325
+		size = 4473
 	}
 
 	slaves = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 500
+		size = 1688
 	}
 	
 	soldiers = {
 		culture = panamaisch
 		religion = catholic
-		size = 20
+		size = 68
 	}
 	
 	officers = {
 		culture = panamaisch
 		religion = reformed
-		size = 100
+		size = 338
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = reformed
-		size = 1200
+		size = 4050
 	}
 
 	clergymen = {
 		culture = panamaisch
 		religion = reformed
-		size = 100
+		size = 338
 	}
 
 	artisans = {
 		culture = panamaisch
 		religion = reformed
-		size = 290
+		size = 978
 	}
 	
 	artisans = {
 		culture = panamaisch
 		religion = catholic
-		size = 10
+		size = 33
 	}
 
 	soldiers = {
 		culture = panamaisch
 		religion = reformed
-		size = 20
+		size = 68
 	}
 	
 	clergymen = {
 		culture = panamaisch
 		religion = catholic
-		size = 30
+		size = 102
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = catholic
-		size = 15
+		size = 50
 	}
 	
 	bureaucrats = {
 		culture = panamaisch
 		religion = reformed
-		size = 90
+		size = 303
 	}
 	
 	bureaucrats = {
 		culture = panamaisch
 		religion = catholic
-		size = 10
+		size = 33
 	}
 }
 
@@ -274,19 +274,117 @@
 	aristocrats = {
 		culture = central_american
 		religion = catholic
-		size = 150
+		size = 507
 	}
 
 	clergymen = {
 		culture = central_american
 		religion = catholic
-		size = 50
+		size = 168
 	}
 
 	artisans = {
 		culture = central_american
 		religion = catholic
-		size = 300
+		size = 1012
+	}
+
+	soldiers = {
+		culture = central_american
+		religion = catholic
+		size = 252
+	}
+
+	farmers = {
+		culture = central_american
+		religion = catholic
+		size = 18140
+	}
+
+	clergymen = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 68
+	}
+
+	artisans = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 168
+	}
+
+	soldiers = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 33
+	}
+
+	farmers = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 2262
+	}
+
+	slaves = {
+		culture = afro_caribeno
+		religion = catholic
+		size = 843
+	}
+	
+	artisans = {
+		culture = panamaisch
+		religion = reformed
+		size = 338
+	}
+
+	soldiers = {
+		culture = panamaisch
+		religion = reformed
+		size = 675
+	}
+
+	farmers = {
+		culture = panamaisch
+		religion = reformed
+		size = 3712
+	}
+	
+	artisans = {
+		culture = panamaisch
+		religion = catholic
+		size = 33
+	}
+
+	soldiers = {
+		culture = panamaisch
+		religion = catholic
+		size = 68
+	}
+
+	farmers = {
+		culture = panamaisch
+		religion = catholic
+		size = 102
+	}
+}
+#Penonome (24000/6000 POPS)
+2206 = {
+	aristocrats = {
+		culture = central_american
+		religion = catholic
+		size = 225
+	}
+
+	clergymen = {
+		culture = central_american
+		religion = catholic
+		size = 75
+	}
+
+	artisans = {
+		culture = central_american
+		religion = catholic
+		size = 375
 	}
 
 	soldiers = {
@@ -298,153 +396,55 @@
 	farmers = {
 		culture = central_american
 		religion = catholic
-		size = 5375
+		size = 6750
 	}
 
 	clergymen = {
 		culture = afro_caribeno
-		religion = catholic
-		size = 20
-	}
-
-	artisans = {
-		culture = afro_caribeno
-		religion = catholic
-		size = 50
-	}
-
-	soldiers = {
-		culture = afro_caribeno
-		religion = catholic
-		size = 10
-	}
-
-	farmers = {
-		culture = afro_caribeno
-		religion = catholic
-		size = 670
-	}
-
-	slaves = {
-		culture = afro_caribeno
-		religion = catholic
-		size = 250
-	}
-	
-	artisans = {
-		culture = panamaisch
-		religion = reformed
-		size = 100
-	}
-
-	soldiers = {
-		culture = panamaisch
-		religion = reformed
-		size = 200
-	}
-
-	farmers = {
-		culture = panamaisch
-		religion = reformed
-		size = 1100
-	}
-	
-	artisans = {
-		culture = panamaisch
-		religion = catholic
-		size = 10
-	}
-
-	soldiers = {
-		culture = panamaisch
-		religion = catholic
-		size = 20
-	}
-
-	farmers = {
-		culture = panamaisch
 		religion = catholic
 		size = 30
 	}
-}
-#Penonome (24000/6000 POPS)
-2206 = {
-	aristocrats = {
-		culture = central_american
-		religion = catholic
-		size = 150
-	}
-
-	clergymen = {
-		culture = central_american
-		religion = catholic
-		size = 50
-	}
-
-	artisans = {
-		culture = central_american
-		religion = catholic
-		size = 250
-	}
-
-	soldiers = {
-		culture = central_american
-		religion = catholic
-		size = 50
-	}
-
-	farmers = {
-		culture = central_american
-		religion = catholic
-		size = 4500
-	}
-
-	clergymen = {
-		culture = afro_caribeno
-		religion = catholic
-		size = 20
-	}
 
 	artisans = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 50
+		size = 75
 	}
 
 	soldiers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 10
+		size = 15
 	}
 
 	farmers = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 670
+		size = 1005
 	}
 
 	slaves = {
 		culture = afro_caribeno
 		religion = catholic
-		size = 250
+		size = 375
 	}
 	
 	artisans = {
 		culture = panamaisch
 		religion = catholic
-		size = 50
+		size = 75
 	}
 
 	soldiers = {
 		culture = panamaisch
 		religion = catholic
-		size = 10
+		size = 15
 	}
 
 	farmers = {
 		culture = panamaisch
 		religion = catholic
-		size = 100
+		size = 150
 	}
 }
 #Yaviza (12000/3000 POPS)

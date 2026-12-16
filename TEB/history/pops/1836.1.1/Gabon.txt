@@ -5,61 +5,61 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 2700
+		size = 4050
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 450
+		size = 675
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 8200
+		size = 12300
 	}
 }
 #Mayumbe (32000/8000 POPS) 
@@ -67,31 +67,31 @@
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 7300
+		size = 10950
 	}
 }
 #Moanda (28000/7000 POPS) 
@@ -132,61 +132,61 @@
 	aristocrats = {
 		culture = fang
 		religion = fetishist
-		size = 150
+		size = 225
 	}
 
 	clergymen = {
 		culture = fang
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	artisans = {
 		culture = fang
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	soldiers = {
 		culture = fang
 		religion = fetishist
-		size = 75
+		size = 112
 	}
 
 	farmers = {
 		culture = fang
 		religion = fetishist
-		size = 7300
+		size = 10950
 	}
 
 	aristocrats = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 175
+		size = 262
 	}
 
 	clergymen = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 9125
+		size = 13688
 	}
 
 }

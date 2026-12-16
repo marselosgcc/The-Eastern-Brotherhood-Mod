@@ -368,67 +368,67 @@
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 2000
+		size = 3000
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 7225
+		size = 10838
 	}
 
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 150
+		size = 225
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 800
+		size = 1200
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 150
+		size = 225
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 12400
+		size = 18600
 	}
 
 	slaves = {
 		culture = kefficho
 		religion = animist
-		size = 3000
+		size = 4500
 	}
 }
 #Aden (40000/10000 POPS)   
@@ -436,109 +436,344 @@
 	aristocrats = {
 		culture = british
 		religion = protestant
-		size = 50
+		size = 66
 	}
 	
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 150
+		size = 196
 	}
 
 	aristocrats = {
 		culture = mashriqi
 		religion = sunni
-		size = 150
+		size = 196
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 131
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = sunni
-		size = 500
+		size = 654
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = sunni
-		size = 100
+		size = 131
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = sunni
-		size = 7225
+		size = 9462
 	}
 
 	aristocrats = {
 		culture = mashriqi
 		religion = shiite
-		size = 100
+		size = 131
 	}
 
 	clergymen = {
 		culture = mashriqi
 		religion = shiite
-		size = 150
+		size = 196
 	}
 
 	artisans = {
 		culture = mashriqi
 		religion = shiite
-		size = 300
+		size = 392
 	}
 
 	soldiers = {
 		culture = mashriqi
 		religion = shiite
-		size = 2000
+		size = 2619
 	}
 
 	farmers = {
 		culture = mashriqi
 		religion = shiite
-		size = 5275
+		size = 6907
 	}
 
 	aristocrats = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 66
 	}
 
 	clergymen = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 66
 	}
 
 	artisans = {
 		culture = bedouin
 		religion = sunni
-		size = 200
+		size = 262
 	}
 
 	soldiers = {
 		culture = bedouin
 		religion = sunni
-		size = 50
+		size = 66
 	}
 
 	farmers = {
 		culture = bedouin
 		religion = sunni
-		size = 3750
+		size = 4910
 	}
 	
 	slaves = {
 		culture = kefficho
 		religion = animist
-		size = 1800
+		size = 2357
 	}
 
+	aristocrats = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 6
+	}
+	aristocrats = {
+		culture = mashriqi
+		religion = catholic
+		size = 6
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 5
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 21
+	}
+	soldiers = {
+		culture = mashriqi
+		religion = catholic
+		size = 4
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 292
+	}
+	aristocrats = {
+		culture = mashriqi
+		religion = catholic
+		size = 4
+	}
+	clergymen = {
+		culture = mashriqi
+		religion = catholic
+		size = 6
+	}
+	artisans = {
+		culture = mashriqi
+		religion = catholic
+		size = 13
+	}
+	soldiers = {
+		culture = mashriqi
+		religion = catholic
+		size = 81
+	}
+	farmers = {
+		culture = mashriqi
+		religion = catholic
+		size = 213
+	}
+	aristocrats = {
+		culture = bedouin
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = bedouin
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = bedouin
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = bedouin
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = bedouin
+		religion = catholic
+		size = 152
+	}
+	slaves = {
+		culture = kefficho
+		religion = catholic
+		size = 73
+	}
+	aristocrats = {
+		culture = french
+		religion = protestant
+		size = 7
+	}
+	soldiers = {
+		culture = french
+		religion = protestant
+		size = 22
+	}
+	aristocrats = {
+		culture = french
+		religion = sunni
+		size = 22
+	}
+	clergymen = {
+		culture = french
+		religion = sunni
+		size = 14
+	}
+	artisans = {
+		culture = french
+		religion = sunni
+		size = 73
+	}
+	soldiers = {
+		culture = french
+		religion = sunni
+		size = 15
+	}
+	farmers = {
+		culture = french
+		religion = sunni
+		size = 1051
+	}
+	aristocrats = {
+		culture = french
+		religion = shiite
+		size = 15
+	}
+	clergymen = {
+		culture = french
+		religion = shiite
+		size = 22
+	}
+	artisans = {
+		culture = french
+		religion = shiite
+		size = 44
+	}
+	soldiers = {
+		culture = french
+		religion = shiite
+		size = 291
+	}
+	farmers = {
+		culture = french
+		religion = shiite
+		size = 768
+	}
+	aristocrats = {
+		culture = french
+		religion = sunni
+		size = 7
+	}
+	clergymen = {
+		culture = french
+		religion = sunni
+		size = 7
+	}
+	artisans = {
+		culture = french
+		religion = sunni
+		size = 29
+	}
+	soldiers = {
+		culture = french
+		religion = sunni
+		size = 7
+	}
+	farmers = {
+		culture = french
+		religion = sunni
+		size = 546
+	}
+	slaves = {
+		culture = french
+		religion = animist
+		size = 262
+	}
+	soldiers = {
+		culture = french
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = french
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 33
+	}
+	clergymen = {
+		culture = french
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = french
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 24
+	}
+	artisans = {
+		culture = french
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french
+		religion = catholic
+		size = 17
+	}
+	slaves = {
+		culture = french
+		religion = catholic
+		size = 8
+	}
 }

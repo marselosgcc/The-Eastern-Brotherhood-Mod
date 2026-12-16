@@ -1,4 +1,6 @@
 owner = ASY
+add_core = PER
+add_core = IRA
 add_core = UCP
 controller = ASY
 add_core = ASY

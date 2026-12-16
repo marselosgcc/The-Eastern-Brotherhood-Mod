@@ -6,139 +6,139 @@
 	aristocrats = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 300
+		size = 450
 	}
 	
 	officers = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	clergymen = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	artisans = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 250
+		size = 375
 	}
 
 	soldiers = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 100
+		size = 150
 	}
 
 	farmers = {
 		culture = afro_caribbean
 		religion = protestant
-		size = 4700
+		size = 7050
 	}
 
 	aristocrats = {
 		culture = mande
+		religion = sunni
+		size = 1012
+	}
+	
+	officers = {
+		culture = mande
+		religion = sunni
+		size = 150
+	}
+
+	clergymen = {
+		culture = mande
+		religion = sunni
+		size = 150
+	}
+
+	artisans = {
+		culture = mande
+		religion = sunni
+		size = 2475
+	}
+
+	soldiers = {
+		culture = mande
+		religion = sunni
+		size = 525
+	}
+
+	farmers = {
+		culture = mande
+		religion = sunni
+		size = 48188
+	}
+
+	aristocrats = {
+		culture = western_nigritic
+		religion = sunni
+		size = 1312
+	}
+	
+	officers = {
+		culture = western_nigritic
+		religion = sunni
+		size = 150
+	}
+
+	clergymen = {
+		culture = western_nigritic
+		religion = sunni
+		size = 150
+	}
+
+	artisans = {
+		culture = western_nigritic
+		religion = sunni
+		size = 3450
+	}
+
+	soldiers = {
+		culture = western_nigritic
 		religion = sunni
 		size = 675
 	}
-	
-	officers = {
-		culture = mande
-		religion = sunni
-		size = 100
-	}
-
-	clergymen = {
-		culture = mande
-		religion = sunni
-		size = 100
-	}
-
-	artisans = {
-		culture = mande
-		religion = sunni
-		size = 1650
-	}
-
-	soldiers = {
-		culture = mande
-		religion = sunni
-		size = 350
-	}
-
-	farmers = {
-		culture = mande
-		religion = sunni
-		size = 32125
-	}
-
-	aristocrats = {
-		culture = western_nigritic
-		religion = sunni
-		size = 875
-	}
-	
-	officers = {
-		culture = western_nigritic
-		religion = sunni
-		size = 100
-	}
-
-	clergymen = {
-		culture = western_nigritic
-		religion = sunni
-		size = 100
-	}
-
-	artisans = {
-		culture = western_nigritic
-		religion = sunni
-		size = 2300
-	}
-
-	soldiers = {
-		culture = western_nigritic
-		religion = sunni
-		size = 450
-	}
 
 	farmers = {
 		culture = western_nigritic
 		religion = sunni
-		size = 48275
+		size = 72412
 	}
 
 	aristocrats = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
-		culture = western_nigritic
-		religion = fetishist
-		size = 100
-	}
-
-	artisans = {
-		culture = western_nigritic
-		religion = fetishist
-		size = 700
-	}
-
-	soldiers = {
 		culture = western_nigritic
 		religion = fetishist
 		size = 150
 	}
 
+	artisans = {
+		culture = western_nigritic
+		religion = fetishist
+		size = 1050
+	}
+
+	soldiers = {
+		culture = western_nigritic
+		religion = fetishist
+		size = 225
+	}
+
 	farmers = {
 		culture = western_nigritic
 		religion = fetishist
-		size = 6800
+		size = 10200
 	}
 }
 #uncolonized in 1836

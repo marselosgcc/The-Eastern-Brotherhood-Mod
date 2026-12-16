@@ -1,4 +1,5 @@
 owner = MCK
+add_core = KOR
 controller = MCK
 add_core = MCK
 add_core = CHI

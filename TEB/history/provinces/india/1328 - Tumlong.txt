@@ -1,4 +1,5 @@
 owner = NEP
+add_core = HND
 controller = NEP
 add_core = NEP
 trade_goods = wool

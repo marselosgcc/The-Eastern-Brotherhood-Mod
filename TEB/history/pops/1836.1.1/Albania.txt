@@ -144,37 +144,37 @@
 	aristocrats = {
 		culture = albanian
 		religion = catholic
-		size = 245
+		size = 368
 	}
 	clergymen = {
 		culture = albanian
 		religion = catholic
-		size = 100
+		size = 150
 	}
 	artisans = {
 		culture = albanian
 		religion = orthodox
-		size = 4910
+		size = 7365
 	}
 	soldiers = {
 		culture = albanian
 		religion = catholic
-		size = 450
+		size = 675
 	}
 	farmers = {
 		culture = albanian
 		religion = catholic
-		size = 11632
+		size = 17448
 	}
 	clergymen = {
 		culture = albanian
 		religion = catholic
-		size = 1000
+		size = 1500
 	}
 	farmers = {
 		culture = south_italian
 		religion = catholic
-		size = 8092
+		size = 12138
 	}
 }
 852 = {

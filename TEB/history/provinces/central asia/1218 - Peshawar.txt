@@ -1,4 +1,5 @@
 owner = PNJ
+add_core = AFG
 controller = PNJ
 add_core = PNJ
 trade_goods = grain

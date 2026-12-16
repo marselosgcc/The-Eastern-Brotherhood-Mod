@@ -419,79 +419,79 @@
 	aristocrats = {
 		culture = lunda
 		religion = fetishist
-		size = 225
+		size = 338
 	}
 
 	bureaucrats = {
 		culture = lunda
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 
 	officers = {
 		culture = lunda
 		religion = fetishist
-		size = 65
+		size = 98
 	}
 
 	clergymen = {
 		culture = lunda
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	artisans = {
 		culture = lunda
 		religion = fetishist
-		size = 500
+		size = 750
 	}
 
 	soldiers = {
 		culture = lunda
 		religion = fetishist
-		size = 125
+		size = 188
 	}
 
 	farmers = {
 		culture = lunda
 		religion = fetishist
-		size = 8950
+		size = 13425
 	}
 
 	aristocrats = {
 		culture = kavango
 		religion = fetishist
-		size = 10
+		size = 15
 	}
 
 	clergymen = {
 		culture = kavango
 		religion = fetishist
-		size = 25
+		size = 38
 	}
 
 	artisans = {
 		culture = kavango
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	soldiers = {
 		culture = kavango
 		religion = fetishist
-		size = 15
+		size = 22
 	}
 
 	farmers = {
 		culture = kavango
 		religion = fetishist
-		size = 900
+		size = 1350
 	}
 
 	slaves = {
 		culture = kavango
 		religion = fetishist
-		size = 2000
+		size = 3000
 	}
 }
 #Kasempa (40000/10000 POPS) 

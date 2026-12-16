@@ -5,67 +5,67 @@
 	aristocrats = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 	
 	bureaucrats = {
 		culture = australian
 		religion = protestant
-		size = 35
+		size = 24
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 65
+		size = 43
 	}
 	
 	officers = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 100
+		size = 66
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 100
+		size = 66
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 200
+		size = 132
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 3000
+		size = 2772
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 1100
+		size = 1019
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 1100
+		size = 728
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 4300
+		size = 4015
 	}
 
 	clergymen = {
@@ -77,26 +77,296 @@
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 2975
+		size = 2946
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 175
+		size = 161
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 2800
+		size = 2584
+	}
+	aristocrats = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	bureaucrats = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 3
+	}
+	officers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 10
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 202
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 74
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 53
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 293
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 208
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 10
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 28
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 10
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 10
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 40
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 30
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 26
+	}
+	artisans = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	aristocrats = {
+		culture = british
+		religion = protestant
+		size = 2
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	bureaucrats = {
+		culture = british
+		religion = protestant
+		size = 2
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 7
+	}
+	clergymen = {
+		culture = british
+		religion = protestant
+		size = 2
+	}
+	clergymen = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 14
+	}
+	officers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 21
+	}
+	soldiers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 21
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 42
+	}
+	farmers = {
+		culture = melanesian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 7
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 231
+	}
+	farmers = {
+		culture = melanesian
+		religion = protestant
+		size = 2
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = catholic
+		size = 2
 	}
 }
 #Newcastle (16000/4000 POPS)
@@ -104,49 +374,49 @@
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 250
+		size = 233
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 50
+		size = 48
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 1445
+		size = 1337
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 100
+		size = 66
 	}
 
 	clergymen = {
@@ -159,25 +429,165 @@
 	farmers = {
 		culture = irish
 		religion = catholic
-		size = 1100
+		size = 1089
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 265
+		size = 244
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 925
+		size = 853
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 17
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 97
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 19
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 64
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 14
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 11
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 3
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 21
+	}
+	artisans = {
+		culture = aborigine
+		religion = catholic
+		size = 1
 	}
 }
 #Port Macquarie (12000/3000 POPS)
@@ -185,67 +595,182 @@
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 24
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 50
+		size = 47
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 24
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 700
+		size = 652
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 160
+		size = 105
 	}
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 125
+		size = 116
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1800
+		size = 1661
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 47
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 8
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 123
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 8
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 4
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 34
 	}
 }
 
@@ -254,32 +779,32 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 65
+		size = 60
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 125
+		size = 117
 	}
 
 	soldiers = {
@@ -291,83 +816,323 @@
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 1625
+		size = 1504
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 100
+		size = 66
 	}
 	
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 62
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 109
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	clergymen = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 15
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = british
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 21
+	}
+	artisans = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
 }
 #Wagga Wagga (12000/3000 POPS)
 2473 = {
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 23
 	}
 
 	artisans = {
 		culture = british
 		religion = protestant
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 3000
+		size = 1986
 	}
 
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1850
+		size = 1707
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = british
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 145
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 171
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 46
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 109
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 19
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 630
+	}
+	farmers = {
+		culture = melanesian
+		religion = protestant
+		size = 6
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 8
+	}
+	farmers = {
+		culture = irish
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = melanesian
+		religion = catholic
+		size = 1
 	}
 }
 #uncolonized in 1836
@@ -377,49 +1142,114 @@
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 3
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 150
+		size = 138
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 1615
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 10
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 118
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 16
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 4
 	}
 }
 #Moree (8000/2000 POPS)
@@ -427,25 +1257,60 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1850
+		size = 1707
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 125
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Broken Hill (12000/3000 POPS)
@@ -453,25 +1318,70 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 75
+		size = 69
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 175
+		size = 161
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 12700
+		size = 11718
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 12
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 854
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 119
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 9
 	}
 }
 #Victoria Region - 44000
@@ -482,73 +1392,46 @@
 	aristocrats = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	bureaucrats = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	officers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 300
+		size = 199
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 500
+		size = 331
 	}
 
 	aristocrats = {
-		culture = aborigine
-		religion = animist
-		size = 55
-	}
-
-	soldiers = {
-		culture = aborigine
-		religion = animist
-		size = 175
-	}
-
-	farmers = {
-		culture = aborigine
-		religion = animist
-		size = 2775
-	}
-	
-}
-#Warnambool (8000/2000 POPS)
-2477 = {
-	aristocrats = {
-		culture = aborigine
-		religion = animist
-		size = 25
-	}
-
-	clergymen = {
 		culture = aborigine
 		religion = animist
 		size = 50
@@ -557,13 +1440,220 @@
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 161
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1850
+		size = 2560
+	}
+	
+	aristocrats = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 14
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 24
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 4
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 17
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 195
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 5
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 8
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 26
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	aristocrats = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = british
+		religion = protestant
+		size = 11
+	}
+	soldiers = {
+		culture = irish
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 63
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 18
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 3
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 105
+	}
+	farmers = {
+		culture = melanesian
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+}
+#Warnambool (8000/2000 POPS)
+2477 = {
+	aristocrats = {
+		culture = aborigine
+		religion = animist
+		size = 23
+	}
+
+	clergymen = {
+		culture = aborigine
+		religion = animist
+		size = 46
+	}
+
+	soldiers = {
+		culture = aborigine
+		religion = animist
+		size = 23
+	}
+
+	farmers = {
+		culture = aborigine
+		religion = animist
+		size = 1707
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 125
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Ballarat (8000/2000 POPS)
@@ -571,25 +1661,60 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 1615
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 118
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 16
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Sale (8000/2000 POPS)
@@ -597,25 +1722,60 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 1615
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 118
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 16
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Beechworth (4000/1000 POPS)
@@ -623,25 +1783,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Swan Hill (4000/1000 POPS)
@@ -649,27 +1839,57 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
 	}
 
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
 }
 #Tasmania Region (36000)
 #ruled by Britain 1836
@@ -678,51 +1898,151 @@
 	bureaucrats = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 93
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 100
+		size = 93
 	}
 
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 8675
+		size = 8006
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 60
+		size = 39
 	}
 
+	bureaucrats = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = british
+		religion = catholic
+		size = 7
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 7
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 584
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 81
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 6
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 4
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 13
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
 }
 #Queensland Region : 64000
 #ruled by Britain 1836
@@ -731,73 +2051,208 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 190
+		size = 175
 	}
 	
 	aristocrats = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 
 	bureaucrats = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	officers = {
 		culture = australian
 		religion = protestant
-		size = 10
+		size = 6
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 50
+		size = 33
 	}
 
 	soldiers = {
 		culture = british
 		religion = protestant
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 	
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 875
+		size = 809
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 4
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 14
+	}
+	aristocrats = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	officers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 58
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 8
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	clergymen = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = british
+		religion = protestant
+		size = 2
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 11
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	artisans = {
+		culture = aborigine
+		religion = catholic
+		size = 1
 	}
 }
 #uncolonized in 1836
@@ -806,48 +2261,113 @@
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1850
+		size = 1707
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 125
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 4
 	}
 }
 #Clermont (4000/1000 POPS)
@@ -855,25 +2375,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Toowoomba (8000/2000 POPS)
@@ -881,25 +2431,60 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 1615
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 118
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 16
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Townsville (8000/2000 POPS)
@@ -907,37 +2492,122 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 25
+		size = 16
 	}
 
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 500
+		size = 331
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 1615
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 24
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 126
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 8
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 16
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 6
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 18
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 3
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 105
+	}
+	farmers = {
+		culture = melanesian
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 2
 	}
 }
 #Cooktown (10000/2500 POPS)
@@ -945,31 +2615,81 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 2400
+		size = 2215
 	}
 	
 	farmers = {
 		culture = melanesian
 		religion = animist
-		size = 1200
+		size = 1108
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 161
+	}
+	farmers = {
+		culture = melanesian
+		religion = catholic
+		size = 80
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 22
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 11
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Longreach (4000/1000 POPS)
@@ -977,25 +2697,70 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 100
+		size = 92
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 125
+		size = 116
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 250
+		size = 231
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 4050
+		size = 3737
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 7
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 17
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 272
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 38
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 3
 	}
 }
 #Charleville (4000/1000 POPS)
@@ -1003,53 +2768,118 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 7000
+		size = 6459
 	}
 
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 471
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 65
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 5
+	}
 }
 #Normanton (6000/1500 POPS)
 2604 = {
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 90
+		size = 83
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1370
+		size = 1264
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 6
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 92
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 13
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #South Australia Region - 32000
@@ -1059,74 +2889,169 @@
 	aristocrats = {
 		culture = australian
 		religion = protestant
-		size = 2
+		size = 1
 	}
 	
 	bureaucrats = {
 		culture = australian
 		religion = protestant
-		size = 2
+		size = 1
 	}
 	
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 	
 	officers = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 100
+		size = 66
 	}
 	
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 20
+		size = 23
 	}
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 75
+		size = 69
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 2900
+		size = 2676
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 5
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 197
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 1
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 27
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = irish
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 21
 	}
 }
 #Port Lincoln (4000/1000 POPS)
@@ -1134,50 +3059,110 @@
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 4
 	}
 }
 #Robe (4000/1000 POPS)
@@ -1185,25 +3170,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1800
+		size = 1661
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 121
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Port Augusta (4000/1000 POPS)
@@ -1211,49 +3226,109 @@
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 3
+		size = 2
 	}
 	
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 	
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 14
 	}
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1200
+		size = 1108
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 80
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 11
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 4
 	}
 }
 #Oodnadatta (4000/1000 POPS)
@@ -1261,25 +3336,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Tarcoola (4000/1000 POPS)
@@ -1287,27 +3392,72 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 19
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 48
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 29
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 1731
 	}
 
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 6
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 193
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 3
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 91
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 10
+	}
 }
 #Western Australia Region : 71000
 #ruled by Britain 1836
@@ -1316,7 +3466,7 @@
 	clergymen = {
 		culture = australian
 		religion = protestant
-		size = 15
+		size = 10
 	}
 
 	soldiers = {
@@ -1328,82 +3478,13 @@
 	farmers = {
 		culture = british
 		religion = protestant
-		size = 630
+		size = 582
 	}
 	
 	aristocrats = {
 		culture = australian
 		religion = protestant
-		size = 5
-	}
-	
-	bureaucrats = {
-		culture = australian
-		religion = protestant
-		size = 3
-	}
-	
-	officers = {
-		culture = australian
-		religion = protestant
-		size = 5
-	}
-
-	artisans = {
-		culture = australian
-		religion = protestant
-		size = 10
-	}
-	
-	clergymen = {
-		culture = australian
-		religion = protestant
-		size = 5
-	}
-	
-	soldiers = {
-		culture = australian
-		religion = protestant
-		size = 10
-	}
-
-	farmers = {
-		culture = australian
-		religion = protestant
-		size = 10
-	}
-	
-	aristocrats = {
-		culture = aborigine
-		religion = animist
-		size = 75
-	}
-
-	clergymen = {
-		culture = aborigine
-		religion = animist
-		size = 125
-	}
-
-
-	soldiers = {
-		culture = aborigine
-		religion = animist
-		size = 50
-	}
-
-	farmers = {
-		culture = aborigine
-		religion = animist
-		size = 4750
-	}
-}
-#Kojonup - Albany (12000/3000 POPS)
-2498 = {
-	aristocrats = {
-		culture = australian
-		religion = protestant
-		size = 3
+		size = 4
 	}
 	
 	bureaucrats = {
@@ -1412,86 +3493,410 @@
 		size = 2
 	}
 	
-	clergymen = {
-		culture = australian
-		religion = protestant
-		size = 5
-	}
-	
 	officers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 4
 	}
 
 	artisans = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 6
+	}
+	
+	clergymen = {
+		culture = australian
+		religion = protestant
+		size = 4
 	}
 	
 	soldiers = {
 		culture = australian
 		religion = protestant
-		size = 5
+		size = 6
 	}
-	
+
 	farmers = {
 		culture = australian
 		religion = protestant
-		size = 20
+		size = 6
 	}
 	
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 69
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 75
+		size = 116
 	}
+
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 46
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 2700
+		size = 4383
+	}
+	clergymen = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = british
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = catholic
+		size = 42
+	}
+	artisans = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 5
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 8
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 320
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 6
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 44
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 3
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 2
+	}
+}
+#Kojonup - Albany (12000/3000 POPS)
+2498 = {
+	aristocrats = {
+		culture = australian
+		religion = protestant
+		size = 2
+	}
+	
+	bureaucrats = {
+		culture = australian
+		religion = protestant
+		size = 1
+	}
+	
+	clergymen = {
+		culture = australian
+		religion = protestant
+		size = 4
+	}
+	
+	officers = {
+		culture = australian
+		religion = protestant
+		size = 4
 	}
 
+	artisans = {
+		culture = australian
+		religion = protestant
+		size = 4
+	}
+	
+	soldiers = {
+		culture = australian
+		religion = protestant
+		size = 4
+	}
+	
+	farmers = {
+		culture = australian
+		religion = protestant
+		size = 14
+	}
+	
+	aristocrats = {
+		culture = aborigine
+		religion = animist
+		size = 46
+	}
+
+	clergymen = {
+		culture = aborigine
+		religion = animist
+		size = 69
+	}
+
+	soldiers = {
+		culture = aborigine
+		religion = animist
+		size = 23
+	}
+
+	farmers = {
+		culture = aborigine
+		religion = animist
+		size = 2492
+	}
+
+	farmers = {
+		culture = australian
+		religion = catholic
+		size = 1
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 5
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 181
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 25
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	bureaucrats = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	officers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	artisans = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = british
+		religion = protestant
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = protestant
+		size = 4
+	}
 }
 #Geraldton (8000/2000 POPS)
 2499 = {
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 46
 	}
 
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1850
+		size = 1707
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 125
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 17
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Kalgoorlie (4000/1000 POPS)
@@ -1499,25 +3904,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 830
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 9
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Broome (8000/2000 POPS)
@@ -1525,25 +3960,75 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 72
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 144
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 72
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 5050
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 9
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 15
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 561
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 4
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 8
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 4
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 266
+	}
+	clergymen = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 30
 	}
 }
 #Dampier (2000/500 POPS)
@@ -1557,19 +4042,39 @@
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 450
+		size = 415
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 31
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 4
 	}
 }
 #Laverton (2800/700 POPS)
@@ -1577,25 +4082,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 3630
+		size = 3349
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 244
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 34
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 3
 	}
 }
 #Esperance (4000/1000 POPS)
@@ -1603,52 +4138,127 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 23
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 900
+		size = 831
 	}
 
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 60
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 8
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
 }
 #Halls Creek (2000/500 POPS)
 2601 = {
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 5
+		size = 10
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 19
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 5
+		size = 10
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 450
+		size = 865
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 96
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 46
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 5
 	}
 }
 #Roebourne (2000/500 POPS)
@@ -1656,25 +4266,70 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 5
+		size = 15
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 44
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 5
+		size = 15
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 450
+		size = 1299
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 4
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 144
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 68
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 8
 	}
 }
 #Wiluna (3200/800 POPS)
@@ -1682,25 +4337,55 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 14
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 10
+		size = 9
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 725
+		size = 669
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 48
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 7
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 1
 	}
 }
 #Northern Australia Region (32000)
@@ -1708,69 +4393,169 @@
 #Palmerston - Port Essington (20000/5000 POPS)
 2505 = {
 	aristocrats = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 2
+		size = 6
 	}
 	
 	bureaucrats = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 2
+		size = 6
 	}
 	
 	clergymen = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 3
+		size = 8
 	}
 	
 	officers = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 3
+		size = 8
 	}
 
 	artisans = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 5
+		size = 15
 	}
 	
 	soldiers = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 5
+		size = 15
 	}
 	
 	farmers = {
-		culture = australian
+		culture = aborigine
 		religion = protestant
-		size = 20
+		size = 57
 	}
 
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 75
+		size = 214
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 125
+		size = 362
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 144
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 4500
+		size = 12986
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	officers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	artisans = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 8
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 24
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 40
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 15
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 1443
+	}
+	artisans = {
+		culture = french_australian
+		religion = protestant
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = protestant
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = protestant
+		size = 3
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 12
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 20
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 8
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 682
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	clergymen = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	soldiers = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 76
 	}
 }
 #Tennant Creek (8000/2000 POPS)
@@ -1778,25 +4563,75 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 72
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 50
+		size = 144
 	}
 
 	soldiers = {
 		culture = aborigine
 		religion = animist
-		size = 25
+		size = 72
 	}
 
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 1750
+		size = 5050
+	}
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 9
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 15
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 9
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 561
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 4
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 8
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 4
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 266
+	}
+	clergymen = {
+		culture = french_australian
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 30
 	}
 }
 #Alice Springs (2800/700 POPS)
@@ -1804,13 +4639,90 @@
 	aristocrats = {
 		culture = aborigine
 		religion = animist
-		size = 100
+		size = 192
 	}
 
 	clergymen = {
 		culture = aborigine
 		religion = animist
-		size = 15
+		size = 29
+	}
+
+	soldiers = {
+		culture = aborigine
+		religion = animist
+		size = 19
+	}
+
+	farmers = {
+		culture = aborigine
+		religion = animist
+		size = 10831
+	}
+
+	aristocrats = {
+		culture = aborigine
+		religion = catholic
+		size = 22
+	}
+	clergymen = {
+		culture = aborigine
+		religion = catholic
+		size = 3
+	}
+	soldiers = {
+		culture = aborigine
+		religion = catholic
+		size = 2
+	}
+	farmers = {
+		culture = aborigine
+		religion = catholic
+		size = 1204
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = animist
+		size = 10
+	}
+	clergymen = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 570
+	}
+	aristocrats = {
+		culture = french_australian
+		religion = catholic
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 63
+	}
+}
+#Lajamanu (1200/300 POPS)
+2603 = {
+	aristocrats = {
+		culture = aborigine
+		religion = animist
+		size = 4
+	}
+
+	clergymen = {
+		culture = aborigine
+		religion = animist
+		size = 5
 	}
 
 	soldiers = {
@@ -1822,36 +4734,39 @@
 	farmers = {
 		culture = aborigine
 		religion = animist
-		size = 5630
-	}
-
-}
-#Lajamanu (1200/300 POPS)
-2603 = {
-	aristocrats = {
-		culture = aborigine
-		religion = animist
-		size = 2
+		size = 5291
 	}
 
 	clergymen = {
 		culture = aborigine
-		religion = animist
-		size = 3
+		religion = catholic
+		size = 1
 	}
-
 	soldiers = {
 		culture = aborigine
-		religion = animist
-		size = 5
+		religion = catholic
+		size = 1
 	}
-
 	farmers = {
 		culture = aborigine
-		religion = animist
-		size = 2750
+		religion = catholic
+		size = 588
 	}
-
+	soldiers = {
+		culture = french_australian
+		religion = animist
+		size = 1
+	}
+	farmers = {
+		culture = french_australian
+		religion = animist
+		size = 278
+	}
+	farmers = {
+		culture = french_australian
+		religion = catholic
+		size = 31
+	}
 }
 #Norfolk Island Region (1000)
 #Ruled by Britain 1836

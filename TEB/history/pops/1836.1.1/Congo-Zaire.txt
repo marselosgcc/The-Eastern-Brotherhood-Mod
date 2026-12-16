@@ -61,37 +61,37 @@
 	aristocrats = {
 		culture = bakongo
 		religion = fetishist
-		size = 640
+		size = 960
 	}
 
 	clergymen = {
 		culture = bakongo
 		religion = fetishist
-		size = 365
+		size = 548
 	}
 
 	artisans = {
 		culture = bakongo
 		religion = fetishist
-		size = 1375
+		size = 2062
 	}
 
 	soldiers = {
 		culture = bakongo
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	farmers = {
 		culture = bakongo
 		religion = fetishist
-		size = 349250
+		size = 523875
 	}
 
 	slaves = {
 		culture = bakongo
 		religion = fetishist
-		size = 10000
+		size = 15000
 	}
 }
 #Kasai Region (5456000)
@@ -244,67 +244,67 @@
 	aristocrats = {
 		culture = luba
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 	
 	clergymen = {
 		culture = luba
 		religion = fetishist
-		size = 550
+		size = 825
 	}
 
 	artisans = {
 		culture = luba
 		religion = fetishist
-		size = 2380
+		size = 3570
 	}
 
 	soldiers = {
 		culture = luba
 		religion = fetishist
-		size = 1925
+		size = 2888
 	}
 
 	farmers = {
 		culture = luba
 		religion = fetishist
-		size = 31990
+		size = 47985
 	}
 
 	aristocrats = {
 		culture = kuba
 		religion = fetishist
-		size = 2200
+		size = 3300
 	}
 
 	clergymen = {
 		culture = kuba
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	artisans = {
 		culture = kuba
 		religion = fetishist
-		size = 5680
+		size = 8520
 	}
 
 	soldiers = {
 		culture = kuba
 		religion = fetishist
-		size = 1575
+		size = 2362
 	}
 
 	farmers = {
 		culture = kuba
 		religion = fetishist
-		size = 103490
+		size = 155235
 	}
 
 	slaves = {
 		culture = south_forest_bantu
 		religion = fetishist
-		size = 22000
+		size = 33000
 	}
 }
 #Katanga Region (9156400)
@@ -698,37 +698,37 @@
 	aristocrats = {
 		culture = mongo
 		religion = fetishist
-		size = 1100
+		size = 1650
 	}
 
 	clergymen = {
 		culture = mongo
 		religion = fetishist
-		size = 550
+		size = 825
 	}
 
 	artisans = {
 		culture = mongo
 		religion = fetishist
-		size = 2200
+		size = 3300
 	}
 
 	soldiers = {
 		culture = mongo
 		religion = fetishist
-		size = 1650
+		size = 2475
 	}
 
 	farmers = {
 		culture = mongo
 		religion = fetishist
-		size = 169690
+		size = 254535
 	}
 
 	slaves = {
 		culture = forest_bantu
 		religion = fetishist
-		size = 10000
+		size = 15000
 	}
 }
 #Nsheng (660000/165000 POPS)

@@ -5,25 +5,25 @@
 	bureaucrats = {
 		culture = danish
 		religion = protestant
-		size = 25
+		size = 62
 	}
 
 	clergymen = {
 		culture = danish
 		religion = protestant
-		size = 23
+		size = 58
 	}
 
 	artisans = {
 		culture = danish
 		religion = protestant
-		size = 23
+		size = 58
 	}
 
 	farmers = {
 		culture = inuit
 		religion = protestant
-		size = 1400
+		size = 3500
 	}
 }
 

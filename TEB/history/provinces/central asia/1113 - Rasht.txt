@@ -1,4 +1,5 @@
 owner = AZB
+add_core = IRA
 controller = AZB
 add_core = PER
 add_core = AZB

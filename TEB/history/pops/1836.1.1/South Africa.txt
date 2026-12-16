@@ -593,73 +593,73 @@
 	clergymen = {
 		culture = boer
 		religion = protestant
-		size = 25
+		size = 57
 	}
 
 	artisans = {
 		culture = boer
 		religion = protestant
-		size = 100
+		size = 225
 	}
 
 	farmers = {
 		culture = boer
 		religion = protestant
-		size = 825
+		size = 1857
 	}
 
 	clergymen = {
 		culture = khoisan
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	artisans = {
 		culture = khoisan
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	soldiers = {
 		culture = khoisan
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	farmers = {
 		culture = khoisan
 		religion = fetishist
-		size = 2900
+		size = 6525
 	}
 
 	aristocrats = {
 		culture = sotho
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	clergymen = {
 		culture = sotho
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	artisans = {
 		culture = sotho
 		religion = fetishist
-		size = 50
+		size = 112
 	}
 
 	soldiers = {
 		culture = sotho
 		religion = fetishist
-		size = 25
+		size = 57
 	}
 
 	farmers = {
 		culture = sotho
 		religion = fetishist
-		size = 1875
+		size = 4218
 	}
 }
 #De Aar (30600/7650 POPS) 
@@ -736,73 +736,73 @@
 	farmers = {
 		culture = boer
 		religion = protestant
-		size = 50
+		size = 75
 	}
 	
 	aristocrats = {
 		culture = griqua
 		religion = protestant
-		size = 10
+		size = 15
 	}
 	
 	bureaucrats = {
 		culture = griqua
 		religion = protestant
-		size = 10
+		size = 15
 	}
 	
 	farmers = {
 		culture = griqua
 		religion = protestant
-		size = 900
+		size = 1350
 	}
 	
 	clergymen = {
 		culture = griqua
 		religion = protestant
-		size = 50
+		size = 75
 	}
 	
 	officers = {
 		culture = griqua
 		religion = protestant
-		size = 10
+		size = 15
 	}
 	
 	soldiers = {
 		culture = griqua
 		religion = protestant
-		size = 900
+		size = 1350
 	}
 	
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 1600
+		size = 2400
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 400
+		size = 600
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 36200
+		size = 54300
 	}
 }
 #Bechuanaland Region (20000) #see Botswana.txt for balance of region
@@ -811,31 +811,31 @@
 	aristocrats = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	clergymen = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	artisans = {
 		culture = tswana
 		religion = fetishist
-		size = 200
+		size = 300
 	}
 
 	soldiers = {
 		culture = tswana
 		religion = fetishist
-		size = 50
+		size = 75
 	}
 
 	farmers = {
 		culture = tswana
 		religion = fetishist
-		size = 4650
+		size = 6975
 	}
 
 }

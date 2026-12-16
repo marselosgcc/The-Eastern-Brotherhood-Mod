@@ -4,66 +4,121 @@
 	aristocrats = {
 		culture = spanish
 		religion = catholic
-		size = 2200
+		size = 2090
 	}
 
 	officers = {
 		culture = spanish
 		religion = catholic
-		size = 450
+		size = 427
 	}
 
 	bureaucrats = {
 		culture = spanish
 		religion = catholic
-		size = 650
+		size = 617
 	}
 
 	clergymen = {
 		culture = spanish
 		religion = catholic
-		size = 2000
+		size = 1900
 	}
 
 	clergymen = {
 		culture = galician
 		religion = catholic
-		size = 1000
+		size = 950
 	}
 
 	artisans = {
 		culture = spanish
 		religion = catholic
-		size = 2350
+		size = 2232
 	}
 
 	craftsmen = {
 		culture = galician
 		religion = catholic
-		size = 12350
+		size = 11733
 	}
 	
     artisans = {
 		culture = galician
 		religion = catholic
-		size = 4350
+		size = 4133
 	}
 
 	soldiers = {
 		culture = spanish
 		religion = catholic
-		size = 3000
+		size = 2850
 	}
 
 	farmers = {
 		culture = galician
 		religion = catholic
-		size = 104350
+		size = 99133
 	}
         farmers = {
 		culture = spanish
 		religion = catholic
-		size = 40350
+		size = 38333
+	}
+	aristocrats = {
+		culture = portuguese
+		religion = catholic
+		size = 110
+	}
+	officers = {
+		culture = portuguese
+		religion = catholic
+		size = 23
+	}
+	bureaucrats = {
+		culture = portuguese
+		religion = catholic
+		size = 33
+	}
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 100
+	}
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 50
+	}
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 118
+	}
+	craftsmen = {
+		culture = portuguese
+		religion = catholic
+		size = 617
+	}
+    artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 217
+	}
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 150
+	}
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 5217
+	}
+        farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 2017
 	}
 }
 #Oviedo (448000/112000 POPS)
@@ -124,38 +179,98 @@
 	aristocrats = {
 		culture = spanish
 		religion = catholic
-		size = 700
+		size = 332
 	}
 
 	clergymen = {
 		culture = spanish
 		religion = catholic
-		size = 800
+		size = 379
 	}
 
 	artisans = {
 		culture = galician
 		religion = catholic
-		size = 4000
+		size = 3800
 	}
 
 	soldiers = {
 		culture = spanish
 		religion = catholic
-		size = 1100
+		size = 522
 	}
 
 	farmers = {
 		culture = galician
 		religion = catholic
-		size = 45500
+		size = 57739
 	}
         farmers = {
 		culture = spanish
 		religion = catholic
-		size = 30500
+		size = 14461
 	}
 
+	aristocrats = {
+		culture = galician
+		religion = catholic
+		size = 333
+	}
+	clergymen = {
+		culture = galician
+		religion = catholic
+		size = 381
+	}
+	soldiers = {
+		culture = galician
+		religion = catholic
+		size = 523
+	}
+	aristocrats = {
+		culture = portuguese
+		religion = catholic
+		size = 18
+	}
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 20
+	}
+	artisans = {
+		culture = portuguese
+		religion = catholic
+		size = 200
+	}
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 27
+	}
+	farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 3039
+	}
+        farmers = {
+		culture = portuguese
+		religion = catholic
+		size = 761
+	}
+	aristocrats = {
+		culture = portuguese
+		religion = catholic
+		size = 17
+	}
+	clergymen = {
+		culture = portuguese
+		religion = catholic
+		size = 20
+	}
+	soldiers = {
+		culture = portuguese
+		religion = catholic
+		size = 28
+	}
 }
 #Leon Region (888000)
 #Leon (280000/70000 POPS)
@@ -782,7 +897,7 @@
 	aristocrats = {
 		culture = basque
 		religion = catholic
-		size = 600
+		size = 900
 		militancy = 8
 		rebel_type = christino_rebels
 	}
@@ -790,7 +905,7 @@
 	clergymen = {
 		culture = basque
 		religion = catholic
-		size = 550
+		size = 825
 		militancy = 8
 		rebel_type = christino_rebels
 	}
@@ -798,7 +913,7 @@
 	artisans = {
 		culture = basque
 		religion = catholic
-		size = 3000
+		size = 4500
 		militancy = 8
 		rebel_type = christino_rebels
 	}
@@ -806,7 +921,7 @@
 	soldiers = {
 		culture = basque
 		religion = catholic
-		size = 550
+		size = 825
 		militancy = 8
 		rebel_type = christino_rebels
 	}
@@ -814,7 +929,7 @@
 	farmers = {
 		culture = basque
 		religion = catholic
-		size = 51800
+		size = 77700
 		militancy = 8
 		rebel_type = christino_rebels
 	}
@@ -822,37 +937,37 @@
 	aristocrats = {
 		culture = spanish
 		religion = catholic
-		size = 250
+		size = 375
 	}
 
 	clergymen = {
 		culture = spanish
 		religion = catholic
-		size = 200
+		size = 300
 	}
 
 	artisans = {
 		culture = spanish
 		religion = catholic
-		size = 1100
+		size = 1650
 	}
 
 	soldiers = {
 		culture = spanish
 		religion = catholic
-		size = 200
+		size = 300
 	}
 
 	farmers = {
 		culture = spanish
 		religion = catholic
-		size = 18850
+		size = 28275
 	}
 	
 	craftsmen = {
 		culture = basque
 		religion = catholic
-		size = 5000
+		size = 7500
 	}
 }
 #Pamplona (244000/61000 POPS)
@@ -1186,109 +1301,109 @@
 	aristocrats = {
 		culture = catalan
 		religion = catholic
-		size = 1700
+		size = 2550
 	}
 
 	officers = {
 		culture = catalan
 		religion = catholic
-		size = 200
+		size = 300
 	}
 
 	bureaucrats = {
-		culture = catalan
-		religion = catholic
-		size = 550
-	}
-
-	clergymen = {
 		culture = catalan
 		religion = catholic
 		size = 825
 	}
 
-	artisans = {
+	clergymen = {
 		culture = catalan
 		religion = catholic
-		size = 10000
+		size = 1238
 	}
 
 	artisans = {
 		culture = catalan
 		religion = catholic
-		size = 10000
+		size = 15000
+	}
+
+	artisans = {
+		culture = catalan
+		religion = catholic
+		size = 15000
 	}
 
 	craftsmen = {
 		culture = catalan
 		religion = catholic
-		size = 10000
+		size = 15000
 	}
 
 	artisans = {
 		culture = catalan
 		religion = catholic
-		size = 10000
+		size = 15000
 	}
 
 	artisans = {
 		culture = catalan
 		religion = catholic
-		size = 1100
+		size = 1650
 	}
 
 	soldiers = {
 		culture = catalan
 		religion = catholic
-		size = 2000
+		size = 3000
 	}
 
 	farmers = {
 		culture = catalan
 		religion = catholic
-		size = 53225
+		size = 79838
 	}
 
 	aristocrats = {
 		culture = spanish
 		religion = catholic
-		size = 500
+		size = 750
 	}
 
 	officers = {
 		culture = spanish
 		religion = catholic
-		size = 100
+		size = 150
 	}
 
 	bureaucrats = {
 		culture = spanish
 		religion = catholic
-		size = 200
+		size = 300
 	}
 
 	clergymen = {
 		culture = spanish
 		religion = catholic
-		size = 275
+		size = 412
 	}
 
 	artisans = {
 		culture = spanish
 		religion = catholic
-		size = 9000
+		size = 13500
 	}
 
 	soldiers = {
 		culture = spanish
 		religion = catholic
-		size = 300
+		size = 450
 	}
 
 	farmers = {
 		culture = spanish
 		religion = catholic
-		size = 16125
+		size = 24188
 	}
 }
 #Gerona (228000/57000 POPS)

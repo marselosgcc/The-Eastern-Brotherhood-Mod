@@ -1,4 +1,5 @@
 owner = QNG
+add_core = MCK
 controller = QNG
 add_core = CHI
 trade_goods = timber

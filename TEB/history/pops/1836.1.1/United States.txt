@@ -6,91 +6,121 @@
 	aristocrats = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 940
 	}
 
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 13
+		size = 345
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 18
+		size = 454
 	}
 	
 	officers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 518
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 100
+		size = 17796
 	}
 	
 	aristocrats = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 13
+		size = 345
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 18
+		size = 454
 	}
 	
 	officers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 518
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 100
+		size = 2565
 	}
 
 	aristocrats = {
 		culture = native_american_minor
 		religion = animist
-		size = 50
+		size = 168
 	}
 	
 	aristocrats = {
 		culture = inuit
 		religion = animist
-		size = 50
+		size = 170
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 1950
+		size = 6742
+	}
+	aristocrats = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 621
+	}
+	aristocrats = {
+		culture = inuit
+		religion = orthodox
+		size = 621
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 23680
+	}
+	aristocrats = {
+		culture = alaskan
+		religion = animist
+		size = 182
+	}
+	aristocrats = {
+		culture = alaskan
+		religion = animist
+		size = 51
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 4334
 	}
 }
 #Juneau / Saint Dionysius (4000/1000 POPS)
@@ -99,55 +129,65 @@
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 8282
 	}
 	
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 378
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 1010
+		size = 3492
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 12258
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 2246
 	}
 }
 #Kenai/Kasilof (2400/600 POPS)
@@ -156,61 +196,81 @@
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 10
+		size = 252
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 4472
 	}
 	
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 378
 	}
 
 	farmers = {
 		culture = inuit
 		religion = animist
-		size = 405
+		size = 1400
 	}
 	
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 100
+		size = 348
+	}
+	farmers = {
+		culture = inuit
+		religion = orthodox
+		size = 4916
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 1204
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 1038
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 86
 	}
 }
 #Cordova (2000/500 POPS)
@@ -219,55 +279,65 @@
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 10
+		size = 252
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 3492
 	}
 	
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 378
 	}
 
 	farmers = {
 		culture = inuit
 		religion = animist
-		size = 380
+		size = 1310
+	}
+	farmers = {
+		culture = inuit
+		religion = orthodox
+		size = 4610
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 843
 	}
 }
 #Dutch Harbor/Unalaska (2000/500 POPS)
@@ -276,61 +346,81 @@
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 10
+		size = 252
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 5000
 	}
 	
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 135
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 378
 	}
 
 	farmers = {
 		culture = inuit
 		religion = animist
-		size = 325
+		size = 1126
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 250
+		size = 867
+	}
+	farmers = {
+		culture = inuit
+		religion = orthodox
+		size = 3942
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 3045
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 1059
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 225
 	}
 }
 #Fairbanks (2000/500 POPS)
@@ -339,7 +429,22 @@
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 545
+		size = 2832
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 9927
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 1814
+	}
+	farmers = {
+		culture = alaskan
+		religion = orthodox
+		size = 6384
 	}
 }
 #Cordova (1600/360 POPS)
@@ -348,7 +453,22 @@
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 400
+		size = 2082
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 7290
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 1332
+	}
+	farmers = {
+		culture = alaskan
+		religion = orthodox
+		size = 4648
 	}
 }
 #Unalakeet (3000/750 POPS)
@@ -357,61 +477,81 @@
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 202
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 202
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 10
+		size = 378
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 20
+		size = 9519
 	}
 	
 	farmers = {
 		culture = inuit
 		religion = animist
-		size = 500
+		size = 2596
 	}
 	
 	clergymen = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 202
 	}
 
 	artisans = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 202
 	}
 
 	soldiers = {
 		culture = alaskan
 		religion = orthodox
-		size = 5
+		size = 202
 	}
 	
 	farmers = {
 		culture = alaskan
 		religion = orthodox
-		size = 15
+		size = 567
 	}
 
 	farmers = {
 		culture = native_american_minor
 		religion = animist
-		size = 250
+		size = 1300
+	}
+	farmers = {
+		culture = inuit
+		religion = orthodox
+		size = 9108
+	}
+	farmers = {
+		culture = native_american_minor
+		religion = orthodox
+		size = 4568
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 2157
+	}
+	farmers = {
+		culture = alaskan
+		religion = animist
+		size = 338
 	}
 }
 #Washington Region (20000)
