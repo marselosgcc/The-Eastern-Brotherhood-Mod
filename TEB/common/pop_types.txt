@@ -749,8 +749,8 @@ conversion_chance = {
 			literacy = 0.2
 		}
 		modifier = {
-			factor = 0.05
-			not = { life_needs = 0.8 }
+			factor = 0.50
+			literacy = 0.5
 		}
 		modifier = {
 			factor = -2.5
